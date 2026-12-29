@@ -1,0 +1,2073 @@
+week,stage,slot,name,role,availability,flags,fitness,energy,confidence,remaining
+1,pre,1,N Martyn,goalkeeper,ok,,supreme,electrified,demoralised,80
+1,pre,2,R Shaw,sweeper,ok,,ok,fine,lacking,173
+1,pre,3,D Patterson,centre back,ok,,below par,can just run,tearful,152
+1,pre,4,C Coleman,centre back,ok,,superb,full of zip,could be worse,72
+1,pre,5,D Gordon,left back,ok,,middling,average,nervous,224
+1,pre,6,R Pitcher,right back,ok,,average,ok,tentative,143
+1,pre,7,G Southgate,defensive midfield,ok,,excellent,full of life,concerned,65
+1,pre,8,A Preece,left midfield,ok,,fine,not bad,tearful,158
+1,pre,9,J Salako,right winger,ok,,match fit,vivacious,nervous,114
+1,pre,10,I Dowie,centre forward,ok,,not bad,tired,none,34
+1,pre,11,C Armstrong,centre forward,ok,,average,average,none,208
+1,pre,12,B Bowry,right midfield,ok,,bad,can barely walk,concerned,71
+1,pre,13,B Dyer,centre forward,ok,,very fit,energetic,terrified,164
+1,pre,14,J Humphrey,right back,ok,,average,so-so,demoralised,5
+1,pre,15,E Young,centre back,ok,,quite fit,animated,worried,54
+1,pre,16,R Newman,forward midfield,ok,,low,can just walk,below par,194
+1,pre,17,J Vincent,left back,ok,,average,so-so,shaky,193
+1,pre,21,F Bunce,goalkeeper,ok,,fit,very lively,acceptable,4
+1,post,1,N Martyn,goalkeeper,ok,,supreme,electrified,tearful,79
+1,post,2,R Shaw,sweeper,ok,,quite fit,animated,could be worse,172
+1,post,3,D Patterson,centre back,ok,,lacking,done in,tearful,151
+1,post,4,C Coleman,centre back,ok,,exceptional,galvanised,ok,71
+1,post,5,D Gordon,left back,ok,,ok,fine,lacking,223
+1,post,6,R Pitcher,right back,ok,,fine,not bad,concerned,142
+1,post,7,G Southgate,defensive midfield,ok,,supreme,electrified,tentative,64
+1,post,8,A Preece,left midfield,ok,,average,average,worried,157
+1,post,9,J Salako,right winger,ok,,exceptional,galvanised,worried,113
+1,post,10,I Dowie,centre forward,ok,,average,so-so,none,33
+1,post,11,C Armstrong,centre forward,ok,,fine,not bad,terrified,207
+1,post,12,B Bowry,right midfield,ok,,unfit,knackered,concerned,70
+1,post,13,B Dyer,centre forward,ok,,very fit,energetic,terrified,163
+1,post,14,J Humphrey,right back,ok,,acceptable,below par,none,4
+1,post,15,E Young,centre back,ok,,not quite fit,mobile,scared,53
+1,post,16,R Newman,forward midfield,ok,,bad,can barely walk,could be worse,193
+1,post,17,J Vincent,left back,ok,,average,ok,anxious,192
+1,post,21,F Bunce,goalkeeper,ok,,very fit,energetic,acceptable,3
+2,pre,1,N Martyn,goalkeeper,ok,,supreme,electrified,tearful,79
+2,pre,2,R Shaw,sweeper,ok,,quite fit,animated,could be worse,172
+2,pre,3,D Patterson,centre back,ok,,lacking,done in,tearful,151
+2,pre,4,C Coleman,centre back,ok,,exceptional,galvanised,ok,71
+2,pre,5,D Gordon,left back,ok,,ok,fine,lacking,223
+2,pre,6,R Pitcher,right back,ok,,fine,not bad,concerned,142
+2,pre,7,G Southgate,defensive midfield,ok,,supreme,electrified,tentative,64
+2,pre,8,A Preece,left midfield,ok,,average,average,worried,157
+2,pre,9,J Salako,right winger,ok,,exceptional,galvanised,worried,113
+2,pre,10,I Dowie,centre forward,ok,,average,so-so,none,33
+2,pre,11,C Armstrong,centre forward,ok,,fine,not bad,terrified,207
+2,pre,12,B Bowry,right midfield,ok,,unfit,knackered,concerned,70
+2,pre,13,B Dyer,centre forward,ok,,very fit,energetic,terrified,163
+2,pre,14,J Humphrey,right back,ok,,acceptable,below par,none,4
+2,pre,15,E Young,centre back,ok,,not quite fit,mobile,scared,53
+2,pre,16,R Newman,forward midfield,ok,,bad,can barely walk,could be worse,193
+2,pre,17,J Vincent,left back,ok,,average,ok,anxious,192
+2,pre,21,F Bunce,goalkeeper,ok,,very fit,energetic,acceptable,3
+2,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,scared,78
+2,post,2,R Shaw,sweeper,ok,,very fit,energetic,could be worse,171
+2,post,3,D Patterson,centre back,ok,,lacking,done in,worried,150
+2,post,4,C Coleman,centre back,ok,,exceptional,galvanised,ok,70
+2,post,5,D Gordon,left back,ok,,reasonable,lively,lacking,222
+2,post,6,R Pitcher,right back,ok,,no problems,no problems,lacking,141
+2,post,7,G Southgate,defensive midfield,ok,,exceptional,galvanised,tentative,63
+2,post,8,A Preece,left midfield,ok,,ok,fine,anxious,156
+2,post,9,J Salako,right winger,ok,,supreme,electrified,anxious,112
+2,post,10,B Dyer,centre forward,ok,,match fit,vivacious,nervous,162
+2,post,11,C Armstrong,centre forward,ok,,not quite fit,mobile,scared,206
+2,post,12,B Bowry,right midfield,ok,,unfit,knackered,lacking,69
+2,post,13,I Dowie,centre forward,ok,,average,average,none,32
+2,post,14,J Humphrey,right back,ok,,acceptable,below par,none,3
+2,post,15,E Young,centre back,ok,,reasonable,lively,worried,52
+2,post,16,R Newman,forward midfield,ok,,poor,can hardly run,below par,192
+2,post,17,J Vincent,left back,ok,,fine,not bad,scared,191
+2,post,21,F Bunce,goalkeeper,ok,,total,hyperactive,fine,2
+3,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,scared,78
+3,pre,2,R Shaw,sweeper,ok,,very fit,energetic,could be worse,171
+3,pre,3,D Patterson,centre back,ok,,lacking,done in,worried,150
+3,pre,4,D Gordon,left back,ok,,reasonable,lively,lacking,222
+3,pre,5,R Pitcher,right back,ok,,no problems,no problems,lacking,141
+3,pre,6,G Southgate,defensive midfield,ok,,exceptional,galvanised,tentative,63
+3,pre,7,A Preece,left midfield,ok,,ok,fine,anxious,156
+3,pre,8,R Newman,forward midfield,ok,,poor,can hardly run,below par,192
+3,pre,9,J Salako,right winger,ok,,supreme,electrified,anxious,112
+3,pre,10,B Dyer,centre forward,ok,,match fit,vivacious,nervous,162
+3,pre,11,C Armstrong,centre forward,ok,,not quite fit,mobile,scared,206
+3,pre,12,B Bowry,right midfield,ok,,unfit,knackered,lacking,69
+3,pre,13,I Dowie,centre forward,ok,,average,average,none,32
+3,pre,14,F Bunce,goalkeeper,ok,,total,hyperactive,fine,2
+3,pre,15,E Young,centre back,ok,,reasonable,lively,worried,52
+3,pre,16,C Coleman,centre back,ok,,exceptional,galvanised,ok,70
+3,pre,17,J Vincent,left back,ok,,fine,not bad,scared,191
+3,pre,21,J Humphrey,right back,ok,,acceptable,below par,none,3
+3,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,terrified,77
+3,post,2,R Shaw,sweeper,ok,,match fit,vivacious,ok,170
+3,post,3,D Patterson,centre back,ok,,acceptable,below par,nervous,149
+3,post,4,D Gordon,left back,ok,,quite fit,animated,concerned,221
+3,post,5,R Pitcher,right back,ok,,no problems,no problems,concerned,140
+3,post,6,G Southgate,defensive midfield,ok,,exceptional,galvanised,below par,62
+3,post,7,A Preece,left midfield,ok,,reasonable,lively,anxious,155
+3,post,8,R Newman,forward midfield,ok,,acceptable,below par,could be worse,191
+3,post,9,J Salako,right winger,ok,,supreme,electrified,worried,111
+3,post,10,B Dyer,centre forward,ok,,total,can run all day,nervous,161
+3,post,11,C Armstrong,centre forward,ok,,excellent,full of life,nervous,205
+3,post,12,B Bowry,right midfield,ok,,problems,exhausted,tentative,68
+3,post,13,I Dowie,centre forward,ok,,average,ok,none,31
+3,post,14,F Bunce,goalkeeper,ok,,exceptional,galvanised,not bad,1
+3,post,15,E Young,centre back,ok,,not quite fit,mobile,scared,51
+3,post,16,C Coleman,centre back,ok,,superb,full of zip,below par,69
+3,post,17,J Vincent,left back,ok,,ok,fine,worried,190
+3,post,21,J Humphrey,right back,ok,,acceptable,below par,none,2
+4,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,terrified,77
+4,pre,2,R Shaw,sweeper,ok,,match fit,vivacious,ok,170
+4,pre,3,D Patterson,centre back,ok,,acceptable,below par,nervous,149
+4,pre,4,D Gordon,left back,ok,,quite fit,animated,concerned,221
+4,pre,5,R Pitcher,right back,ok,,no problems,no problems,concerned,140
+4,pre,6,G Southgate,defensive midfield,ok,,exceptional,galvanised,below par,62
+4,pre,7,A Preece,left midfield,ok,,reasonable,lively,anxious,155
+4,pre,8,R Newman,forward midfield,ok,,acceptable,below par,could be worse,191
+4,pre,9,J Salako,right winger,ok,,supreme,electrified,worried,111
+4,pre,10,B Dyer,centre forward,ok,,total,can run all day,nervous,161
+4,pre,11,C Armstrong,centre forward,ok,,excellent,full of life,nervous,205
+4,pre,12,B Bowry,right midfield,ok,,problems,exhausted,tentative,68
+4,pre,13,I Dowie,centre forward,ok,,average,ok,none,31
+4,pre,14,F Bunce,goalkeeper,ok,,exceptional,galvanised,not bad,1
+4,pre,15,E Young,centre back,ok,,not quite fit,mobile,scared,51
+4,pre,16,C Coleman,centre back,ok,,superb,full of zip,below par,69
+4,pre,17,J Vincent,left back,ok,,ok,fine,worried,190
+4,pre,21,J Humphrey,right back,ok,,acceptable,below par,none,2
+4,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,demoralised,76
+4,post,2,R Shaw,sweeper,ok,,excellent,full of life,below par,169
+4,post,3,D Patterson,centre back,ok,,fine,not bad,shaky,148
+4,post,4,D Gordon,left back,ok,,exceptional,galvanised,lacking,220
+4,post,5,R Pitcher,right back,ok,,quite fit,animated,concerned,139
+4,post,6,G Southgate,defensive midfield,ok,,exceptional,galvanised,below par,61
+4,post,7,A Preece,left midfield,ok,,quite fit,animated,shaky,154
+4,post,8,R Newman,forward midfield,ok,,middling,average,ok,190
+4,post,9,J Salako,right winger,ok,,exceptional,galvanised,worried,110
+4,post,10,B Dyer,centre forward,ok,,total,can run all day,worried,160
+4,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,anxious,204
+4,post,12,B Bowry,right midfield,ok,,problems,exhausted,shaky,67
+4,post,13,I Dowie,centre forward,ok,,average,ok,none,30
+4,post,14,F Bunce,goalkeeper,ok,,superb,full of zip,ok,0
+4,post,15,E Young,centre back,ok,,quite fit,animated,scared,50
+4,post,16,C Coleman,centre back,ok,,excellent,full of life,lacking,68
+4,post,17,J Vincent,left back,ok,,ok,fine,worried,189
+4,post,21,J Humphrey,right back,ok,,acceptable,below par,none,1
+5,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,demoralised,76
+5,pre,2,R Shaw,sweeper,ok,,excellent,full of life,below par,169
+5,pre,3,D Patterson,centre back,ok,,fine,not bad,shaky,148
+5,pre,4,C Coleman,centre back,ok,,excellent,full of life,lacking,68
+5,pre,5,D Gordon,left back,ok,,exceptional,galvanised,lacking,220
+5,pre,6,R Pitcher,right back,ok,,quite fit,animated,concerned,139
+5,pre,7,G Southgate,defensive midfield,ok,,exceptional,galvanised,below par,61
+5,pre,8,A Preece,left midfield,ok,,quite fit,animated,shaky,154
+5,pre,9,J Salako,right winger,ok,,exceptional,galvanised,worried,110
+5,pre,10,I Dowie,centre forward,ok,,average,ok,none,30
+5,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,anxious,204
+5,pre,12,B Bowry,right midfield,ok,,problems,exhausted,shaky,67
+5,pre,13,B Dyer,centre forward,ok,,total,can run all day,worried,160
+5,pre,14,F Bunce,goalkeeper,ok,,superb,full of zip,ok,0
+5,pre,15,E Young,centre back,ok,,quite fit,animated,scared,50
+5,pre,16,R Newman,forward midfield,ok,,middling,average,ok,190
+5,pre,17,J Vincent,left back,ok,,ok,fine,worried,189
+5,pre,21,J Humphrey,right back,ok,,acceptable,below par,none,1
+5,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,demoralised,75
+5,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,could be worse,168
+5,post,3,D Patterson,centre back,ok,,average,average,lacking,147
+5,post,4,C Coleman,centre back,ok,,exceptional,galvanised,tentative,67
+5,post,5,D Gordon,left back,ok,,exceptional,galvanised,tentative,219
+5,post,6,R Pitcher,right back,ok,,very fit,energetic,lacking,138
+5,post,7,G Southgate,defensive midfield,ok,,exceptional,galvanised,below par,60
+5,post,8,A Preece,left midfield,ok,,not quite fit,mobile,shaky,153
+5,post,9,J Salako,right winger,ok,,exceptional,galvanised,anxious,109
+5,post,10,I Dowie,centre forward,ok,,reasonable,lively,terrified,29
+5,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,shaky,203
+5,post,12,B Bowry,right midfield,ok,,unfit,knackered,nervous,66
+5,post,13,B Dyer,centre forward,ok,,total,hyperactive,scared,159
+5,post,14,F Bunce,goalkeeper,ok,,match fit,vivacious,below par,0
+5,post,15,E Young,centre back,ok,,very fit,energetic,tearful,49
+5,post,16,R Newman,forward midfield,ok,,ok,fine,could be worse,189
+5,post,17,J Vincent,left back,ok,,middling,average,terrified,188
+5,post,21,J Humphrey,right back,ok,,average,ok,none,0
+6,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,demoralised,75
+6,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,could be worse,168
+6,pre,3,D Patterson,centre back,ok,,average,average,lacking,147
+6,pre,4,D Gordon,left back,ok,,exceptional,galvanised,tentative,219
+6,pre,5,R Pitcher,right back,ok,,very fit,energetic,lacking,138
+6,pre,6,G Southgate,defensive midfield,ok,,exceptional,galvanised,below par,60
+6,pre,7,A Preece,left midfield,ok,,not quite fit,mobile,shaky,153
+6,pre,8,R Newman,forward midfield,ok,,ok,fine,could be worse,189
+6,pre,9,J Salako,right winger,ok,,exceptional,galvanised,anxious,109
+6,pre,10,I Dowie,centre forward,ok,,reasonable,lively,terrified,29
+6,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,shaky,203
+6,pre,12,B Bowry,right midfield,ok,,unfit,knackered,nervous,66
+6,pre,13,B Dyer,centre forward,ok,,total,hyperactive,scared,159
+6,pre,14,F Bunce,goalkeeper,ok,,match fit,vivacious,below par,0
+6,pre,15,E Young,centre back,ok,,very fit,energetic,tearful,49
+6,pre,16,C Coleman,centre back,ok,,exceptional,galvanised,tentative,67
+6,pre,17,J Vincent,left back,ok,,middling,average,terrified,188
+6,pre,21,J Humphrey,right back,ok,,average,ok,none,0
+6,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,terrified,74
+6,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,not bad,167
+6,post,3,D Patterson,centre back,ok,,no problems,no problems,tentative,146
+6,post,4,D Gordon,left back,ok,,exceptional,galvanised,tentative,218
+6,post,5,R Pitcher,right back,ok,,match fit,vivacious,tentative,137
+6,post,6,G Southgate,defensive midfield,ok,,exceptional,galvanised,could be worse,59
+6,post,7,A Preece,left midfield,ok,,not quite fit,mobile,shaky,152
+6,post,8,R Newman,forward midfield,ok,,not quite fit,mobile,ok,188
+6,post,9,J Salako,right winger,ok,,exceptional,galvanised,shaky,108
+6,post,10,I Dowie,centre forward,ok,,not quite fit,mobile,tearful,28
+6,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,shaky,202
+6,post,12,B Bowry,right midfield,ok,,problems,exhausted,worried,65
+6,post,13,B Dyer,centre forward,ok,,supreme,electrified,terrified,158
+6,post,14,F Bunce,goalkeeper,ok,,match fit,vivacious,could be worse,0
+6,post,15,E Young,centre back,ok,,very fit,energetic,overawed,48
+6,post,16,C Coleman,centre back,ok,,supreme,electrified,shaky,66
+6,post,17,J Vincent,left back,ok,,middling,average,tearful,187
+6,post,21,J Humphrey,right back,ok,,average,average,none,0
+7,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,terrified,74
+7,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,not bad,167
+7,pre,3,D Patterson,centre back,ok,,no problems,no problems,tentative,146
+7,pre,4,D Gordon,left back,ok,,exceptional,galvanised,tentative,218
+7,pre,5,R Pitcher,right back,ok,,match fit,vivacious,tentative,137
+7,pre,6,G Southgate,defensive midfield,ok,,exceptional,galvanised,could be worse,59
+7,pre,7,A Preece,left midfield,ok,,not quite fit,mobile,shaky,152
+7,pre,8,R Newman,forward midfield,ok,,not quite fit,mobile,ok,188
+7,pre,9,J Salako,right winger,ok,,exceptional,galvanised,shaky,108
+7,pre,10,I Dowie,centre forward,ok,,not quite fit,mobile,tearful,28
+7,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,shaky,202
+7,pre,12,B Bowry,right midfield,ok,,problems,exhausted,worried,65
+7,pre,13,B Dyer,centre forward,ok,,supreme,electrified,terrified,158
+7,pre,14,F Bunce,goalkeeper,ok,,match fit,vivacious,could be worse,0
+7,pre,15,E Young,centre back,ok,,very fit,energetic,overawed,48
+7,pre,16,C Coleman,centre back,ok,,supreme,electrified,shaky,66
+7,pre,17,J Vincent,left back,ok,,middling,average,tearful,187
+7,pre,21,J Humphrey,right back,ok,,average,average,none,0
+7,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,tearful,73
+7,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,ok,166
+7,post,3,D Patterson,centre back,ok,,no problems,no problems,could be worse,145
+7,post,4,D Gordon,left back,ok,,exceptional,galvanised,lacking,217
+7,post,5,R Pitcher,right back,ok,,exceptional,galvanised,tentative,136
+7,post,6,G Southgate,defensive midfield,ok,,exceptional,galvanised,lacking,58
+7,post,7,A Preece,left midfield,ok,,fit,very lively,worried,151
+7,post,8,R Newman,forward midfield,ok,,not quite fit,mobile,tentative,187
+7,post,9,J Salako,right winger,ok,,exceptional,galvanised,shaky,107
+7,post,10,I Dowie,centre forward,ok,,reasonable,lively,worried,27
+7,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,worried,201
+7,post,12,B Bowry,right midfield,ok,,unfit,knackered,nervous,64
+7,post,13,B Dyer,centre forward,ok,,supreme,electrified,terrified,157
+7,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,could be worse,0
+7,post,15,E Young,centre back,ok,,very fit,energetic,demoralised,47
+7,post,16,C Coleman,centre back,ok,,supreme,electrified,nervous,65
+7,post,17,J Vincent,left back,ok,,middling,average,tearful,186
+7,post,21,J Humphrey,right back,ok,,middling,average,none,0
+8,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,tearful,73
+8,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,ok,166
+8,pre,3,D Patterson,centre back,ok,,no problems,no problems,could be worse,145
+8,pre,4,D Gordon,left back,ok,,exceptional,galvanised,lacking,217
+8,pre,5,R Pitcher,right back,ok,,exceptional,galvanised,tentative,136
+8,pre,6,G Southgate,defensive midfield,ok,,exceptional,galvanised,lacking,58
+8,pre,7,A Preece,left midfield,ok,,fit,very lively,worried,151
+8,pre,8,R Newman,forward midfield,ok,,not quite fit,mobile,tentative,187
+8,pre,9,J Salako,right winger,ok,,exceptional,galvanised,shaky,107
+8,pre,10,I Dowie,centre forward,ok,,reasonable,lively,worried,27
+8,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,worried,201
+8,pre,12,B Bowry,right midfield,ok,,unfit,knackered,nervous,64
+8,pre,13,B Dyer,centre forward,ok,,supreme,electrified,terrified,157
+8,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,could be worse,0
+8,pre,15,E Young,centre back,ok,,very fit,energetic,demoralised,47
+8,pre,16,C Coleman,centre back,ok,,supreme,electrified,nervous,65
+8,pre,17,J Vincent,left back,ok,,middling,average,tearful,186
+8,pre,21,J Humphrey,right back,ok,,middling,average,none,0
+8,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,tearful,72
+8,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,average,165
+8,post,3,D Patterson,centre back,ok,,not quite fit,mobile,acceptable,144
+8,post,4,D Gordon,left back,ok,,exceptional,galvanised,could be worse,216
+8,post,5,B Bowry,right back,ok,,unfit,knackered,could be worse,63
+8,post,6,A Preece,left midfield,ok,,exceptional,galvanised,shaky,150
+8,post,7,R Newman,forward midfield,ok,,match fit,vivacious,ok,186
+8,post,8,J Salako,right winger,ok,,exceptional,galvanised,concerned,106
+8,post,9,C Armstrong,centre forward,ok,,exceptional,galvanised,tentative,200
+8,post,10,I Dowie,centre forward,ok,,fit,very lively,shaky,26
+8,post,11,B Dyer,centre forward,ok,,total,hyperactive,ok,156
+8,post,12,R Pitcher,right back,out,injured,injured,can't play,concerned,135
+8,post,13,G Southgate,defensive midfield,out,injured,injured,can't play,anxious,57
+8,post,14,F Bunce,goalkeeper,ok,,fit,very lively,below par,0
+8,post,15,E Young,centre back,ok,,very fit,energetic,none,46
+8,post,16,C Coleman,centre back,ok,,superb,full of zip,worried,64
+8,post,17,J Vincent,left back,ok,,no problems,no problems,terrified,185
+8,post,21,J Humphrey,right back,ok,,no problems,no problems,none,0
+9,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,tearful,72
+9,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,average,165
+9,pre,3,D Patterson,centre back,ok,,not quite fit,mobile,acceptable,144
+9,pre,4,D Gordon,left back,ok,,exceptional,galvanised,could be worse,216
+9,pre,5,B Bowry,right back,ok,,unfit,knackered,could be worse,63
+9,pre,6,A Porter,defensive midfield,ok,previous y/c,excellent,full of life,fine,116
+9,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,shaky,150
+9,pre,8,R Newman,forward midfield,ok,,match fit,vivacious,ok,186
+9,pre,9,J Salako,right winger,ok,,exceptional,galvanised,concerned,106
+9,pre,10,C Armstrong,centre forward,ok,,exceptional,galvanised,tentative,200
+9,pre,11,I Dowie,centre forward,ok,,fit,very lively,shaky,26
+9,pre,12,C Coleman,centre back,ok,,superb,full of zip,worried,64
+9,pre,13,B Dyer,centre forward,ok,,total,hyperactive,ok,156
+9,pre,14,F Bunce,goalkeeper,ok,,fit,very lively,below par,0
+9,pre,15,E Young,centre back,ok,,very fit,energetic,none,46
+9,pre,16,R Pitcher,right back,out,injured,injured,can't play,concerned,135
+9,pre,17,J Vincent,left back,ok,,no problems,no problems,terrified,185
+9,pre,18,G Southgate,defensive midfield,out,injured,injured,can't play,anxious,57
+9,pre,21,J Humphrey,right back,ok,,no problems,no problems,none,0
+9,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,worried,71
+9,post,2,R Shaw,sweeper,ok,,supreme,electrified,not bad,164
+9,post,3,D Patterson,centre back,ok,,excellent,full of life,positive,143
+9,post,4,D Gordon,left back,ok,,exceptional,galvanised,ok,215
+9,post,5,B Bowry,right back,ok,,below par,can just run,average,62
+9,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,fine,115
+9,post,7,A Preece,left midfield,ok,,exceptional,galvanised,lacking,149
+9,post,8,R Newman,forward midfield,ok,,supreme,electrified,not bad,185
+9,post,9,J Salako,right winger,ok,,exceptional,galvanised,below par,105
+9,post,10,C Armstrong,centre forward,ok,,exceptional,galvanised,below par,199
+9,post,11,I Dowie,centre forward,ok,,exceptional,galvanised,concerned,25
+9,post,12,C Coleman,centre back,ok,,excellent,full of life,scared,63
+9,post,13,B Dyer,centre forward,ok,,exceptional,galvanised,ok,155
+9,post,14,F Bunce,goalkeeper,ok,,quite fit,animated,tentative,0
+9,post,15,E Young,centre back,ok,,fit,very lively,none,45
+9,post,16,R Pitcher,right back,out,injured,injured,can't play,anxious,134
+9,post,17,J Vincent,left back,ok,,no problems,no problems,terrified,184
+9,post,18,G Southgate,defensive midfield,out,injured,injured,can't play,worried,56
+9,post,21,J Humphrey,right back,ok,,ok,fine,none,0
+10,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,worried,71
+10,pre,2,R Shaw,sweeper,ok,,supreme,electrified,not bad,164
+10,pre,3,D Patterson,centre back,ok,,excellent,full of life,positive,143
+10,pre,4,D Gordon,left back,ok,,exceptional,galvanised,ok,215
+10,pre,5,B Bowry,right back,ok,,below par,can just run,average,62
+10,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,fine,115
+10,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,lacking,149
+10,pre,8,R Newman,forward midfield,ok,,supreme,electrified,not bad,185
+10,pre,9,J Salako,right winger,ok,,exceptional,galvanised,below par,105
+10,pre,10,C Armstrong,centre forward,ok,,exceptional,galvanised,below par,199
+10,pre,11,I Dowie,centre forward,ok,,exceptional,galvanised,concerned,25
+10,pre,12,C Coleman,centre back,ok,,excellent,full of life,scared,63
+10,pre,13,B Dyer,centre forward,ok,,exceptional,galvanised,ok,155
+10,pre,14,F Bunce,goalkeeper,ok,,quite fit,animated,tentative,0
+10,pre,15,E Young,centre back,ok,,fit,very lively,none,45
+10,pre,16,R Pitcher,right back,out,injured,injured,can't play,anxious,134
+10,pre,17,J Vincent,left back,ok,,no problems,no problems,terrified,184
+10,pre,18,G Southgate,defensive midfield,out,injured,injured,can't play,worried,56
+10,pre,21,J Humphrey,right back,ok,,ok,fine,none,0
+10,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,worried,70
+10,post,2,R Shaw,sweeper,ok,,supreme,electrified,not bad,163
+10,post,3,D Patterson,centre back,ok,,excellent,full of life,positive,142
+10,post,4,D Gordon,left back,ok,,exceptional,galvanised,ok,214
+10,post,5,B Bowry,right back,ok,,below par,can just run,average,61
+10,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,fine,114
+10,post,7,A Preece,left midfield,ok,,exceptional,galvanised,lacking,148
+10,post,8,R Newman,forward midfield,ok,,supreme,electrified,not bad,184
+10,post,9,J Salako,right winger,ok,,exceptional,galvanised,below par,104
+10,post,10,C Armstrong,centre forward,ok,,exceptional,galvanised,below par,198
+10,post,11,I Dowie,centre forward,ok,,exceptional,galvanised,concerned,24
+10,post,12,C Coleman,centre back,ok,,excellent,full of life,scared,62
+10,post,13,B Dyer,centre forward,ok,,exceptional,galvanised,ok,154
+10,post,14,F Bunce,goalkeeper,ok,,quite fit,animated,tentative,0
+10,post,15,E Young,centre back,ok,,fit,very lively,none,44
+10,post,16,R Pitcher,right back,out,injured,injured,can't play,anxious,133
+10,post,17,J Vincent,left back,ok,,no problems,no problems,terrified,183
+10,post,18,G Southgate,defensive midfield,ok,,not quite fit,mobile,worried,55
+10,post,21,J Humphrey,right back,ok,,not quite fit,mobile,none,0
+11,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,worried,70
+11,pre,2,R Shaw,sweeper,ok,,supreme,electrified,not bad,163
+11,pre,3,D Patterson,centre back,ok,,excellent,full of life,positive,142
+11,pre,4,D Gordon,left back,ok,,exceptional,galvanised,ok,214
+11,pre,5,B Bowry,right back,ok,,below par,can just run,average,61
+11,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,fine,114
+11,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,lacking,148
+11,pre,8,R Newman,forward midfield,ok,,supreme,electrified,not bad,184
+11,pre,9,J Salako,right winger,ok,,exceptional,galvanised,below par,104
+11,pre,10,C Armstrong,centre forward,ok,,exceptional,galvanised,below par,198
+11,pre,11,I Dowie,centre forward,ok,,exceptional,galvanised,concerned,24
+11,pre,12,C Coleman,centre back,ok,,excellent,full of life,scared,62
+11,pre,13,B Dyer,centre forward,ok,,exceptional,galvanised,ok,154
+11,pre,14,F Bunce,goalkeeper,ok,,quite fit,animated,tentative,0
+11,pre,15,E Young,centre back,ok,,fit,very lively,none,44
+11,pre,16,R Pitcher,right back,out,injured,injured,can't play,anxious,133
+11,pre,17,J Vincent,left back,ok,,no problems,no problems,terrified,183
+11,pre,18,G Southgate,defensive midfield,ok,,not quite fit,mobile,worried,55
+11,pre,21,J Humphrey,right back,ok,,not quite fit,mobile,none,0
+11,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,concerned,69
+11,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,not bad,162
+11,post,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,141
+11,post,4,D Gordon,left back,ok,,exceptional,galvanised,could be worse,213
+11,post,5,B Bowry,right back,ok,,poor,can hardly run,average,60
+11,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,acceptable,113
+11,post,7,A Preece,left midfield,ok,,exceptional,galvanised,could be worse,147
+11,post,8,R Newman,forward midfield,ok,,exceptional,galvanised,average,183
+11,post,9,J Salako,right winger,ok,,exceptional,galvanised,ok,103
+11,post,10,C Armstrong,centre forward,ok,,exceptional,galvanised,ok,197
+11,post,11,I Dowie,centre forward,ok,,exceptional,galvanised,could be worse,23
+11,post,12,C Coleman,centre back,ok,,very fit,energetic,scared,61
+11,post,13,B Dyer,centre forward,ok,,exceptional,galvanised,below par,153
+11,post,14,F Bunce,goalkeeper,ok,,quite fit,animated,below par,0
+11,post,15,E Young,centre back,ok,,very fit,energetic,none,43
+11,post,16,R Pitcher,right back,out,injured,injured,can't play,worried,132
+11,post,17,J Vincent,left back,ok,,ok,fine,terrified,182
+11,post,18,G Southgate,defensive midfield,ok,,fit,very lively,scared,54
+11,post,21,J Humphrey,right back,ok,,fit,very lively,none,0
+12,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,concerned,69
+12,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,not bad,162
+12,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,141
+12,pre,4,D Gordon,left back,ok,,exceptional,galvanised,could be worse,213
+12,pre,5,B Bowry,right back,ok,,poor,can hardly run,average,60
+12,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,acceptable,113
+12,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,could be worse,147
+12,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,average,183
+12,pre,9,J Salako,right winger,ok,,exceptional,galvanised,ok,103
+12,pre,10,C Armstrong,centre forward,ok,,exceptional,galvanised,ok,197
+12,pre,11,I Dowie,centre forward,ok,,exceptional,galvanised,could be worse,23
+12,pre,12,C Coleman,centre back,ok,,very fit,energetic,scared,61
+12,pre,13,B Dyer,centre forward,ok,,exceptional,galvanised,below par,153
+12,pre,14,F Bunce,goalkeeper,ok,,quite fit,animated,below par,0
+12,pre,15,E Young,centre back,ok,,very fit,energetic,none,43
+12,pre,16,R Pitcher,right back,out,injured,injured,can't play,worried,132
+12,pre,17,J Vincent,left back,ok,,ok,fine,terrified,182
+12,pre,18,G Southgate,defensive midfield,ok,,fit,very lively,scared,54
+12,pre,21,J Humphrey,right back,ok,,fit,very lively,none,0
+12,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,concerned,68
+12,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,not bad,161
+12,post,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,140
+12,post,4,D Gordon,left back,ok,,exceptional,galvanised,could be worse,212
+12,post,5,B Bowry,right back,ok,,poor,can hardly run,average,59
+12,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,acceptable,112
+12,post,7,A Preece,left midfield,ok,,exceptional,galvanised,could be worse,146
+12,post,8,R Newman,forward midfield,ok,,exceptional,galvanised,average,182
+12,post,9,J Salako,right winger,ok,,exceptional,galvanised,ok,102
+12,post,10,C Armstrong,centre forward,ok,,exceptional,galvanised,ok,196
+12,post,11,I Dowie,centre forward,ok,,exceptional,galvanised,could be worse,22
+12,post,12,C Coleman,centre back,ok,,very fit,energetic,scared,60
+12,post,13,B Dyer,centre forward,ok,,exceptional,galvanised,below par,152
+12,post,14,F Bunce,goalkeeper,ok,,quite fit,animated,below par,0
+12,post,15,E Young,centre back,ok,,very fit,energetic,none,42
+12,post,16,R Pitcher,right back,ok,,fine,not bad,worried,131
+12,post,17,J Vincent,left back,ok,,ok,fine,terrified,181
+12,post,18,G Southgate,defensive midfield,ok,,fit,very lively,scared,53
+12,post,21,J Humphrey,right back,ok,,very fit,energetic,none,0
+13,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,concerned,68
+13,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,not bad,161
+13,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,140
+13,pre,4,D Gordon,left back,ok,,exceptional,galvanised,could be worse,212
+13,pre,5,R Pitcher,right back,ok,,fine,not bad,worried,131
+13,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,acceptable,112
+13,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,could be worse,146
+13,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,average,182
+13,pre,9,J Salako,right winger,ok,,exceptional,galvanised,ok,102
+13,pre,10,C Armstrong,centre forward,ok,,exceptional,galvanised,ok,196
+13,pre,11,I Dowie,centre forward,ok,,exceptional,galvanised,could be worse,22
+13,pre,12,G Southgate,defensive midfield,ok,,fit,very lively,scared,53
+13,pre,13,B Dyer,centre forward,ok,,exceptional,galvanised,below par,152
+13,pre,14,F Bunce,goalkeeper,ok,,quite fit,animated,below par,0
+13,pre,15,E Young,centre back,ok,,very fit,energetic,none,42
+13,pre,16,B Bowry,right back,ok,,poor,can hardly run,average,59
+13,pre,17,J Vincent,left back,ok,,ok,fine,terrified,181
+13,pre,18,C Coleman,centre back,ok,,very fit,energetic,scared,60
+13,pre,21,J Humphrey,right back,ok,,very fit,energetic,none,0
+13,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,average,67
+13,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,acceptable,160
+13,post,3,D Patterson,centre back,ok,,exceptional,galvanised,sky high,139
+13,post,4,D Gordon,left back,ok,,exceptional,galvanised,jocular,211
+13,post,5,R Pitcher,right back,ok,,above average,active,concerned,130
+13,post,6,A Porter,defensive midfield,ok,previous y/c,supreme,electrified,brimming,111
+13,post,7,A Preece,left midfield,ok,,exceptional,galvanised,average,145
+13,post,8,R Newman,forward midfield,ok,,exceptional,galvanised,average,181
+13,post,9,J Salako,right winger,ok,,exceptional,galvanised,positive,101
+13,post,10,C Armstrong,centre forward,ok,,exceptional,galvanised,confident,195
+13,post,11,I Dowie,centre forward,ok,,exceptional,galvanised,assured,21
+13,post,12,G Southgate,defensive midfield,ok,,very fit,energetic,overawed,52
+13,post,13,B Dyer,centre forward,ok,,exceptional,galvanised,could be worse,151
+13,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,tentative,0
+13,post,15,E Young,centre back,ok,,very fit,energetic,demoralised,41
+13,post,16,B Bowry,right back,ok,,low,can just walk,ok,58
+13,post,17,J Vincent,left back,ok,,ok,fine,demoralised,180
+13,post,18,C Coleman,centre back,ok,,fit,very lively,overawed,59
+13,post,21,J Humphrey,right back,ok,,very fit,energetic,none,0
+14,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,average,67
+14,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,acceptable,160
+14,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,sky high,139
+14,pre,4,D Gordon,left back,ok,,exceptional,galvanised,jocular,211
+14,pre,5,R Pitcher,right back,ok,,above average,active,concerned,130
+14,pre,6,A Porter,defensive midfield,ok,previous y/c,supreme,electrified,brimming,111
+14,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,average,145
+14,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,average,181
+14,pre,9,J Salako,right winger,ok,,exceptional,galvanised,positive,101
+14,pre,10,C Armstrong,centre forward,ok,,exceptional,galvanised,confident,195
+14,pre,11,I Dowie,centre forward,ok,,exceptional,galvanised,assured,21
+14,pre,12,G Southgate,defensive midfield,ok,,very fit,energetic,overawed,52
+14,pre,13,B Dyer,centre forward,ok,,exceptional,galvanised,could be worse,151
+14,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,tentative,0
+14,pre,15,E Young,centre back,ok,,very fit,energetic,demoralised,41
+14,pre,16,B Bowry,right back,ok,,low,can just walk,ok,58
+14,pre,17,J Vincent,left back,ok,,ok,fine,demoralised,180
+14,pre,18,C Coleman,centre back,ok,,fit,very lively,overawed,59
+14,pre,21,J Humphrey,right back,ok,,very fit,energetic,none,0
+14,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,lacking,66
+14,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,average,159
+14,post,3,D Patterson,centre back,ok,,exceptional,galvanised,sky high,138
+14,post,4,D Gordon,left back,ok,,exceptional,galvanised,confident,210
+14,post,5,R Pitcher,right back,ok,,very fit,energetic,shaky,129
+14,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,bold,110
+14,post,7,A Preece,left midfield,ok,,exceptional,galvanised,fine,144
+14,post,8,J Salako,right winger,ok,,exceptional,galvanised,fine,100
+14,post,9,B Dyer,centre forward,ok,,total,can run all day,could be worse,150
+14,post,10,C Armstrong,centre forward,ok,,exceptional,galvanised,very confident,194
+14,post,11,I Dowie,centre forward,ok,,exceptional,galvanised,assured,20
+14,post,12,G Southgate,defensive midfield,ok,,match fit,vivacious,none,51
+14,post,13,R Newman,forward midfield,ok,,exceptional,galvanised,average,180
+14,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,concerned,0
+14,post,15,E Young,centre back,ok,,fit,very lively,demoralised,40
+14,post,16,B Bowry,right back,ok,,low,can just walk,below par,57
+14,post,17,J Vincent,left back,ok,,middling,average,demoralised,179
+14,post,18,C Coleman,centre back,ok,,fit,very lively,none,58
+15,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,lacking,66
+15,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,average,159
+15,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,sky high,138
+15,pre,4,D Gordon,left back,ok,,exceptional,galvanised,confident,210
+15,pre,5,R Pitcher,right back,ok,,very fit,energetic,shaky,129
+15,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,bold,110
+15,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,fine,144
+15,pre,8,J Salako,right winger,ok,,exceptional,galvanised,fine,100
+15,pre,9,B Dyer,centre forward,ok,,total,can run all day,could be worse,150
+15,pre,10,C Armstrong,centre forward,ok,,exceptional,galvanised,very confident,194
+15,pre,11,I Dowie,centre forward,ok,,exceptional,galvanised,assured,20
+15,pre,12,G Southgate,defensive midfield,ok,,match fit,vivacious,none,51
+15,pre,13,R Newman,forward midfield,ok,,exceptional,galvanised,average,180
+15,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,concerned,0
+15,pre,15,E Young,centre back,ok,,fit,very lively,demoralised,40
+15,pre,16,B Bowry,right back,ok,,low,can just walk,below par,57
+15,pre,17,J Vincent,left back,ok,,middling,average,demoralised,179
+15,pre,18,C Coleman,centre back,ok,,fit,very lively,none,58
+15,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,below par,65
+15,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,average,158
+15,post,3,D Patterson,centre back,ok,,supreme,electrified,sky high,137
+15,post,4,D Gordon,left back,ok,,exceptional,galvanised,confident,209
+15,post,5,R Pitcher,right back,ok,,exceptional,galvanised,lacking,128
+15,post,6,A Porter,defensive midfield,ok,previous y/c,supreme,electrified,bold,109
+15,post,7,A Preece,left midfield,ok,,exceptional,galvanised,acceptable,143
+15,post,8,J Salako,right winger,ok,,exceptional,galvanised,fine,99
+15,post,9,B Dyer,centre forward,ok,,total,can run all day,not bad,149
+15,post,10,C Armstrong,centre forward,ok,,exceptional,galvanised,confident,193
+15,post,11,I Dowie,centre forward,ok,,exceptional,galvanised,confident,19
+15,post,12,G Southgate,defensive midfield,ok,,very fit,energetic,none,50
+15,post,13,R Newman,forward midfield,ok,,exceptional,galvanised,ok,179
+15,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,anxious,0
+15,post,15,E Young,centre back,ok,,very fit,energetic,none,39
+15,post,16,B Bowry,right back,ok,,below par,can just run,below par,56
+15,post,17,J Vincent,left back,ok,,no problems,no problems,none,178
+15,post,18,C Coleman,centre back,ok,,very fit,energetic,none,57
+16,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,below par,65
+16,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,average,158
+16,pre,3,D Patterson,centre back,ok,,supreme,electrified,sky high,137
+16,pre,4,D Gordon,left back,ok,,exceptional,galvanised,confident,209
+16,pre,5,R Pitcher,right back,ok,,exceptional,galvanised,lacking,128
+16,pre,6,A Porter,defensive midfield,ok,previous y/c,supreme,electrified,bold,109
+16,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,acceptable,143
+16,pre,8,J Salako,right winger,ok,,exceptional,galvanised,fine,99
+16,pre,9,B Dyer,centre forward,ok,,total,can run all day,not bad,149
+16,pre,10,C Armstrong,centre forward,ok,,exceptional,galvanised,confident,193
+16,pre,11,I Dowie,centre forward,ok,,exceptional,galvanised,confident,19
+16,pre,12,G Southgate,defensive midfield,ok,,very fit,energetic,none,50
+16,pre,13,R Newman,forward midfield,ok,,exceptional,galvanised,ok,179
+16,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,anxious,0
+16,pre,15,E Young,centre back,ok,,very fit,energetic,none,39
+16,pre,16,B Bowry,right back,ok,,below par,can just run,below par,56
+16,pre,17,J Vincent,left back,ok,,no problems,no problems,none,178
+16,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,57
+16,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,positive,64
+16,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,positive,157
+16,post,3,D Patterson,centre back,ok,,exceptional,galvanised,brimming,136
+16,post,4,D Gordon,left back,ok,,exceptional,galvanised,confident,208
+16,post,5,R Pitcher,right back,ok,,exceptional,galvanised,average,127
+16,post,6,A Porter,defensive midfield,ok,previous y/c,superb,full of zip,sky high,108
+16,post,7,A Preece,left midfield,ok,,exceptional,galvanised,fine,142
+16,post,8,J Salako,right winger,ok,,exceptional,galvanised,ebullient,98
+16,post,9,B Dyer,centre forward,ok,,total,can run all day,fine,148
+16,post,10,C Armstrong,centre forward,ok,,exceptional,galvanised,ebullient,192
+16,post,11,I Dowie,centre forward,ok,,exceptional,galvanised,phenomenal,18
+16,post,12,G Southgate,defensive midfield,ok,,very fit,energetic,none,49
+16,post,13,R Newman,forward midfield,ok,,supreme,electrified,could be worse,178
+16,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,shaky,0
+16,post,15,E Young,centre back,ok,,very fit,energetic,demoralised,38
+16,post,16,B Bowry,right back,ok,,could be worse,very tired,below par,55
+16,post,17,J Vincent,left back,ok,,reasonable,lively,none,177
+16,post,18,C Coleman,centre back,ok,,very fit,energetic,none,56
+17,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,positive,64
+17,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,positive,157
+17,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,brimming,136
+17,pre,4,D Gordon,left back,ok,,exceptional,galvanised,confident,208
+17,pre,5,R Pitcher,right back,ok,,exceptional,galvanised,average,127
+17,pre,6,A Porter,defensive midfield,ok,previous y/c,superb,full of zip,sky high,108
+17,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,fine,142
+17,pre,8,J Salako,right winger,ok,,exceptional,galvanised,ebullient,98
+17,pre,9,B Dyer,centre forward,ok,,total,can run all day,fine,148
+17,pre,10,C Armstrong,centre forward,ok,,exceptional,galvanised,ebullient,192
+17,pre,11,I Dowie,centre forward,ok,,exceptional,galvanised,phenomenal,18
+17,pre,12,G Southgate,defensive midfield,ok,,very fit,energetic,none,49
+17,pre,13,R Newman,forward midfield,ok,,supreme,electrified,could be worse,178
+17,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,shaky,0
+17,pre,15,E Young,centre back,ok,,very fit,energetic,demoralised,38
+17,pre,16,B Bowry,right back,ok,,could be worse,very tired,below par,55
+17,pre,17,J Vincent,left back,ok,,reasonable,lively,none,177
+17,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,56
+17,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,fine,63
+17,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,fine,156
+17,post,3,D Patterson,centre back,ok,,exceptional,galvanised,very confident,135
+17,post,4,D Gordon,left back,ok,,exceptional,galvanised,positive,207
+17,post,5,R Pitcher,right back,ok,,exceptional,galvanised,not bad,126
+17,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,very confident,107
+17,post,7,A Preece,left midfield,ok,,exceptional,galvanised,not bad,141
+17,post,8,J Salako,right winger,ok,,exceptional,galvanised,ebullient,97
+17,post,9,B Dyer,centre forward,ok,,total,can run all day,average,147
+17,post,10,C Armstrong,centre forward,ok,,exceptional,galvanised,jocular,191
+17,post,11,I Dowie,centre forward,ok,,exceptional,galvanised,brimming,17
+17,post,12,G Southgate,defensive midfield,ok,,fit,very lively,none,48
+17,post,13,R Newman,forward midfield,ok,,supreme,electrified,could be worse,177
+17,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,anxious,0
+17,post,15,E Young,centre back,ok,,very fit,energetic,none,37
+17,post,16,B Bowry,right back,ok,,adequate,fairly tired,concerned,54
+17,post,17,J Vincent,left back,ok,,reasonable,lively,none,176
+17,post,18,C Coleman,centre back,ok,,very fit,energetic,none,55
+18,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,fine,63
+18,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,fine,156
+18,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,very confident,135
+18,pre,4,D Gordon,left back,ok,,exceptional,galvanised,positive,207
+18,pre,5,R Pitcher,right back,ok,,exceptional,galvanised,not bad,126
+18,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,very confident,107
+18,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,not bad,141
+18,pre,8,J Salako,right winger,ok,,exceptional,galvanised,ebullient,97
+18,pre,9,B Dyer,centre forward,ok,,total,can run all day,average,147
+18,pre,10,C Armstrong,centre forward,ok,,exceptional,galvanised,jocular,191
+18,pre,11,I Dowie,centre forward,ok,,exceptional,galvanised,brimming,17
+18,pre,12,G Southgate,defensive midfield,ok,,fit,very lively,none,48
+18,pre,13,R Newman,forward midfield,ok,,supreme,electrified,could be worse,177
+18,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,anxious,0
+18,pre,15,E Young,centre back,ok,,very fit,energetic,none,37
+18,pre,16,B Bowry,right back,ok,,adequate,fairly tired,concerned,54
+18,pre,17,J Vincent,left back,ok,,reasonable,lively,none,176
+18,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,55
+18,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,average,62
+18,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,average,155
+18,post,3,D Patterson,centre back,ok,,exceptional,galvanised,jocular,134
+18,post,4,D Gordon,left back,ok,,exceptional,galvanised,assured,206
+18,post,5,R Pitcher,right back,ok,,exceptional,galvanised,could be worse,125
+18,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,confident,106
+18,post,7,A Preece,left midfield,ok,,exceptional,galvanised,ok,140
+18,post,8,J Salako,right winger,ok,,exceptional,galvanised,bold,96
+18,post,9,B Dyer,centre forward,ok,,total,can run all day,ok,146
+18,post,10,C Armstrong,centre forward,ok,,exceptional,galvanised,assured,190
+18,post,11,I Dowie,centre forward,ok,,exceptional,galvanised,bold,16
+18,post,12,G Southgate,defensive midfield,ok,,very fit,energetic,none,47
+18,post,13,R Newman,forward midfield,ok,,supreme,electrified,lacking,176
+18,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,nervous,0
+18,post,15,E Young,centre back,ok,,very fit,energetic,none,36
+18,post,16,B Bowry,right back,ok,,acceptable,below par,shaky,53
+18,post,17,J Vincent,left back,ok,,reasonable,lively,none,175
+18,post,18,C Coleman,centre back,ok,,very fit,energetic,none,54
+19,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,average,62
+19,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,average,155
+19,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,jocular,134
+19,pre,4,D Gordon,left back,ok,,exceptional,galvanised,assured,206
+19,pre,5,R Pitcher,right back,ok,,exceptional,galvanised,could be worse,125
+19,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,confident,106
+19,pre,7,G Southgate,defensive midfield,ok,,very fit,energetic,none,47
+19,pre,8,A Preece,left midfield,ok,,exceptional,galvanised,ok,140
+19,pre,9,J Salako,right winger,ok,,exceptional,galvanised,bold,96
+19,pre,10,C Armstrong,centre forward,ok,,exceptional,galvanised,assured,190
+19,pre,11,I Dowie,centre forward,ok,,exceptional,galvanised,bold,16
+19,pre,12,B Dyer,centre forward,ok,,total,can run all day,ok,146
+19,pre,13,R Newman,forward midfield,ok,,supreme,electrified,lacking,176
+19,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,nervous,0
+19,pre,15,E Young,centre back,ok,,very fit,energetic,none,36
+19,pre,16,B Bowry,right back,ok,,acceptable,below par,shaky,53
+19,pre,17,J Vincent,left back,ok,,reasonable,lively,none,175
+19,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,54
+19,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,average,61
+19,post,2,R Shaw,sweeper,ok,,supreme,electrified,assured,154
+19,post,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,133
+19,post,4,D Gordon,left back,ok,,exceptional,galvanised,jocular,205
+19,post,5,R Pitcher,right back,ok,,exceptional,galvanised,acceptable,124
+19,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,bold,105
+19,post,7,G Southgate,defensive midfield,ok,,match fit,vivacious,worried,46
+19,post,8,A Preece,left midfield,ok,,exceptional,galvanised,not bad,139
+19,post,9,J Salako,right winger,ok,,exceptional,galvanised,very confident,95
+19,post,10,C Armstrong,centre forward,ok,,exceptional,galvanised,bold,189
+19,post,11,I Dowie,centre forward,ok,,exceptional,galvanised,bold,15
+19,post,12,B Dyer,centre forward,ok,,total,hyperactive,ok,145
+19,post,13,R Newman,forward midfield,ok,,superb,full of zip,concerned,175
+19,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,tearful,0
+19,post,15,E Young,centre back,ok,,very fit,energetic,none,35
+19,post,16,B Bowry,right back,ok,,average,ok,worried,52
+19,post,17,J Vincent,left back,ok,,above average,active,none,174
+19,post,18,C Coleman,centre back,ok,,match fit,vivacious,none,53
+20,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,average,61
+20,pre,2,R Shaw,sweeper,ok,,supreme,electrified,assured,154
+20,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,133
+20,pre,4,D Gordon,left back,ok,,exceptional,galvanised,jocular,205
+20,pre,5,R Pitcher,right back,ok,,exceptional,galvanised,acceptable,124
+20,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,bold,105
+20,pre,7,G Southgate,defensive midfield,ok,,match fit,vivacious,worried,46
+20,pre,8,A Preece,left midfield,ok,,exceptional,galvanised,not bad,139
+20,pre,9,J Salako,right winger,ok,,exceptional,galvanised,very confident,95
+20,pre,10,C Armstrong,centre forward,ok,,exceptional,galvanised,bold,189
+20,pre,11,I Dowie,centre forward,ok,,exceptional,galvanised,bold,15
+20,pre,12,B Dyer,centre forward,ok,,total,hyperactive,ok,145
+20,pre,13,R Newman,forward midfield,ok,,superb,full of zip,concerned,175
+20,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,tearful,0
+20,pre,15,E Young,centre back,ok,,very fit,energetic,none,35
+20,pre,16,B Bowry,right back,ok,,average,ok,worried,52
+20,pre,17,J Vincent,left back,ok,,above average,active,none,174
+20,pre,18,C Coleman,centre back,ok,,match fit,vivacious,none,53
+20,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,average,60
+20,post,2,R Shaw,sweeper,ok,,supreme,electrified,assured,153
+20,post,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,132
+20,post,4,D Gordon,left back,ok,,exceptional,galvanised,jocular,204
+20,post,5,R Pitcher,right back,ok,,exceptional,galvanised,acceptable,123
+20,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,bold,104
+20,post,7,G Southgate,defensive midfield,ok,,match fit,vivacious,worried,45
+20,post,8,A Preece,left midfield,ok,,exceptional,galvanised,not bad,138
+20,post,9,J Salako,right winger,ok,,exceptional,galvanised,very confident,94
+20,post,10,C Armstrong,centre forward,ok,,exceptional,galvanised,bold,188
+20,post,11,I Dowie,centre forward,ok,,exceptional,galvanised,bold,14
+20,post,12,B Dyer,centre forward,ok,,total,hyperactive,ok,144
+20,post,13,R Newman,forward midfield,ok,,superb,full of zip,concerned,174
+20,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,tearful,0
+20,post,15,E Young,centre back,ok,,very fit,energetic,none,34
+20,post,16,B Bowry,right back,ok,,average,ok,worried,51
+20,post,17,J Vincent,left back,ok,,above average,active,none,173
+20,post,18,C Coleman,centre back,ok,,match fit,vivacious,none,52
+21,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,average,60
+21,pre,2,R Shaw,sweeper,ok,,supreme,electrified,assured,153
+21,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,132
+21,pre,4,D Gordon,left back,ok,,exceptional,galvanised,jocular,204
+21,pre,5,R Pitcher,right back,ok,,exceptional,galvanised,acceptable,123
+21,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,bold,104
+21,pre,7,G Southgate,defensive midfield,ok,,match fit,vivacious,worried,45
+21,pre,8,A Preece,left midfield,ok,,exceptional,galvanised,not bad,138
+21,pre,9,J Salako,right winger,ok,,exceptional,galvanised,very confident,94
+21,pre,10,C Armstrong,centre forward,ok,,exceptional,galvanised,bold,188
+21,pre,11,I Dowie,centre forward,ok,,exceptional,galvanised,bold,14
+21,pre,12,B Dyer,centre forward,ok,,total,hyperactive,ok,144
+21,pre,13,R Newman,forward midfield,ok,,superb,full of zip,concerned,174
+21,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,tearful,0
+21,pre,15,E Young,centre back,ok,,very fit,energetic,none,34
+21,pre,16,B Bowry,right back,ok,,average,ok,worried,51
+21,pre,17,J Vincent,left back,ok,,above average,active,none,173
+21,pre,18,C Coleman,centre back,ok,,match fit,vivacious,none,52
+21,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,fine,59
+21,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,positive,152
+21,post,3,D Patterson,centre back,ok,,supreme,electrified,assured,131
+21,post,4,D Gordon,left back,ok,,exceptional,galvanised,confident,203
+21,post,5,R Pitcher,right back,ok,,exceptional,galvanised,fine,122
+21,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ebullient,103
+21,post,7,G Southgate,defensive midfield,ok,,very fit,energetic,anxious,44
+21,post,8,A Preece,left midfield,ok,,exceptional,galvanised,ok,137
+21,post,9,J Salako,right winger,ok,,exceptional,galvanised,jocular,93
+21,post,10,C Armstrong,centre forward,ok,,exceptional,galvanised,very confident,187
+21,post,11,I Dowie,centre forward,ok,,exceptional,galvanised,jocular,13
+21,post,12,B Dyer,centre forward,ok,,exceptional,galvanised,ok,143
+21,post,13,R Newman,forward midfield,ok,,match fit,vivacious,lacking,173
+21,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,tearful,0
+21,post,15,E Young,centre back,ok,,very fit,energetic,none,33
+21,post,16,B Bowry,right back,ok,,average,ok,nervous,50
+21,post,17,J Vincent,left back,ok,,above average,active,demoralised,172
+21,post,18,C Coleman,centre back,ok,,very fit,energetic,none,51
+22,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,fine,59
+22,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,positive,152
+22,pre,3,D Patterson,centre back,ok,,supreme,electrified,assured,131
+22,pre,4,D Gordon,left back,ok,,exceptional,galvanised,confident,203
+22,pre,5,R Pitcher,right back,ok,,exceptional,galvanised,fine,122
+22,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ebullient,103
+22,pre,7,G Southgate,defensive midfield,ok,,very fit,energetic,anxious,44
+22,pre,8,A Preece,left midfield,ok,,exceptional,galvanised,ok,137
+22,pre,9,J Salako,right winger,ok,,exceptional,galvanised,jocular,93
+22,pre,10,C Armstrong,centre forward,ok,,exceptional,galvanised,very confident,187
+22,pre,11,I Dowie,centre forward,ok,,exceptional,galvanised,jocular,13
+22,pre,12,B Dyer,centre forward,ok,,exceptional,galvanised,ok,143
+22,pre,13,R Newman,forward midfield,ok,,match fit,vivacious,lacking,173
+22,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,tearful,0
+22,pre,15,E Young,centre back,ok,,very fit,energetic,none,33
+22,pre,16,B Bowry,right back,ok,,average,ok,nervous,50
+22,pre,17,J Vincent,left back,ok,,above average,active,demoralised,172
+22,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,51
+22,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,fine,58
+22,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,positive,151
+22,post,3,D Patterson,centre back,ok,,supreme,electrified,assured,130
+22,post,4,D Gordon,left back,ok,,exceptional,galvanised,confident,202
+22,post,5,R Pitcher,right back,ok,,exceptional,galvanised,fine,121
+22,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ebullient,102
+22,post,7,G Southgate,defensive midfield,ok,,very fit,energetic,anxious,43
+22,post,8,A Preece,left midfield,ok,,exceptional,galvanised,ok,136
+22,post,9,J Salako,right winger,ok,,exceptional,galvanised,jocular,92
+22,post,10,C Armstrong,centre forward,ok,,exceptional,galvanised,very confident,186
+22,post,11,I Dowie,centre forward,ok,,exceptional,galvanised,jocular,12
+22,post,12,B Dyer,centre forward,ok,,exceptional,galvanised,ok,142
+22,post,13,R Newman,forward midfield,ok,,match fit,vivacious,lacking,172
+22,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,tearful,0
+22,post,15,E Young,centre back,ok,,very fit,energetic,none,32
+22,post,16,B Bowry,right back,ok,,average,ok,nervous,49
+22,post,17,J Vincent,left back,ok,,above average,active,demoralised,171
+22,post,18,C Coleman,centre back,ok,,very fit,energetic,none,50
+23,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,fine,58
+23,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,positive,151
+23,pre,3,D Patterson,centre back,ok,,supreme,electrified,assured,130
+23,pre,4,D Gordon,left back,ok,,exceptional,galvanised,confident,202
+23,pre,5,R Pitcher,right back,ok,,exceptional,galvanised,fine,121
+23,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ebullient,102
+23,pre,7,G Southgate,defensive midfield,ok,,very fit,energetic,anxious,43
+23,pre,8,A Preece,left midfield,ok,,exceptional,galvanised,ok,136
+23,pre,9,J Salako,right winger,ok,,exceptional,galvanised,jocular,92
+23,pre,10,C Armstrong,centre forward,ok,,exceptional,galvanised,very confident,186
+23,pre,11,I Dowie,centre forward,ok,,exceptional,galvanised,jocular,12
+23,pre,12,B Dyer,centre forward,ok,,exceptional,galvanised,ok,142
+23,pre,13,R Newman,forward midfield,ok,,match fit,vivacious,lacking,172
+23,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,tearful,0
+23,pre,15,E Young,centre back,ok,,very fit,energetic,none,32
+23,pre,16,B Bowry,right back,ok,,average,ok,nervous,49
+23,pre,17,J Vincent,left back,ok,,above average,active,demoralised,171
+23,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,50
+23,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,assured,57
+23,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,confident,150
+23,post,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,129
+23,post,4,D Gordon,left back,ok,,supreme,electrified,very confident,201
+23,post,5,R Pitcher,right back,ok,,exceptional,galvanised,average,120
+23,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ebullient,101
+23,post,7,G Southgate,defensive midfield,ok,,supreme,electrified,lacking,42
+23,post,8,A Preece,left midfield,ok,,exceptional,galvanised,bold,135
+23,post,9,J Salako,right winger,ok,,exceptional,galvanised,bold,91
+23,post,10,C Armstrong,centre forward,ok,,exceptional,galvanised,unbeatable,185
+23,post,11,I Dowie,centre forward,ok,,exceptional,galvanised,confident,11
+23,post,12,B Dyer,centre forward,ok,,exceptional,galvanised,below par,141
+23,post,13,R Newman,forward midfield,ok,,very fit,energetic,concerned,171
+23,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,scared,0
+23,post,15,E Young,centre back,ok,,very fit,energetic,none,31
+23,post,16,B Bowry,right back,ok,,average,average,scared,48
+23,post,17,J Vincent,left back,ok,,reasonable,lively,none,170
+23,post,18,C Coleman,centre back,ok,,very fit,energetic,demoralised,49
+24,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,assured,57
+24,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,confident,150
+24,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,129
+24,pre,4,D Gordon,left back,ok,,supreme,electrified,very confident,201
+24,pre,5,R Pitcher,right back,ok,,exceptional,galvanised,average,120
+24,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ebullient,101
+24,pre,7,G Southgate,defensive midfield,ok,,supreme,electrified,lacking,42
+24,pre,8,A Preece,left midfield,ok,,exceptional,galvanised,bold,135
+24,pre,9,J Salako,right winger,ok,,exceptional,galvanised,bold,91
+24,pre,10,C Armstrong,centre forward,ok,,exceptional,galvanised,unbeatable,185
+24,pre,11,I Dowie,centre forward,ok,,exceptional,galvanised,confident,11
+24,pre,12,B Dyer,centre forward,ok,,exceptional,galvanised,below par,141
+24,pre,13,R Newman,forward midfield,ok,,very fit,energetic,concerned,171
+24,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,scared,0
+24,pre,15,E Young,centre back,ok,,very fit,energetic,none,31
+24,pre,16,B Bowry,right back,ok,,average,average,scared,48
+24,pre,17,J Vincent,left back,ok,,reasonable,lively,none,170
+24,pre,18,C Coleman,centre back,ok,,very fit,energetic,demoralised,49
+24,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,fine,56
+24,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,positive,149
+24,post,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,128
+24,post,4,D Gordon,left back,ok,,supreme,electrified,confident,200
+24,post,5,R Pitcher,right back,ok,,exceptional,galvanised,average,119
+24,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,jocular,100
+24,post,7,G Southgate,defensive midfield,ok,,exceptional,galvanised,tentative,41
+24,post,8,A Preece,left midfield,ok,,exceptional,galvanised,confident,134
+24,post,9,J Salako,right winger,ok,,supreme,electrified,jocular,90
+24,post,10,C Armstrong,centre forward,ok,,exceptional,galvanised,unbeatable,184
+24,post,11,I Dowie,centre forward,ok,,exceptional,galvanised,confident,58
+24,post,12,B Dyer,centre forward,ok,,total,hyperactive,lacking,140
+24,post,13,R Newman,forward midfield,ok,,fit,very lively,shaky,170
+24,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,terrified,0
+24,post,15,E Young,centre back,ok,,very fit,energetic,none,30
+24,post,16,B Bowry,right back,ok,,middling,average,terrified,47
+24,post,17,J Vincent,left back,ok,,reasonable,lively,none,169
+24,post,18,C Coleman,centre back,ok,,very fit,energetic,none,48
+25,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,fine,56
+25,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,positive,149
+25,pre,3,C Coleman,centre back,ok,,very fit,energetic,none,48
+25,pre,4,D Gordon,left back,ok,,supreme,electrified,confident,200
+25,pre,5,R Pitcher,right back,ok,,exceptional,galvanised,average,119
+25,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,jocular,100
+25,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,confident,134
+25,pre,8,R Newman,forward midfield,ok,,fit,very lively,shaky,170
+25,pre,9,J Salako,right winger,ok,,supreme,electrified,jocular,90
+25,pre,10,C Armstrong,centre forward,ok,,exceptional,galvanised,unbeatable,184
+25,pre,11,B Dyer,centre forward,ok,,total,hyperactive,lacking,140
+25,pre,12,I Dowie,centre forward,ok,,exceptional,galvanised,confident,58
+25,pre,13,G Southgate,defensive midfield,ok,,exceptional,galvanised,tentative,41
+25,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,terrified,0
+25,pre,15,E Young,centre back,ok,,very fit,energetic,none,30
+25,pre,16,B Bowry,right back,ok,,middling,average,terrified,47
+25,pre,17,J Vincent,left back,ok,,reasonable,lively,none,169
+25,pre,18,D Patterson,centre back,ok,,exceptional,galvanised,confident,128
+25,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,fine,55
+25,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,assured,148
+25,post,3,C Coleman,centre back,ok,,very fit,energetic,overawed,47
+25,post,4,D Gordon,left back,ok,,exceptional,galvanised,jocular,199
+25,post,5,R Pitcher,right back,ok,,supreme,electrified,average,118
+25,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,confident,99
+25,post,7,A Preece,left midfield,ok,,exceptional,galvanised,assured,133
+25,post,8,R Newman,forward midfield,ok,,excellent,full of life,lacking,169
+25,post,9,J Salako,right winger,ok,,exceptional,galvanised,confident,89
+25,post,10,C Armstrong,centre forward,ok,,exceptional,galvanised,unbeatable,183
+25,post,11,B Dyer,centre forward,ok,,exceptional,galvanised,tentative,139
+25,post,12,I Dowie,centre forward,ok,,exceptional,galvanised,confident,57
+25,post,13,G Southgate,defensive midfield,ok,,exceptional,galvanised,concerned,40
+25,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,none,0
+25,post,15,E Young,centre back,ok,,very fit,energetic,none,29
+25,post,16,B Bowry,right back,ok,,ok,fine,none,46
+25,post,17,J Vincent,left back,ok,,not quite fit,mobile,demoralised,168
+25,post,18,D Patterson,centre back,ok,,supreme,electrified,acceptable,127
+26,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,fine,55
+26,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,assured,148
+26,pre,3,D Patterson,centre back,ok,,supreme,electrified,acceptable,127
+26,pre,4,D Gordon,left back,ok,,exceptional,galvanised,jocular,199
+26,pre,5,R Pitcher,right back,ok,,supreme,electrified,average,118
+26,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,confident,99
+26,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,assured,133
+26,pre,8,R Newman,forward midfield,ok,,excellent,full of life,lacking,169
+26,pre,9,J Salako,right winger,ok,,exceptional,galvanised,confident,89
+26,pre,10,C Armstrong,centre forward,ok,,exceptional,galvanised,unbeatable,183
+26,pre,11,I Dowie,centre forward,ok,,exceptional,galvanised,confident,57
+26,pre,12,B Dyer,centre forward,ok,,exceptional,galvanised,tentative,139
+26,pre,13,C Coleman,centre back,ok,,very fit,energetic,overawed,47
+26,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,none,0
+26,pre,15,E Young,centre back,ok,,very fit,energetic,none,29
+26,pre,16,B Bowry,right back,ok,,ok,fine,none,46
+26,pre,17,J Vincent,left back,ok,,not quite fit,mobile,demoralised,168
+26,pre,18,G Southgate,defensive midfield,ok,,exceptional,galvanised,concerned,40
+26,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,assured,54
+26,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,phenomenal,147
+26,post,3,D Patterson,centre back,ok,,exceptional,galvanised,acceptable,126
+26,post,4,C Coleman,centre back,ok,,very fit,energetic,scared,46
+26,post,5,D Gordon,left back,ok,,exceptional,galvanised,bold,198
+26,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,jocular,98
+26,post,7,A Preece,left midfield,ok,,exceptional,galvanised,bold,132
+26,post,8,R Newman,forward midfield,ok,,superb,full of zip,could be worse,168
+26,post,9,J Salako,right winger,ok,,exceptional,galvanised,ebullient,88
+26,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,over-confident,56
+26,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,over-confident,182
+26,post,12,B Dyer,centre forward,ok,,total,hyperactive,concerned,138
+26,post,13,R Pitcher,right back,ok,,supreme,electrified,fine,117
+26,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,none,0
+26,post,15,E Young,centre back,ok,,very fit,energetic,none,28
+26,post,16,B Bowry,right back,ok,,no problems,no problems,none,45
+26,post,17,J Vincent,left back,ok,,fit,very lively,demoralised,167
+26,post,18,G Southgate,defensive midfield,ok,,supreme,electrified,lacking,39
+27,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,assured,54
+27,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,phenomenal,147
+27,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,acceptable,126
+27,pre,4,D Gordon,left back,ok,,exceptional,galvanised,bold,198
+27,pre,5,R Pitcher,right back,ok,,supreme,electrified,fine,117
+27,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,jocular,98
+27,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,bold,132
+27,pre,8,R Newman,forward midfield,ok,,superb,full of zip,could be worse,168
+27,pre,9,J Salako,right winger,ok,,exceptional,galvanised,ebullient,88
+27,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,over-confident,56
+27,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,over-confident,182
+27,pre,12,B Dyer,centre forward,ok,,total,hyperactive,concerned,138
+27,pre,13,G Southgate,defensive midfield,ok,,supreme,electrified,lacking,39
+27,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,none,0
+27,pre,15,E Young,centre back,ok,,very fit,energetic,none,28
+27,pre,16,B Bowry,right back,ok,,no problems,no problems,none,45
+27,pre,17,J Vincent,left back,ok,,fit,very lively,demoralised,167
+27,pre,18,C Coleman,centre back,ok,,very fit,energetic,scared,46
+27,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,assured,53
+27,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,phenomenal,146
+27,post,3,D Patterson,centre back,ok,,exceptional,galvanised,acceptable,125
+27,post,4,D Gordon,left back,ok,,exceptional,galvanised,bold,197
+27,post,5,R Pitcher,right back,ok,,supreme,electrified,fine,116
+27,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,jocular,97
+27,post,7,A Preece,left midfield,ok,,exceptional,galvanised,bold,131
+27,post,8,R Newman,forward midfield,ok,,superb,full of zip,could be worse,167
+27,post,9,J Salako,right winger,ok,,exceptional,galvanised,ebullient,87
+27,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,over-confident,55
+27,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,over-confident,181
+27,post,12,B Dyer,centre forward,ok,,total,hyperactive,concerned,137
+27,post,13,G Southgate,defensive midfield,ok,,supreme,electrified,lacking,38
+27,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,none,0
+27,post,15,E Young,centre back,ok,,very fit,energetic,none,27
+27,post,16,B Bowry,right back,ok,,no problems,no problems,none,44
+27,post,17,J Vincent,left back,ok,,fit,very lively,demoralised,166
+27,post,18,C Coleman,centre back,ok,,very fit,energetic,scared,45
+28,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,assured,53
+28,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,phenomenal,146
+28,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,acceptable,125
+28,pre,4,D Gordon,left back,ok,,exceptional,galvanised,bold,197
+28,pre,5,R Pitcher,right back,ok,,supreme,electrified,fine,116
+28,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,jocular,97
+28,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,bold,131
+28,pre,8,R Newman,forward midfield,ok,,superb,full of zip,could be worse,167
+28,pre,9,J Salako,right winger,ok,,exceptional,galvanised,ebullient,87
+28,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,over-confident,55
+28,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,over-confident,181
+28,pre,12,B Dyer,centre forward,ok,,total,hyperactive,concerned,137
+28,pre,13,G Southgate,defensive midfield,ok,,supreme,electrified,lacking,38
+28,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,none,0
+28,pre,15,E Young,centre back,ok,,very fit,energetic,none,27
+28,pre,16,B Bowry,right back,ok,,no problems,no problems,none,44
+28,pre,17,J Vincent,left back,ok,,fit,very lively,demoralised,166
+28,pre,18,C Coleman,centre back,ok,,very fit,energetic,scared,45
+28,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,tentative,52
+28,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,phenomenal,145
+28,post,3,D Patterson,centre back,ok,,exceptional,galvanised,ok,124
+28,post,4,D Gordon,left back,ok,,exceptional,galvanised,confident,196
+28,post,5,R Pitcher,right back,ok,,exceptional,galvanised,fine,115
+28,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,average,96
+28,post,7,A Preece,left midfield,ok,,exceptional,galvanised,acceptable,130
+28,post,8,R Newman,forward midfield,ok,,excellent,full of life,lacking,166
+28,post,9,J Salako,right winger,ok,,exceptional,galvanised,confident,86
+28,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,unbeatable,54
+28,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,very confident,180
+28,post,12,B Dyer,centre forward,ok,,exceptional,galvanised,lacking,136
+28,post,13,G Southgate,defensive midfield,ok,,exceptional,galvanised,lacking,37
+28,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,none,0
+28,post,15,E Young,centre back,ok,,fit,very lively,none,26
+28,post,16,B Bowry,right back,ok,,no problems,no problems,none,43
+28,post,17,J Vincent,left back,ok,,very fit,energetic,none,165
+28,post,18,C Coleman,centre back,ok,,very fit,energetic,worried,44
+29,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,tentative,52
+29,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,phenomenal,145
+29,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,ok,124
+29,pre,4,D Gordon,left back,ok,,exceptional,galvanised,confident,196
+29,pre,5,R Pitcher,right back,ok,,exceptional,galvanised,fine,115
+29,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,average,96
+29,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,acceptable,130
+29,pre,8,R Newman,forward midfield,ok,,excellent,full of life,lacking,166
+29,pre,9,J Salako,right winger,ok,,exceptional,galvanised,confident,86
+29,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,unbeatable,54
+29,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,very confident,180
+29,pre,12,B Dyer,centre forward,ok,,exceptional,galvanised,lacking,136
+29,pre,13,G Southgate,defensive midfield,ok,,exceptional,galvanised,lacking,37
+29,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,none,0
+29,pre,15,E Young,centre back,ok,,fit,very lively,none,26
+29,pre,16,B Bowry,right back,ok,,no problems,no problems,none,43
+29,pre,17,J Vincent,left back,ok,,very fit,energetic,none,165
+29,pre,18,C Coleman,centre back,ok,,very fit,energetic,worried,44
+29,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,could be worse,51
+29,post,2,R Shaw,sweeper,ok,,supreme,electrified,phenomenal,144
+29,post,3,D Patterson,centre back,ok,,exceptional,galvanised,average,123
+29,post,4,D Gordon,left back,ok,,exceptional,galvanised,bold,195
+29,post,5,R Pitcher,right back,ok,,exceptional,galvanised,acceptable,114
+29,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,not bad,95
+29,post,7,A Preece,left midfield,ok,,exceptional,galvanised,assured,129
+29,post,8,R Newman,forward midfield,ok,,superb,full of zip,could be worse,165
+29,post,9,J Salako,right winger,ok,,supreme,electrified,very confident,85
+29,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,unbeatable,53
+29,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,jocular,179
+29,post,12,B Dyer,centre forward,ok,,exceptional,galvanised,shaky,135
+29,post,13,G Southgate,defensive midfield,ok,,supreme,electrified,lacking,36
+29,post,14,F Bunce,goalkeeper,ok,,match fit,vivacious,demoralised,0
+29,post,15,E Young,centre back,ok,,quite fit,animated,none,25
+29,post,16,B Bowry,right back,ok,,above average,active,none,42
+29,post,17,J Vincent,left back,ok,,match fit,vivacious,demoralised,164
+29,post,18,C Coleman,centre back,ok,,match fit,vivacious,tearful,43
+30,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,could be worse,51
+30,pre,2,R Shaw,sweeper,ok,,supreme,electrified,phenomenal,144
+30,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,average,123
+30,pre,4,D Gordon,left back,ok,,exceptional,galvanised,bold,195
+30,pre,5,R Pitcher,right back,ok,,exceptional,galvanised,acceptable,114
+30,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,not bad,95
+30,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,assured,129
+30,pre,8,R Newman,forward midfield,ok,,superb,full of zip,could be worse,165
+30,pre,9,J Salako,right winger,ok,,supreme,electrified,very confident,85
+30,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,unbeatable,53
+30,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,jocular,179
+30,pre,12,B Dyer,centre forward,ok,,exceptional,galvanised,shaky,135
+30,pre,13,G Southgate,defensive midfield,ok,,supreme,electrified,lacking,36
+30,pre,14,F Bunce,goalkeeper,ok,,match fit,vivacious,demoralised,0
+30,pre,15,E Young,centre back,ok,,quite fit,animated,none,25
+30,pre,16,B Bowry,right back,ok,,above average,active,none,42
+30,pre,17,J Vincent,left back,ok,,match fit,vivacious,demoralised,164
+30,pre,18,C Coleman,centre back,ok,,match fit,vivacious,tearful,43
+30,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,average,50
+30,post,2,R Shaw,sweeper,ok,,supreme,electrified,phenomenal,143
+30,post,3,D Patterson,centre back,ok,,exceptional,galvanised,acceptable,122
+30,post,4,D Gordon,left back,ok,,exceptional,galvanised,sky high,194
+30,post,5,R Pitcher,right back,ok,,exceptional,galvanised,assured,113
+30,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,94
+30,post,7,A Preece,left midfield,ok,,exceptional,galvanised,jocular,128
+30,post,8,R Newman,forward midfield,ok,,exceptional,galvanised,not bad,164
+30,post,9,J Salako,right winger,ok,,exceptional,galvanised,jocular,84
+30,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,phenomenal,52
+30,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,jocular,178
+30,post,12,B Dyer,centre forward,ok,,exceptional,galvanised,shaky,134
+30,post,13,G Southgate,defensive midfield,ok,,superb,full of zip,shaky,35
+30,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,demoralised,0
+30,post,15,E Young,centre back,ok,,fit,very lively,none,24
+30,post,16,B Bowry,right back,ok,,reasonable,lively,none,41
+30,post,17,J Vincent,left back,ok,,excellent,full of life,demoralised,163
+30,post,18,C Coleman,centre back,ok,,very fit,energetic,terrified,42
+31,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,average,50
+31,pre,2,R Shaw,sweeper,ok,,supreme,electrified,phenomenal,143
+31,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,acceptable,122
+31,pre,4,D Gordon,left back,ok,,exceptional,galvanised,sky high,194
+31,pre,5,R Pitcher,right back,ok,,exceptional,galvanised,assured,113
+31,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,94
+31,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,jocular,128
+31,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,not bad,164
+31,pre,9,J Salako,right winger,ok,,exceptional,galvanised,jocular,84
+31,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,phenomenal,52
+31,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,jocular,178
+31,pre,12,B Dyer,centre forward,ok,,exceptional,galvanised,shaky,134
+31,pre,13,G Southgate,defensive midfield,ok,,superb,full of zip,shaky,35
+31,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,demoralised,0
+31,pre,15,E Young,centre back,ok,,fit,very lively,none,24
+31,pre,16,B Bowry,right back,ok,,reasonable,lively,none,41
+31,pre,17,J Vincent,left back,ok,,excellent,full of life,demoralised,163
+31,pre,18,C Coleman,centre back,ok,,very fit,energetic,terrified,42
+31,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,average,49
+31,post,2,R Shaw,sweeper,ok,,supreme,electrified,phenomenal,142
+31,post,3,D Patterson,centre back,ok,,exceptional,galvanised,acceptable,121
+31,post,4,D Gordon,left back,ok,,exceptional,galvanised,sky high,193
+31,post,5,R Pitcher,right back,ok,,exceptional,galvanised,assured,112
+31,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,93
+31,post,7,A Preece,left midfield,ok,,exceptional,galvanised,jocular,127
+31,post,8,R Newman,forward midfield,ok,,exceptional,galvanised,not bad,163
+31,post,9,J Salako,right winger,ok,,exceptional,galvanised,jocular,83
+31,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,phenomenal,51
+31,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,jocular,177
+31,post,12,B Dyer,centre forward,ok,,exceptional,galvanised,shaky,133
+31,post,13,G Southgate,defensive midfield,ok,,superb,full of zip,shaky,34
+31,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,demoralised,0
+31,post,15,E Young,centre back,ok,,fit,very lively,none,23
+31,post,16,B Bowry,right back,ok,,reasonable,lively,none,40
+31,post,17,J Vincent,left back,ok,,excellent,full of life,demoralised,162
+31,post,18,C Coleman,centre back,ok,,very fit,energetic,terrified,41
+32,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,average,49
+32,pre,2,R Shaw,sweeper,ok,,supreme,electrified,phenomenal,142
+32,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,acceptable,121
+32,pre,4,D Gordon,left back,ok,,exceptional,galvanised,sky high,193
+32,pre,5,R Pitcher,right back,ok,,exceptional,galvanised,assured,112
+32,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,93
+32,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,jocular,127
+32,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,not bad,163
+32,pre,9,J Salako,right winger,ok,,exceptional,galvanised,jocular,83
+32,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,phenomenal,51
+32,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,jocular,177
+32,pre,12,B Dyer,centre forward,ok,,exceptional,galvanised,shaky,133
+32,pre,13,G Southgate,defensive midfield,ok,,superb,full of zip,shaky,34
+32,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,demoralised,0
+32,pre,15,E Young,centre back,ok,,fit,very lively,none,23
+32,pre,16,B Bowry,right back,ok,,reasonable,lively,none,40
+32,pre,17,J Vincent,left back,ok,,excellent,full of life,demoralised,162
+32,pre,18,C Coleman,centre back,ok,,very fit,energetic,terrified,41
+32,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,average,48
+32,post,2,R Shaw,sweeper,ok,,supreme,electrified,over-confident,141
+32,post,3,D Patterson,centre back,ok,,exceptional,galvanised,assured,120
+32,post,4,D Gordon,left back,ok,,exceptional,galvanised,brimming,192
+32,post,5,R Pitcher,right back,ok,,exceptional,galvanised,brimming,111
+32,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,92
+32,post,7,A Preece,left midfield,ok,,exceptional,galvanised,jocular,126
+32,post,8,R Newman,forward midfield,ok,,exceptional,galvanised,positive,162
+32,post,9,J Salako,right winger,ok,,exceptional,galvanised,ebullient,82
+32,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,over-confident,50
+32,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,confident,176
+32,post,12,B Dyer,centre forward,ok,,exceptional,galvanised,anxious,132
+32,post,13,G Southgate,defensive midfield,ok,,superb,full of zip,worried,33
+32,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,overawed,0
+32,post,15,E Young,centre back,ok,,quite fit,animated,none,22
+32,post,16,B Bowry,right back,ok,,reasonable,lively,none,39
+32,post,17,J Vincent,left back,ok,,excellent,full of life,none,161
+32,post,18,C Coleman,centre back,ok,,very fit,energetic,tearful,40
+33,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,average,48
+33,pre,2,R Shaw,sweeper,ok,,supreme,electrified,over-confident,141
+33,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,assured,120
+33,pre,4,D Gordon,left back,ok,,exceptional,galvanised,brimming,192
+33,pre,5,R Pitcher,right back,ok,,exceptional,galvanised,brimming,111
+33,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,92
+33,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,jocular,126
+33,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,positive,162
+33,pre,9,J Salako,right winger,ok,,exceptional,galvanised,ebullient,82
+33,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,over-confident,50
+33,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,confident,176
+33,pre,12,B Dyer,centre forward,ok,,exceptional,galvanised,anxious,132
+33,pre,13,G Southgate,defensive midfield,ok,,superb,full of zip,worried,33
+33,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,overawed,0
+33,pre,15,E Young,centre back,ok,,quite fit,animated,none,22
+33,pre,16,B Bowry,right back,ok,,reasonable,lively,none,39
+33,pre,17,J Vincent,left back,ok,,excellent,full of life,none,161
+33,pre,18,C Coleman,centre back,ok,,very fit,energetic,tearful,40
+33,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,average,47
+33,post,2,R Shaw,sweeper,ok,,supreme,electrified,over-confident,140
+33,post,3,D Patterson,centre back,ok,,exceptional,galvanised,assured,119
+33,post,4,D Gordon,left back,ok,,exceptional,galvanised,brimming,191
+33,post,5,R Pitcher,right back,ok,,exceptional,galvanised,brimming,110
+33,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,91
+33,post,7,A Preece,left midfield,ok,,exceptional,galvanised,jocular,125
+33,post,8,R Newman,forward midfield,ok,,exceptional,galvanised,positive,161
+33,post,9,J Salako,right winger,ok,,exceptional,galvanised,ebullient,81
+33,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,over-confident,49
+33,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,confident,175
+33,post,12,B Dyer,centre forward,ok,,exceptional,galvanised,anxious,131
+33,post,13,G Southgate,defensive midfield,ok,,superb,full of zip,worried,32
+33,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,overawed,0
+33,post,15,E Young,centre back,ok,,quite fit,animated,none,21
+33,post,16,B Bowry,right back,ok,,reasonable,lively,none,38
+33,post,17,J Vincent,left back,ok,,excellent,full of life,none,160
+33,post,18,C Coleman,centre back,ok,,very fit,energetic,tearful,39
+34,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,average,47
+34,pre,2,R Shaw,sweeper,ok,,supreme,electrified,over-confident,140
+34,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,assured,119
+34,pre,4,D Gordon,left back,ok,,exceptional,galvanised,brimming,191
+34,pre,5,R Pitcher,right back,ok,,exceptional,galvanised,brimming,110
+34,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,91
+34,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,jocular,125
+34,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,positive,161
+34,pre,9,J Salako,right winger,ok,,exceptional,galvanised,ebullient,81
+34,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,over-confident,49
+34,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,confident,175
+34,pre,12,B Dyer,centre forward,ok,,exceptional,galvanised,anxious,131
+34,pre,13,G Southgate,defensive midfield,ok,,superb,full of zip,worried,32
+34,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,overawed,0
+34,pre,15,E Young,centre back,ok,,quite fit,animated,none,21
+34,pre,16,B Bowry,right back,ok,,reasonable,lively,none,38
+34,pre,17,J Vincent,left back,ok,,excellent,full of life,none,160
+34,pre,18,C Coleman,centre back,ok,,very fit,energetic,tearful,39
+34,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,below par,46
+34,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,unbeatable,139
+34,post,3,D Patterson,centre back,ok,,exceptional,galvanised,assured,118
+34,post,4,D Gordon,left back,ok,,exceptional,galvanised,brimming,190
+34,post,5,R Pitcher,right back,ok,,exceptional,galvanised,very confident,109
+34,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,below par,90
+34,post,7,A Preece,left midfield,ok,,exceptional,galvanised,confident,124
+34,post,8,R Newman,forward midfield,ok,,exceptional,galvanised,positive,160
+34,post,9,J Salako,right winger,ok,,exceptional,galvanised,bold,80
+34,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,phenomenal,48
+34,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,assured,174
+34,post,12,B Dyer,centre forward,ok,,exceptional,galvanised,worried,130
+34,post,13,G Southgate,defensive midfield,ok,,excellent,full of life,worried,31
+34,post,14,F Bunce,goalkeeper,ok,,match fit,vivacious,overawed,0
+34,post,15,E Young,centre back,ok,,quite fit,animated,none,20
+34,post,16,B Bowry,right back,ok,,reasonable,lively,none,37
+34,post,17,J Vincent,left back,ok,,superb,full of zip,none,159
+34,post,18,C Coleman,centre back,ok,,very fit,energetic,tearful,38
+35,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,below par,46
+35,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,unbeatable,139
+35,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,assured,118
+35,pre,4,D Gordon,left back,ok,,exceptional,galvanised,brimming,190
+35,pre,5,R Pitcher,right back,ok,,exceptional,galvanised,very confident,109
+35,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,below par,90
+35,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,confident,124
+35,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,positive,160
+35,pre,9,J Salako,right winger,ok,,exceptional,galvanised,bold,80
+35,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,phenomenal,48
+35,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,assured,174
+35,pre,12,B Dyer,centre forward,ok,,exceptional,galvanised,worried,130
+35,pre,13,G Southgate,defensive midfield,ok,,excellent,full of life,worried,31
+35,pre,14,F Bunce,goalkeeper,ok,,match fit,vivacious,overawed,0
+35,pre,15,E Young,centre back,ok,,quite fit,animated,none,20
+35,pre,16,B Bowry,right back,ok,,reasonable,lively,none,37
+35,pre,17,J Vincent,left back,ok,,superb,full of zip,none,159
+35,pre,18,C Coleman,centre back,ok,,very fit,energetic,tearful,38
+35,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,could be worse,45
+35,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,sky high,138
+35,post,3,D Patterson,centre back,ok,,exceptional,galvanised,jocular,117
+35,post,4,D Gordon,left back,ok,,exceptional,galvanised,bold,189
+35,post,5,G Southgate,right back,ok,,exceptional,galvanised,concerned,30
+35,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,89
+35,post,7,A Preece,left midfield,ok,,exceptional,galvanised,confident,123
+35,post,8,R Newman,forward midfield,ok,,exceptional,galvanised,positive,159
+35,post,9,J Salako,right winger,ok,,exceptional,galvanised,bold,79
+35,post,10,C Armstrong,centre forward,ok,,exceptional,galvanised,ebullient,173
+35,post,11,I Dowie,centre forward,ok,,exceptional,galvanised,sky high,47
+35,post,12,B Dyer,centre forward,ok,,supreme,electrified,tearful,129
+35,post,13,R Pitcher,right back,out,injured,injured,can't play,brimming,108
+35,post,14,F Bunce,goalkeeper,ok,,excellent,full of life,overawed,0
+35,post,15,E Young,centre back,ok,,fit,very lively,none,19
+35,post,16,B Bowry,right back,ok,,not quite fit,mobile,none,36
+35,post,17,J Vincent,left back,ok,,supreme,electrified,demoralised,158
+35,post,18,C Coleman,centre back,ok,,match fit,vivacious,tearful,37
+36,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,could be worse,45
+36,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,sky high,138
+36,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,jocular,117
+36,pre,4,D Gordon,left back,ok,,exceptional,galvanised,bold,189
+36,pre,5,G Southgate,right back,ok,,exceptional,galvanised,concerned,30
+36,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,89
+36,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,confident,123
+36,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,positive,159
+36,pre,9,J Salako,right winger,ok,,exceptional,galvanised,bold,79
+36,pre,10,C Armstrong,centre forward,ok,,exceptional,galvanised,ebullient,173
+36,pre,11,I Dowie,centre forward,ok,,exceptional,galvanised,sky high,47
+36,pre,12,B Dyer,centre forward,ok,,supreme,electrified,tearful,129
+36,pre,13,B Bowry,right back,ok,,not quite fit,mobile,none,36
+36,pre,14,F Bunce,goalkeeper,ok,,excellent,full of life,overawed,0
+36,pre,15,E Young,centre back,ok,,fit,very lively,none,19
+36,pre,16,R Pitcher,right back,out,injured,injured,can't play,brimming,108
+36,pre,17,J Vincent,left back,ok,,supreme,electrified,demoralised,158
+36,pre,18,C Coleman,centre back,ok,,match fit,vivacious,tearful,37
+36,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,could be worse,44
+36,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,brimming,137
+36,post,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,116
+36,post,4,D Gordon,left back,ok,,exceptional,galvanised,bold,188
+36,post,5,G Southgate,right back,ok,,supreme,electrified,ok,29
+36,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,88
+36,post,7,R Newman,forward midfield,ok,,exceptional,galvanised,acceptable,158
+36,post,8,J Salako,right winger,ok,,exceptional,galvanised,very confident,78
+36,post,9,C Armstrong,centre forward,ok,,exceptional,galvanised,bold,172
+36,post,10,I Dowie,centre forward,ok,,supreme,electrified,brimming,46
+36,post,11,B Dyer,centre forward,ok,,total,can run all day,nervous,128
+36,post,12,A Preece,left midfield,ok,,very fit,energetic,positive,122
+36,post,13,B Bowry,right back,ok,,not quite fit,mobile,none,35
+36,post,14,F Bunce,goalkeeper,ok,,match fit,vivacious,demoralised,0
+36,post,15,E Young,centre back,ok,,quite fit,animated,none,18
+36,post,16,R Pitcher,right back,out,injured,injured,can't play,sky high,107
+36,post,17,J Vincent,left back,ok,,superb,full of zip,none,157
+36,post,18,C Coleman,centre back,ok,,excellent,full of life,overawed,36
+37,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,could be worse,44
+37,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,brimming,137
+37,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,116
+37,pre,4,D Gordon,left back,ok,,exceptional,galvanised,bold,188
+37,pre,5,G Southgate,right back,ok,,supreme,electrified,ok,29
+37,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,88
+37,pre,7,R Newman,forward midfield,ok,,exceptional,galvanised,acceptable,158
+37,pre,8,J Salako,right winger,ok,,exceptional,galvanised,very confident,78
+37,pre,9,C Armstrong,centre forward,ok,,exceptional,galvanised,bold,172
+37,pre,10,I Dowie,centre forward,ok,,supreme,electrified,brimming,46
+37,pre,11,B Dyer,centre forward,ok,,total,can run all day,nervous,128
+37,pre,12,A Preece,left midfield,ok,,very fit,energetic,positive,122
+37,pre,13,B Bowry,right back,ok,,not quite fit,mobile,none,35
+37,pre,14,F Bunce,goalkeeper,ok,,match fit,vivacious,demoralised,0
+37,pre,15,E Young,centre back,ok,,quite fit,animated,none,18
+37,pre,16,R Pitcher,right back,out,injured,injured,can't play,sky high,107
+37,pre,17,J Vincent,left back,ok,,superb,full of zip,none,157
+37,pre,18,C Coleman,centre back,ok,,excellent,full of life,overawed,36
+37,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,could be worse,43
+37,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,brimming,136
+37,post,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,115
+37,post,4,D Gordon,left back,ok,,exceptional,galvanised,bold,187
+37,post,5,G Southgate,right back,ok,,supreme,electrified,ok,28
+37,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,87
+37,post,7,R Newman,forward midfield,ok,,exceptional,galvanised,acceptable,157
+37,post,8,J Salako,right winger,ok,,exceptional,galvanised,very confident,77
+37,post,9,C Armstrong,centre forward,ok,,exceptional,galvanised,bold,171
+37,post,10,I Dowie,centre forward,ok,,supreme,electrified,brimming,45
+37,post,11,B Dyer,centre forward,ok,,total,can run all day,nervous,127
+37,post,12,A Preece,left midfield,ok,,very fit,energetic,positive,121
+37,post,13,B Bowry,right back,ok,,not quite fit,mobile,none,34
+37,post,14,F Bunce,goalkeeper,ok,,match fit,vivacious,demoralised,0
+37,post,15,E Young,centre back,ok,,quite fit,animated,none,17
+37,post,16,R Pitcher,right back,out,injured,injured,can't play,sky high,106
+37,post,17,J Vincent,left back,ok,,superb,full of zip,none,156
+37,post,18,C Coleman,centre back,ok,,excellent,full of life,overawed,35
+38,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,could be worse,43
+38,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,brimming,136
+38,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,115
+38,pre,4,D Gordon,left back,ok,,exceptional,galvanised,bold,187
+38,pre,5,G Southgate,right back,ok,,supreme,electrified,ok,28
+38,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,87
+38,pre,7,R Newman,forward midfield,ok,,exceptional,galvanised,acceptable,157
+38,pre,8,J Salako,right winger,ok,,exceptional,galvanised,very confident,77
+38,pre,9,C Armstrong,centre forward,ok,,exceptional,galvanised,bold,171
+38,pre,10,I Dowie,centre forward,ok,,supreme,electrified,brimming,45
+38,pre,11,B Dyer,centre forward,ok,,total,can run all day,nervous,127
+38,pre,12,A Preece,left midfield,ok,,very fit,energetic,positive,121
+38,pre,13,B Bowry,right back,ok,,not quite fit,mobile,none,34
+38,pre,14,F Bunce,goalkeeper,ok,,match fit,vivacious,demoralised,0
+38,pre,15,E Young,centre back,ok,,quite fit,animated,none,17
+38,pre,16,R Pitcher,right back,out,injured,injured,can't play,sky high,106
+38,pre,17,J Vincent,left back,ok,,superb,full of zip,none,156
+38,pre,18,C Coleman,centre back,ok,,excellent,full of life,overawed,35
+38,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,ok,42
+38,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,ebullient,135
+38,post,3,D Patterson,centre back,ok,,exceptional,galvanised,assured,114
+38,post,4,D Gordon,left back,ok,,exceptional,galvanised,very confident,186
+38,post,5,G Southgate,right back,ok,,superb,full of zip,fine,27
+38,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,not bad,86
+38,post,7,R Newman,forward midfield,ok,,exceptional,galvanised,assured,156
+38,post,8,J Salako,right winger,ok,,exceptional,galvanised,bold,76
+38,post,9,C Armstrong,centre forward,ok,,exceptional,galvanised,bold,170
+38,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,unbeatable,44
+38,post,11,B Dyer,centre forward,ok,,total,can run all day,nervous,126
+38,post,12,A Preece,left midfield,ok,,very fit,energetic,acceptable,120
+38,post,13,B Bowry,right back,ok,,not quite fit,mobile,none,33
+38,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,none,0
+38,post,15,E Young,centre back,ok,,very fit,energetic,none,16
+38,post,16,R Pitcher,right back,out,injured,injured,can't play,brimming,105
+38,post,17,J Vincent,left back,ok,,excellent,full of life,none,155
+38,post,18,C Coleman,centre back,ok,,very fit,energetic,demoralised,34
+39,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,ok,42
+39,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,ebullient,135
+39,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,assured,114
+39,pre,4,D Gordon,left back,ok,,exceptional,galvanised,very confident,186
+39,pre,5,G Southgate,right back,ok,,superb,full of zip,fine,27
+39,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,not bad,86
+39,pre,7,R Newman,forward midfield,ok,,exceptional,galvanised,assured,156
+39,pre,8,J Salako,right winger,ok,,exceptional,galvanised,bold,76
+39,pre,9,C Armstrong,centre forward,ok,,exceptional,galvanised,bold,170
+39,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,unbeatable,44
+39,pre,11,B Dyer,centre forward,ok,,total,can run all day,nervous,126
+39,pre,12,A Preece,left midfield,ok,,very fit,energetic,acceptable,120
+39,pre,13,B Bowry,right back,ok,,not quite fit,mobile,none,33
+39,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,none,0
+39,pre,15,E Young,centre back,ok,,very fit,energetic,none,16
+39,pre,16,R Pitcher,right back,out,injured,injured,can't play,brimming,105
+39,pre,17,J Vincent,left back,ok,,excellent,full of life,none,155
+39,pre,18,C Coleman,centre back,ok,,very fit,energetic,demoralised,34
+39,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,ok,41
+39,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,ebullient,134
+39,post,3,D Patterson,centre back,ok,,exceptional,galvanised,assured,113
+39,post,4,D Gordon,left back,ok,,exceptional,galvanised,very confident,185
+39,post,5,G Southgate,right back,ok,,superb,full of zip,fine,26
+39,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,not bad,85
+39,post,7,R Newman,forward midfield,ok,,exceptional,galvanised,assured,155
+39,post,8,J Salako,right winger,ok,,exceptional,galvanised,bold,75
+39,post,9,C Armstrong,centre forward,ok,,exceptional,galvanised,bold,169
+39,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,unbeatable,43
+39,post,11,B Dyer,centre forward,ok,,total,can run all day,nervous,125
+39,post,12,A Preece,left midfield,ok,,very fit,energetic,acceptable,119
+39,post,13,B Bowry,right back,ok,,not quite fit,mobile,none,32
+39,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,none,0
+39,post,15,E Young,centre back,ok,,very fit,energetic,none,15
+39,post,16,R Pitcher,right back,out,injured,injured,can't play,brimming,104
+39,post,17,J Vincent,left back,ok,,excellent,full of life,none,154
+39,post,18,C Coleman,centre back,ok,,very fit,energetic,demoralised,33
+40,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,ok,41
+40,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,ebullient,134
+40,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,assured,113
+40,pre,4,D Gordon,left back,ok,,exceptional,galvanised,very confident,185
+40,pre,5,G Southgate,right back,ok,,superb,full of zip,fine,26
+40,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,not bad,85
+40,pre,7,R Newman,forward midfield,ok,,exceptional,galvanised,assured,155
+40,pre,8,J Salako,right winger,ok,,exceptional,galvanised,bold,75
+40,pre,9,C Armstrong,centre forward,ok,,exceptional,galvanised,bold,169
+40,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,unbeatable,43
+40,pre,11,B Dyer,centre forward,ok,,total,can run all day,nervous,125
+40,pre,12,A Preece,left midfield,ok,,very fit,energetic,acceptable,119
+40,pre,13,B Bowry,right back,ok,,not quite fit,mobile,none,32
+40,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,none,0
+40,pre,15,E Young,centre back,ok,,very fit,energetic,none,15
+40,pre,16,R Pitcher,right back,out,injured,injured,can't play,brimming,104
+40,pre,17,J Vincent,left back,ok,,excellent,full of life,none,154
+40,pre,18,C Coleman,centre back,ok,,very fit,energetic,demoralised,33
+40,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,not bad,40
+40,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,bold,133
+40,post,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,112
+40,post,4,D Gordon,left back,ok,,exceptional,galvanised,bold,184
+40,post,5,G Southgate,right back,ok,,exceptional,galvanised,positive,25
+40,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,not bad,84
+40,post,7,A Preece,left midfield,ok,,very fit,energetic,assured,118
+40,post,8,R Newman,forward midfield,ok,,exceptional,galvanised,assured,154
+40,post,9,J Salako,right winger,ok,,exceptional,galvanised,bold,74
+40,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,over-confident,42
+40,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,bold,168
+40,post,12,B Dyer,centre forward,ok,,total,can run all day,nervous,124
+40,post,13,B Bowry,right back,ok,,not quite fit,mobile,none,31
+40,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,none,0
+40,post,15,E Young,centre back,ok,,fit,very lively,none,14
+40,post,16,R Pitcher,right back,out,injured,injured,can't play,bold,103
+40,post,17,J Vincent,left back,ok,,superb,full of zip,none,153
+40,post,18,C Coleman,centre back,ok,,very fit,energetic,none,32
+41,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,not bad,40
+41,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,bold,133
+41,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,112
+41,pre,4,D Gordon,left back,ok,,exceptional,galvanised,bold,184
+41,pre,5,G Southgate,right back,ok,,exceptional,galvanised,positive,25
+41,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,not bad,84
+41,pre,7,A Preece,left midfield,ok,,very fit,energetic,assured,118
+41,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,assured,154
+41,pre,9,J Salako,right winger,ok,,exceptional,galvanised,bold,74
+41,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,over-confident,42
+41,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,bold,168
+41,pre,12,B Dyer,centre forward,ok,,total,can run all day,nervous,124
+41,pre,13,B Bowry,right back,ok,,not quite fit,mobile,none,31
+41,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,none,0
+41,pre,15,E Young,centre back,ok,,fit,very lively,none,14
+41,pre,16,R Pitcher,right back,out,injured,injured,can't play,bold,103
+41,pre,17,J Vincent,left back,ok,,superb,full of zip,none,153
+41,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,32
+41,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,ok,39
+41,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,very confident,132
+41,post,3,D Patterson,centre back,ok,,exceptional,galvanised,bold,111
+41,post,4,D Gordon,left back,ok,,exceptional,galvanised,very confident,183
+41,post,5,G Southgate,right back,ok,,exceptional,galvanised,acceptable,24
+41,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,not bad,83
+41,post,7,A Preece,left midfield,ok,,excellent,full of life,assured,117
+41,post,8,R Newman,forward midfield,ok,,exceptional,galvanised,positive,153
+41,post,9,J Salako,right winger,ok,,exceptional,galvanised,very confident,73
+41,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,unbeatable,41
+41,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,bold,167
+41,post,12,B Dyer,centre forward,ok,,total,hyperactive,scared,123
+41,post,13,B Bowry,right back,ok,,reasonable,lively,none,30
+41,post,14,F Bunce,goalkeeper,ok,,fit,very lively,none,0
+41,post,15,E Young,centre back,ok,,very fit,energetic,none,13
+41,post,16,R Pitcher,right back,ok,,could be worse,very tired,bold,102
+41,post,17,J Vincent,left back,ok,,excellent,full of life,none,152
+41,post,18,C Coleman,centre back,ok,,very fit,energetic,none,31
+42,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,ok,39
+42,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,very confident,132
+42,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,bold,111
+42,pre,4,D Gordon,left back,ok,,exceptional,galvanised,very confident,183
+42,pre,5,G Southgate,right back,ok,,exceptional,galvanised,acceptable,24
+42,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,not bad,83
+42,pre,7,A Preece,left midfield,ok,,excellent,full of life,assured,117
+42,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,positive,153
+42,pre,9,J Salako,right winger,ok,,exceptional,galvanised,very confident,73
+42,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,unbeatable,41
+42,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,bold,167
+42,pre,12,B Dyer,centre forward,ok,,total,hyperactive,scared,123
+42,pre,13,B Bowry,right back,ok,,reasonable,lively,none,30
+42,pre,14,F Bunce,goalkeeper,ok,,fit,very lively,none,0
+42,pre,15,E Young,centre back,ok,,very fit,energetic,none,13
+42,pre,16,R Pitcher,right back,ok,,could be worse,very tired,bold,102
+42,pre,17,J Vincent,left back,ok,,excellent,full of life,none,152
+42,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,31
+42,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,could be worse,38
+42,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,very confident,131
+42,post,3,D Patterson,centre back,ok,,exceptional,galvanised,very confident,110
+42,post,4,D Gordon,left back,ok,,exceptional,galvanised,jocular,182
+42,post,5,G Southgate,right back,ok,,exceptional,galvanised,fine,23
+42,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,82
+42,post,7,A Preece,left midfield,ok,,exceptional,galvanised,confident,116
+42,post,8,R Newman,forward midfield,ok,,exceptional,galvanised,positive,152
+42,post,9,J Salako,right winger,ok,,exceptional,galvanised,confident,72
+42,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,unbeatable,40
+42,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,ebullient,166
+42,post,12,B Dyer,centre forward,ok,,total,can run all day,scared,122
+42,post,13,B Bowry,right back,ok,,reasonable,lively,demoralised,29
+42,post,14,F Bunce,goalkeeper,ok,,fit,very lively,none,0
+42,post,15,E Young,centre back,ok,,very fit,energetic,none,12
+42,post,16,R Pitcher,right back,ok,,lacking,done in,confident,101
+42,post,17,J Vincent,left back,ok,,excellent,full of life,none,151
+42,post,18,C Coleman,centre back,ok,,very fit,energetic,none,30
+43,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,could be worse,38
+43,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,very confident,131
+43,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,very confident,110
+43,pre,4,D Gordon,left back,ok,,exceptional,galvanised,jocular,182
+43,pre,5,G Southgate,right back,ok,,exceptional,galvanised,fine,23
+43,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,82
+43,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,confident,116
+43,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,positive,152
+43,pre,9,J Salako,right winger,ok,,exceptional,galvanised,confident,72
+43,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,unbeatable,40
+43,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,ebullient,166
+43,pre,12,B Dyer,centre forward,ok,,total,can run all day,scared,122
+43,pre,13,B Bowry,right back,ok,,reasonable,lively,demoralised,29
+43,pre,14,F Bunce,goalkeeper,ok,,fit,very lively,none,0
+43,pre,15,E Young,centre back,ok,,very fit,energetic,none,12
+43,pre,16,R Pitcher,right back,ok,,lacking,done in,confident,101
+43,pre,17,J Vincent,left back,ok,,excellent,full of life,none,151
+43,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,30
+43,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,could be worse,37
+43,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,very confident,130
+43,post,3,D Patterson,centre back,ok,,exceptional,galvanised,very confident,109
+43,post,4,D Gordon,left back,ok,,exceptional,galvanised,jocular,181
+43,post,5,G Southgate,right back,ok,,exceptional,galvanised,fine,22
+43,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,81
+43,post,7,A Preece,left midfield,ok,,exceptional,galvanised,confident,115
+43,post,8,R Newman,forward midfield,ok,,exceptional,galvanised,positive,151
+43,post,9,J Salako,right winger,ok,,exceptional,galvanised,confident,71
+43,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,unbeatable,39
+43,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,ebullient,165
+43,post,12,B Dyer,centre forward,ok,,total,can run all day,scared,121
+43,post,13,B Bowry,right back,ok,,reasonable,lively,demoralised,28
+43,post,14,F Bunce,goalkeeper,ok,,fit,very lively,none,0
+43,post,15,E Young,centre back,ok,,very fit,energetic,none,11
+43,post,16,R Pitcher,right back,ok,,lacking,done in,confident,100
+43,post,17,J Vincent,left back,ok,,excellent,full of life,none,150
+43,post,18,C Coleman,centre back,ok,,very fit,energetic,none,29
+44,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,could be worse,37
+44,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,very confident,130
+44,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,very confident,109
+44,pre,4,D Gordon,left back,ok,,exceptional,galvanised,jocular,181
+44,pre,5,G Southgate,right back,ok,,exceptional,galvanised,fine,22
+44,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,81
+44,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,confident,115
+44,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,positive,151
+44,pre,9,J Salako,right winger,ok,,exceptional,galvanised,confident,71
+44,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,unbeatable,39
+44,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,ebullient,165
+44,pre,12,B Dyer,centre forward,ok,,total,can run all day,scared,121
+44,pre,13,B Bowry,right back,ok,,reasonable,lively,demoralised,28
+44,pre,14,F Bunce,goalkeeper,ok,,fit,very lively,none,0
+44,pre,15,E Young,centre back,ok,,very fit,energetic,none,11
+44,pre,16,R Pitcher,right back,ok,,lacking,done in,confident,100
+44,pre,17,J Vincent,left back,ok,,excellent,full of life,none,150
+44,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,29
+44,post,1,N Martyn,goalkeeper,ok,,supreme,electrified,ok,36
+44,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,very confident,129
+44,post,3,D Patterson,centre back,ok,,exceptional,galvanised,very confident,108
+44,post,4,D Gordon,left back,ok,,exceptional,galvanised,confident,180
+44,post,5,G Southgate,right back,ok,,exceptional,galvanised,fine,21
+44,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,average,80
+44,post,7,A Preece,left midfield,ok,,exceptional,galvanised,confident,114
+44,post,8,R Newman,forward midfield,ok,,exceptional,galvanised,assured,150
+44,post,9,J Salako,right winger,ok,,supreme,electrified,confident,70
+44,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,sky high,38
+44,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,very confident,164
+44,post,12,B Dyer,centre forward,ok,,total,hyperactive,worried,120
+44,post,13,B Bowry,right back,ok,,above average,active,demoralised,27
+44,post,14,F Bunce,goalkeeper,ok,,quite fit,animated,none,0
+44,post,15,E Young,centre back,ok,,very fit,energetic,none,10
+44,post,16,R Pitcher,right back,ok,,lacking,done in,assured,99
+44,post,17,J Vincent,left back,ok,,match fit,vivacious,demoralised,149
+44,post,18,C Coleman,centre back,ok,,very fit,energetic,none,28
+45,pre,1,N Martyn,goalkeeper,ok,,supreme,electrified,ok,36
+45,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,very confident,129
+45,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,very confident,108
+45,pre,4,D Gordon,left back,ok,,exceptional,galvanised,confident,180
+45,pre,5,G Southgate,right back,ok,,exceptional,galvanised,fine,21
+45,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,average,80
+45,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,confident,114
+45,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,assured,150
+45,pre,9,J Salako,right winger,ok,,supreme,electrified,confident,70
+45,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,sky high,38
+45,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,very confident,164
+45,pre,12,B Dyer,centre forward,ok,,total,hyperactive,worried,120
+45,pre,13,B Bowry,right back,ok,,above average,active,demoralised,27
+45,pre,14,F Bunce,goalkeeper,ok,,quite fit,animated,none,0
+45,pre,15,E Young,centre back,ok,,very fit,energetic,none,10
+45,pre,16,R Pitcher,right back,ok,,lacking,done in,assured,99
+45,pre,17,J Vincent,left back,ok,,match fit,vivacious,demoralised,149
+45,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,28
+45,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,ok,35
+45,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,jocular,128
+45,post,3,D Patterson,centre back,ok,,exceptional,galvanised,very confident,107
+45,post,4,D Gordon,left back,ok,,exceptional,galvanised,jocular,179
+45,post,5,G Southgate,right back,ok,,exceptional,galvanised,acceptable,20
+45,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,not bad,79
+45,post,7,A Preece,left midfield,ok,,exceptional,galvanised,confident,113
+45,post,8,J Salako,right winger,ok,,supreme,electrified,confident,69
+45,post,9,B Dyer,centre forward,ok,,total,can run all day,nervous,119
+45,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,sky high,37
+45,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,jocular,163
+45,post,12,R Newman,forward midfield,ok,,exceptional,galvanised,assured,149
+45,post,13,B Bowry,right back,ok,,not quite fit,mobile,overawed,26
+45,post,14,F Bunce,goalkeeper,ok,,not quite fit,mobile,demoralised,0
+45,post,16,R Pitcher,right back,ok,,could be worse,very tired,acceptable,98
+45,post,17,J Vincent,left back,ok,,very fit,energetic,none,148
+45,post,18,C Coleman,centre back,ok,,very fit,energetic,none,27
+46,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,ok,35
+46,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,jocular,128
+46,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,very confident,107
+46,pre,4,D Gordon,left back,ok,,exceptional,galvanised,jocular,179
+46,pre,5,G Southgate,right back,ok,,exceptional,galvanised,acceptable,20
+46,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,not bad,79
+46,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,confident,113
+46,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,assured,149
+46,pre,9,J Salako,right winger,ok,,supreme,electrified,confident,69
+46,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,sky high,37
+46,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,jocular,163
+46,pre,12,B Dyer,centre forward,ok,,total,can run all day,nervous,119
+46,pre,13,B Bowry,right back,ok,,not quite fit,mobile,overawed,26
+46,pre,14,F Bunce,goalkeeper,ok,,not quite fit,mobile,demoralised,0
+46,pre,16,R Pitcher,right back,ok,,could be worse,very tired,acceptable,98
+46,pre,17,J Vincent,left back,ok,,very fit,energetic,none,148
+46,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,27
+46,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,ok,34
+46,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,jocular,127
+46,post,3,D Patterson,centre back,ok,,exceptional,galvanised,very confident,106
+46,post,4,D Gordon,left back,ok,,exceptional,galvanised,jocular,178
+46,post,5,G Southgate,right back,ok,,exceptional,galvanised,acceptable,19
+46,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,not bad,78
+46,post,7,A Preece,left midfield,ok,,exceptional,galvanised,confident,112
+46,post,8,R Newman,forward midfield,ok,,exceptional,galvanised,assured,148
+46,post,9,J Salako,right winger,ok,,supreme,electrified,confident,68
+46,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,sky high,36
+46,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,jocular,162
+46,post,12,B Dyer,centre forward,ok,,total,can run all day,nervous,118
+46,post,13,B Bowry,right back,ok,,not quite fit,mobile,overawed,25
+46,post,14,F Bunce,goalkeeper,ok,,not quite fit,mobile,demoralised,0
+46,post,16,R Pitcher,right back,ok,,could be worse,very tired,acceptable,97
+46,post,17,J Vincent,left back,ok,,very fit,energetic,none,147
+46,post,18,C Coleman,centre back,ok,,very fit,energetic,none,26
+47,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,ok,34
+47,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,jocular,127
+47,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,very confident,106
+47,pre,4,D Gordon,left back,ok,,exceptional,galvanised,jocular,178
+47,pre,5,G Southgate,right back,ok,,exceptional,galvanised,acceptable,19
+47,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,not bad,78
+47,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,confident,112
+47,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,assured,148
+47,pre,9,J Salako,right winger,ok,,supreme,electrified,confident,68
+47,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,sky high,36
+47,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,jocular,162
+47,pre,12,B Dyer,centre forward,ok,,total,can run all day,nervous,118
+47,pre,13,B Bowry,right back,ok,,not quite fit,mobile,overawed,25
+47,pre,14,F Bunce,goalkeeper,ok,,not quite fit,mobile,demoralised,0
+47,pre,16,R Pitcher,right back,ok,,could be worse,very tired,acceptable,97
+47,pre,17,J Vincent,left back,ok,,very fit,energetic,none,147
+47,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,26
+47,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,ok,33
+47,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,bold,126
+47,post,3,D Patterson,centre back,ok,,exceptional,galvanised,jocular,105
+47,post,4,D Gordon,left back,ok,,exceptional,galvanised,very confident,177
+47,post,5,G Southgate,right back,ok,,exceptional,galvanised,assured,18
+47,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,not bad,77
+47,post,7,A Preece,left midfield,ok,,exceptional,galvanised,jocular,111
+47,post,8,R Newman,forward midfield,ok,,exceptional,galvanised,confident,147
+47,post,9,J Salako,right winger,ok,,exceptional,galvanised,jocular,67
+47,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,phenomenal,35
+47,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,ebullient,161
+47,post,12,B Dyer,centre forward,ok,,total,can run all day,nervous,117
+47,post,13,B Bowry,right back,ok,,not quite fit,mobile,overawed,24
+47,post,14,F Bunce,goalkeeper,ok,,reasonable,lively,demoralised,0
+47,post,16,R Pitcher,right back,ok,,could be worse,very tired,average,96
+47,post,17,J Vincent,left back,ok,,match fit,vivacious,none,146
+47,post,18,C Coleman,centre back,ok,,very fit,energetic,none,25
+48,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,ok,33
+48,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,bold,126
+48,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,jocular,105
+48,pre,4,D Gordon,left back,ok,,exceptional,galvanised,very confident,177
+48,pre,5,G Southgate,right back,ok,,exceptional,galvanised,assured,18
+48,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,not bad,77
+48,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,jocular,111
+48,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,confident,147
+48,pre,9,J Salako,right winger,ok,,exceptional,galvanised,jocular,67
+48,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,phenomenal,35
+48,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,ebullient,161
+48,pre,12,B Dyer,centre forward,ok,,total,can run all day,nervous,117
+48,pre,13,B Bowry,right back,ok,,not quite fit,mobile,overawed,24
+48,pre,14,F Bunce,goalkeeper,ok,,reasonable,lively,demoralised,0
+48,pre,16,R Pitcher,right back,ok,,could be worse,very tired,average,96
+48,pre,17,J Vincent,left back,ok,,match fit,vivacious,none,146
+48,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,25
+48,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,ok,32
+48,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,bold,125
+48,post,3,D Patterson,centre back,ok,,exceptional,galvanised,jocular,104
+48,post,4,D Gordon,left back,ok,,exceptional,galvanised,very confident,176
+48,post,5,G Southgate,right back,ok,,exceptional,galvanised,assured,17
+48,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,not bad,76
+48,post,7,A Preece,left midfield,ok,,exceptional,galvanised,jocular,110
+48,post,8,R Newman,forward midfield,ok,,exceptional,galvanised,confident,146
+48,post,9,J Salako,right winger,ok,,exceptional,galvanised,jocular,66
+48,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,phenomenal,34
+48,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,ebullient,160
+48,post,12,B Dyer,centre forward,ok,,total,can run all day,nervous,116
+48,post,13,B Bowry,right back,ok,,not quite fit,mobile,overawed,23
+48,post,14,F Bunce,goalkeeper,ok,,reasonable,lively,demoralised,0
+48,post,16,R Pitcher,right back,ok,,could be worse,very tired,average,95
+48,post,17,J Vincent,left back,ok,,match fit,vivacious,none,145
+48,post,18,C Coleman,centre back,ok,,very fit,energetic,none,24
+49,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,ok,32
+49,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,bold,125
+49,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,jocular,104
+49,pre,4,D Gordon,left back,ok,,exceptional,galvanised,very confident,176
+49,pre,5,G Southgate,right back,ok,,exceptional,galvanised,assured,17
+49,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,not bad,76
+49,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,jocular,110
+49,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,confident,146
+49,pre,9,J Salako,right winger,ok,,exceptional,galvanised,jocular,66
+49,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,phenomenal,34
+49,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,ebullient,160
+49,pre,12,B Dyer,centre forward,ok,,total,can run all day,nervous,116
+49,pre,13,B Bowry,right back,ok,,not quite fit,mobile,overawed,23
+49,pre,14,F Bunce,goalkeeper,ok,,reasonable,lively,demoralised,0
+49,pre,16,R Pitcher,right back,ok,,could be worse,very tired,average,95
+49,pre,17,J Vincent,left back,ok,,match fit,vivacious,none,145
+49,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,24
+49,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,could be worse,31
+49,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,jocular,124
+49,post,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,103
+49,post,4,D Gordon,left back,ok,,exceptional,galvanised,confident,175
+49,post,5,G Southgate,right back,ok,,exceptional,galvanised,assured,16
+49,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,75
+49,post,7,A Preece,left midfield,ok,,exceptional,galvanised,jocular,109
+49,post,8,R Newman,forward midfield,ok,,exceptional,galvanised,assured,145
+49,post,9,J Salako,right winger,ok,,exceptional,galvanised,assured,65
+49,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,brimming,33
+49,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,ebullient,159
+49,post,12,B Dyer,centre forward,ok,,total,can run all day,scared,115
+49,post,13,B Bowry,right back,ok,,not quite fit,mobile,overawed,22
+49,post,14,F Bunce,goalkeeper,ok,,reasonable,lively,demoralised,0
+49,post,16,R Pitcher,right back,ok,,not bad,tired,fine,94
+49,post,17,J Vincent,left back,ok,,very fit,energetic,none,144
+49,post,18,C Coleman,centre back,ok,,match fit,vivacious,none,23
+50,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,could be worse,31
+50,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,jocular,124
+50,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,103
+50,pre,4,D Gordon,left back,ok,,exceptional,galvanised,confident,175
+50,pre,5,G Southgate,right back,ok,,exceptional,galvanised,assured,16
+50,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,75
+50,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,jocular,109
+50,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,assured,145
+50,pre,9,J Salako,right winger,ok,,exceptional,galvanised,assured,65
+50,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,brimming,33
+50,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,ebullient,159
+50,pre,12,B Dyer,centre forward,ok,,total,can run all day,scared,115
+50,pre,13,B Bowry,right back,ok,,not quite fit,mobile,overawed,22
+50,pre,14,F Bunce,goalkeeper,ok,,reasonable,lively,demoralised,0
+50,pre,16,R Pitcher,right back,ok,,not bad,tired,fine,94
+50,pre,17,J Vincent,left back,ok,,very fit,energetic,none,144
+50,pre,18,C Coleman,centre back,ok,,match fit,vivacious,none,23
+50,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,not bad,30
+50,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,confident,123
+50,post,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,102
+50,post,4,D Gordon,left back,ok,,exceptional,galvanised,jocular,174
+50,post,5,G Southgate,right back,ok,,exceptional,galvanised,assured,15
+50,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,74
+50,post,7,A Preece,left midfield,ok,,exceptional,galvanised,jocular,108
+50,post,8,R Newman,forward midfield,ok,,exceptional,galvanised,assured,144
+50,post,9,J Salako,right winger,ok,,exceptional,galvanised,positive,64
+50,post,10,I Dowie,centre forward,ok,,supreme,electrified,very confident,32
+50,post,11,B Dyer,centre forward,ok,,total,can run all day,shaky,114
+50,post,12,C Armstrong,centre forward,ok,,exceptional,galvanised,bold,158
+50,post,13,B Bowry,right back,ok,,quite fit,animated,demoralised,21
+50,post,14,F Bunce,goalkeeper,ok,,quite fit,animated,none,0
+50,post,16,R Pitcher,right back,ok,,acceptable,below par,acceptable,93
+50,post,17,J Vincent,left back,ok,,very fit,energetic,demoralised,143
+50,post,18,C Coleman,centre back,ok,,very fit,energetic,none,22
+51,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,not bad,30
+51,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,confident,123
+51,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,102
+51,pre,4,D Gordon,left back,ok,,exceptional,galvanised,jocular,174
+51,pre,5,G Southgate,right back,ok,,exceptional,galvanised,assured,15
+51,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,74
+51,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,jocular,108
+51,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,assured,144
+51,pre,9,J Salako,right winger,ok,,exceptional,galvanised,positive,64
+51,pre,10,I Dowie,centre forward,ok,,supreme,electrified,very confident,32
+51,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,bold,158
+51,pre,12,B Dyer,centre forward,ok,,total,can run all day,shaky,114
+51,pre,13,B Bowry,right back,ok,,quite fit,animated,demoralised,21
+51,pre,14,F Bunce,goalkeeper,ok,,quite fit,animated,none,0
+51,pre,16,R Pitcher,right back,ok,,acceptable,below par,acceptable,93
+51,pre,17,J Vincent,left back,ok,,very fit,energetic,demoralised,143
+51,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,22
+51,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,not bad,29
+51,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,confident,122
+51,post,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,101
+51,post,4,D Gordon,left back,ok,,exceptional,galvanised,jocular,173
+51,post,5,G Southgate,right back,ok,,exceptional,galvanised,assured,14
+51,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,73
+51,post,7,A Preece,left midfield,ok,,exceptional,galvanised,jocular,107
+51,post,8,R Newman,forward midfield,ok,,exceptional,galvanised,assured,143
+51,post,9,J Salako,right winger,ok,,exceptional,galvanised,positive,63
+51,post,10,I Dowie,centre forward,ok,,supreme,electrified,very confident,31
+51,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,bold,157
+51,post,12,B Dyer,centre forward,ok,,total,can run all day,shaky,113
+51,post,13,B Bowry,right back,ok,,quite fit,animated,demoralised,20
+51,post,14,F Bunce,goalkeeper,ok,,quite fit,animated,none,0
+51,post,16,R Pitcher,right back,ok,,acceptable,below par,acceptable,92
+51,post,17,J Vincent,left back,ok,,very fit,energetic,demoralised,142
+51,post,18,C Coleman,centre back,ok,,very fit,energetic,none,21
+52,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,not bad,29
+52,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,confident,122
+52,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,101
+52,pre,4,D Gordon,left back,ok,,exceptional,galvanised,jocular,173
+52,pre,5,G Southgate,right back,ok,,exceptional,galvanised,assured,14
+52,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,ok,73
+52,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,jocular,107
+52,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,assured,143
+52,pre,9,J Salako,right winger,ok,,exceptional,galvanised,positive,63
+52,pre,10,I Dowie,centre forward,ok,,supreme,electrified,very confident,31
+52,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,bold,157
+52,pre,12,B Dyer,centre forward,ok,,total,can run all day,shaky,113
+52,pre,13,B Bowry,right back,ok,,quite fit,animated,demoralised,20
+52,pre,14,F Bunce,goalkeeper,ok,,quite fit,animated,none,0
+52,pre,16,R Pitcher,right back,ok,,acceptable,below par,acceptable,92
+52,pre,17,J Vincent,left back,ok,,very fit,energetic,demoralised,142
+52,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,21
+52,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,lacking,28
+52,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,positive,121
+52,post,3,D Patterson,centre back,ok,,exceptional,galvanised,jocular,100
+52,post,4,D Gordon,left back,ok,,exceptional,galvanised,fine,172
+52,post,5,G Southgate,right back,ok,,exceptional,galvanised,acceptable,13
+52,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,could be worse,72
+52,post,7,A Preece,left midfield,ok,,supreme,electrified,assured,106
+52,post,8,J Salako,right winger,ok,,exceptional,galvanised,assured,62
+52,post,9,B Dyer,centre forward,ok,,total,can run all day,lacking,112
+52,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,jocular,30
+52,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,very confident,156
+52,post,12,R Newman,forward midfield,ok,,exceptional,galvanised,assured,142
+52,post,13,B Bowry,right back,ok,,fit,very lively,none,19
+52,post,14,F Bunce,goalkeeper,ok,,not quite fit,mobile,demoralised,0
+52,post,16,R Pitcher,right back,ok,,adequate,fairly tired,fine,91
+52,post,17,J Vincent,left back,ok,,very fit,energetic,none,141
+52,post,18,C Coleman,centre back,ok,,very fit,energetic,none,20
+53,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,lacking,28
+53,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,positive,121
+53,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,jocular,100
+53,pre,4,D Gordon,left back,ok,,exceptional,galvanised,fine,172
+53,pre,5,G Southgate,right back,ok,,exceptional,galvanised,acceptable,13
+53,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,could be worse,72
+53,pre,7,A Preece,left midfield,ok,,supreme,electrified,assured,106
+53,pre,8,J Salako,right winger,ok,,exceptional,galvanised,assured,62
+53,pre,9,B Dyer,centre forward,ok,,total,can run all day,lacking,112
+53,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,jocular,30
+53,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,very confident,156
+53,pre,12,R Newman,forward midfield,ok,,exceptional,galvanised,assured,142
+53,pre,13,B Bowry,right back,ok,,fit,very lively,none,19
+53,pre,14,F Bunce,goalkeeper,ok,,not quite fit,mobile,demoralised,0
+53,pre,16,R Pitcher,right back,ok,,adequate,fairly tired,fine,91
+53,pre,17,J Vincent,left back,ok,,very fit,energetic,none,141
+53,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,20
+53,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,lacking,27
+53,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,positive,120
+53,post,3,D Patterson,centre back,ok,,exceptional,galvanised,jocular,99
+53,post,4,D Gordon,left back,ok,,exceptional,galvanised,fine,171
+53,post,5,G Southgate,right back,ok,,exceptional,galvanised,acceptable,12
+53,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,could be worse,71
+53,post,7,A Preece,left midfield,ok,,supreme,electrified,assured,105
+53,post,8,J Salako,right winger,ok,,exceptional,galvanised,assured,61
+53,post,9,B Dyer,centre forward,ok,,total,can run all day,lacking,111
+53,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,jocular,29
+53,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,very confident,155
+53,post,12,R Newman,forward midfield,ok,,exceptional,galvanised,assured,141
+53,post,13,B Bowry,right back,ok,,fit,very lively,none,18
+53,post,14,F Bunce,goalkeeper,ok,,not quite fit,mobile,demoralised,0
+53,post,16,R Pitcher,right back,ok,,adequate,fairly tired,fine,90
+53,post,17,J Vincent,left back,ok,,very fit,energetic,none,140
+53,post,18,C Coleman,centre back,ok,,very fit,energetic,none,19
+54,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,lacking,27
+54,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,positive,120
+54,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,jocular,99
+54,pre,4,D Gordon,left back,ok,,exceptional,galvanised,fine,171
+54,pre,5,G Southgate,right back,ok,,exceptional,galvanised,acceptable,12
+54,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,could be worse,71
+54,pre,7,A Preece,left midfield,ok,,supreme,electrified,assured,105
+54,pre,8,J Salako,right winger,ok,,exceptional,galvanised,assured,61
+54,pre,9,B Dyer,centre forward,ok,,total,can run all day,lacking,111
+54,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,jocular,29
+54,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,very confident,155
+54,pre,12,R Newman,forward midfield,ok,,exceptional,galvanised,assured,141
+54,pre,13,B Bowry,right back,ok,,fit,very lively,none,18
+54,pre,14,F Bunce,goalkeeper,ok,,not quite fit,mobile,demoralised,0
+54,pre,16,R Pitcher,right back,ok,,adequate,fairly tired,fine,90
+54,pre,17,J Vincent,left back,ok,,very fit,energetic,none,140
+54,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,19
+54,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,lacking,26
+54,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,acceptable,119
+54,post,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,98
+54,post,4,D Gordon,left back,ok,,exceptional,galvanised,average,170
+54,post,5,G Southgate,right back,ok,,exceptional,galvanised,positive,11
+54,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,below par,70
+54,post,7,A Preece,left midfield,ok,,exceptional,galvanised,assured,104
+54,post,8,J Salako,right winger,ok,,exceptional,galvanised,acceptable,60
+54,post,9,B Dyer,centre forward,ok,,total,can run all day,lacking,110
+54,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,confident,28
+54,post,11,C Armstrong,centre forward,ok,,supreme,electrified,jocular,154
+54,post,12,R Newman,forward midfield,ok,,exceptional,galvanised,assured,140
+54,post,13,B Bowry,right back,ok,,very fit,energetic,demoralised,17
+54,post,14,F Bunce,goalkeeper,ok,,fit,very lively,none,0
+54,post,16,R Pitcher,right back,ok,,adequate,fairly tired,not bad,89
+54,post,17,J Vincent,left back,ok,,fit,very lively,none,139
+54,post,18,C Coleman,centre back,ok,,very fit,energetic,none,18
+55,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,lacking,26
+55,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,acceptable,119
+55,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,confident,98
+55,pre,4,D Gordon,left back,ok,,exceptional,galvanised,average,170
+55,pre,5,G Southgate,right back,ok,,exceptional,galvanised,positive,11
+55,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,below par,70
+55,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,assured,104
+55,pre,8,J Salako,right winger,ok,,exceptional,galvanised,acceptable,60
+55,pre,9,B Dyer,centre forward,ok,,total,can run all day,lacking,110
+55,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,confident,28
+55,pre,11,C Armstrong,centre forward,ok,,supreme,electrified,jocular,154
+55,pre,12,R Newman,forward midfield,ok,,exceptional,galvanised,assured,140
+55,pre,13,B Bowry,right back,ok,,very fit,energetic,demoralised,17
+55,pre,14,F Bunce,goalkeeper,ok,,fit,very lively,none,0
+55,pre,16,R Pitcher,right back,ok,,adequate,fairly tired,not bad,89
+55,pre,17,J Vincent,left back,ok,,fit,very lively,none,139
+55,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,18
+55,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,average,25
+55,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,over-confident,118
+55,post,3,D Patterson,centre back,ok,,exceptional,galvanised,jocular,97
+55,post,4,D Gordon,left back,ok,,exceptional,galvanised,assured,169
+55,post,5,G Southgate,right back,ok,,supreme,electrified,positive,174
+55,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,average,69
+55,post,7,A Preece,left midfield,ok,,exceptional,galvanised,confident,103
+55,post,8,J Salako,right winger,ok,,exceptional,galvanised,assured,59
+55,post,9,B Dyer,centre forward,ok,,total,can run all day,ok,109
+55,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,ebullient,27
+55,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,bold,153
+55,post,12,R Newman,forward midfield,ok,,exceptional,galvanised,positive,139
+55,post,13,B Bowry,right back,ok,,fit,very lively,overawed,16
+55,post,14,F Bunce,goalkeeper,ok,,very fit,energetic,none,0
+55,post,16,R Pitcher,right back,ok,,acceptable,below par,not bad,88
+55,post,17,J Vincent,left back,ok,,quite fit,animated,none,138
+55,post,18,C Coleman,centre back,ok,,very fit,energetic,none,17
+56,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,average,25
+56,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,over-confident,118
+56,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,jocular,97
+56,pre,4,D Gordon,left back,ok,,exceptional,galvanised,assured,169
+56,pre,5,G Southgate,right back,ok,,supreme,electrified,positive,174
+56,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,average,69
+56,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,confident,103
+56,pre,8,J Salako,right winger,ok,,exceptional,galvanised,assured,59
+56,pre,9,B Dyer,centre forward,ok,,total,can run all day,ok,109
+56,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,ebullient,27
+56,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,bold,153
+56,pre,12,R Newman,forward midfield,ok,,exceptional,galvanised,positive,139
+56,pre,13,B Bowry,right back,ok,,fit,very lively,overawed,16
+56,pre,14,F Bunce,goalkeeper,ok,,very fit,energetic,none,0
+56,pre,16,R Pitcher,right back,ok,,acceptable,below par,not bad,88
+56,pre,17,J Vincent,left back,ok,,quite fit,animated,none,138
+56,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,17
+56,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,acceptable,24
+56,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,over-confident,117
+56,post,3,D Patterson,centre back,ok,,exceptional,galvanised,assured,96
+56,post,4,D Gordon,left back,ok,,supreme,electrified,bold,168
+56,post,5,G Southgate,right back,ok,,exceptional,galvanised,jocular,173
+56,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,positive,68
+56,post,7,A Preece,left midfield,ok,,exceptional,galvanised,ebullient,102
+56,post,8,R Newman,forward midfield,ok,,exceptional,galvanised,assured,138
+56,post,9,J Salako,right winger,ok,,exceptional,galvanised,ebullient,58
+56,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,unbeatable,26
+56,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,very confident,152
+56,post,12,B Dyer,centre forward,ok,,total,can run all day,not bad,108
+56,post,13,B Bowry,right back,ok,,very fit,energetic,overawed,15
+56,post,14,F Bunce,goalkeeper,ok,,fit,very lively,none,0
+56,post,16,R Pitcher,right back,ok,,average,so-so,below par,87
+56,post,17,J Vincent,left back,ok,,not quite fit,mobile,none,137
+56,post,18,C Coleman,centre back,ok,,very fit,energetic,none,16
+57,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,acceptable,24
+57,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,over-confident,117
+57,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,assured,96
+57,pre,4,D Gordon,left back,ok,,supreme,electrified,bold,168
+57,pre,5,G Southgate,right back,ok,,exceptional,galvanised,jocular,173
+57,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,positive,68
+57,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,ebullient,102
+57,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,assured,138
+57,pre,9,J Salako,right winger,ok,,exceptional,galvanised,ebullient,58
+57,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,unbeatable,26
+57,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,very confident,152
+57,pre,12,B Dyer,centre forward,ok,,total,can run all day,not bad,108
+57,pre,13,B Bowry,right back,ok,,very fit,energetic,overawed,15
+57,pre,14,F Bunce,goalkeeper,ok,,fit,very lively,none,0
+57,pre,16,R Pitcher,right back,ok,,average,so-so,below par,87
+57,pre,17,J Vincent,left back,ok,,not quite fit,mobile,none,137
+57,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,16
+57,post,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,acceptable,23
+57,post,2,R Shaw,sweeper,ok,,exceptional,galvanised,over-confident,116
+57,post,3,D Patterson,centre back,ok,,exceptional,galvanised,assured,95
+57,post,4,D Gordon,left back,ok,,supreme,electrified,bold,167
+57,post,5,G Southgate,right back,ok,,exceptional,galvanised,jocular,172
+57,post,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,positive,67
+57,post,7,A Preece,left midfield,ok,,exceptional,galvanised,ebullient,101
+57,post,8,R Newman,forward midfield,ok,,exceptional,galvanised,assured,137
+57,post,9,J Salako,right winger,ok,,exceptional,galvanised,ebullient,57
+57,post,10,I Dowie,centre forward,ok,,exceptional,galvanised,unbeatable,25
+57,post,11,C Armstrong,centre forward,ok,,exceptional,galvanised,very confident,151
+57,post,12,B Dyer,centre forward,ok,,total,can run all day,not bad,107
+57,post,13,B Bowry,right back,ok,,very fit,energetic,overawed,14
+57,post,14,F Bunce,goalkeeper,ok,,fit,very lively,none,0
+57,post,16,R Pitcher,right back,ok,,average,so-so,below par,86
+57,post,17,J Vincent,left back,ok,,not quite fit,mobile,none,136
+57,post,18,C Coleman,centre back,ok,,very fit,energetic,none,15
+58,pre,1,N Martyn,goalkeeper,ok,,exceptional,galvanised,acceptable,23
+58,pre,2,R Shaw,sweeper,ok,,exceptional,galvanised,over-confident,116
+58,pre,3,D Patterson,centre back,ok,,exceptional,galvanised,assured,95
+58,pre,4,D Gordon,left back,ok,,supreme,electrified,bold,167
+58,pre,5,G Southgate,right back,ok,,exceptional,galvanised,jocular,172
+58,pre,6,A Porter,defensive midfield,ok,previous y/c,exceptional,galvanised,positive,67
+58,pre,7,A Preece,left midfield,ok,,exceptional,galvanised,ebullient,101
+58,pre,8,R Newman,forward midfield,ok,,exceptional,galvanised,assured,137
+58,pre,9,J Salako,right winger,ok,,exceptional,galvanised,ebullient,57
+58,pre,10,I Dowie,centre forward,ok,,exceptional,galvanised,unbeatable,25
+58,pre,11,C Armstrong,centre forward,ok,,exceptional,galvanised,very confident,151
+58,pre,12,B Dyer,centre forward,ok,,total,can run all day,not bad,107
+58,pre,13,B Bowry,right back,ok,,very fit,energetic,overawed,14
+58,pre,14,F Bunce,goalkeeper,ok,,fit,very lively,none,0
+58,pre,16,R Pitcher,right back,ok,,average,so-so,below par,86
+58,pre,17,J Vincent,left back,ok,,not quite fit,mobile,none,136
+58,pre,18,C Coleman,centre back,ok,,very fit,energetic,none,15
+58,post,1,N Martyn,goalkeeper,ok,,fit,very lively,average,22
+58,post,2,R Shaw,sweeper,ok,,excellent,full of life,tentative,115
+58,post,3,D Patterson,centre back,ok,,ok,fine,phenomenal,94
+58,post,4,D Gordon,left back,ok,,above average,active,very confident,166
+58,post,5,G Southgate,right back,ok,,fit,very lively,average,171
+58,post,6,A Porter,defensive midfield,ok,previous y/c,not bad,tired,anxious,66
+58,post,7,A Preece,left midfield,ok,,fit,very lively,anxious,100
+58,post,8,R Newman,forward midfield,ok,,average,ok,lacking,136
+58,post,9,J Salako,right winger,ok,,low,can just walk,terrified,56
+58,post,10,I Dowie,centre forward,ok,,very fit,energetic,very confident,24
+58,post,11,C Armstrong,centre forward,ok,,supreme,electrified,could be worse,150
+58,post,12,B Dyer,centre forward,ok,,acceptable,below par,tentative,106
+58,post,13,B Bowry,right back,ok,,unfit,knackered,sky high,13
+58,post,14,F Bunce,goalkeeper,ok,,average,average,ok,58
+58,post,16,R Pitcher,right back,ok,,reasonable,lively,could be worse,85
+58,post,17,J Vincent,left back,ok,,average,ok,demoralised,135
+58,post,18,C Coleman,centre back,ok,,ok,fine,none,14

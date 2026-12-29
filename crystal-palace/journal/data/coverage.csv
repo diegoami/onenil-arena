@@ -1,0 +1,46 @@
+route and window,status,information and possible action,response and persistence,screens
+New game → N → England → one manager,season,"Club, division, XI, switch team before confirming","Palace created, saved W0",choice desk
+Desk → F7 → F10 → yes → reopen,season,"Writable career, save or abandon",Opening and W58 saved bytes matched on reopen,quit reload 58-reload
+"Desk → Insert, Space",season,"Cycle finances, capacity, ratings and staff or view squad","Read only, revisited after changes",view0 view1 view2 view3 view4
+"Players → Insert, arrows, Enter twice",season,"Details, bars, first team and reserves, exchange slots or cancel",Trial keeper reached bench W3,players martyn reserves cover2 03-team
+Players → H → youth,season,"Trial at 40, four counts, decline or bid","126 refused, 158 carried into W5 pay",youth trial 04-reply
+Players → Space → Reposition,season,"Cycle eligible outfielder posts, no fee",Southgate at RB persisted to W56,35-role2 35-check 56-team
+Keeper → Reposition,unavailable,Cross against this option,Did not force it,options
+Players → Space → Club position,copy,"Return to listed post, compare with first position",Bowry B to M persisted after F7 and reopening,probe-bowry probe-natural probe-post
+Players → Sell,season,Offer fit surplus or keep,"Listed, Bristol bid accepted, W46 cash",45-list 45-listed 45-Offer
+Take off T.M.,copy,Available after listing,"Young withdrawn, no week played",probe-start probe-withdraw
+Fire → confirm cost,copy,"Young release would cost 7600, decline","Still present, no debit requested",probe-fire probe-fee probe-retain
+Change tactics → Enter,season,"Personal positioning, passing, challenge, mark",Bowry retained zone and stay back W44,08-zone probe-bowry
+Keeper → Change tactics,copy,Toggle positioning override,"P disappeared, underlying text unchanged, persistence untested",probe-gkmenu probe-gkset
+New contract → terms,copy,"Martyn still had 36 left, change duration or back out",Esc without offering 73000,probe-new
+Continue or Escape,season,Exit options after editing,"Return to card, check role",options 35-check
+Next opponents and pre-match rival,season,"Shape, team condition, style, switch back","Read only, before each Palace game",opponents 56-rival
+Transfer market → arrows → Insert → Enter,season,"Domestic and foreign lists, terms, adjust bid or exit","Porter eligible immediately, debited W9",market foreign 09-pskills 09-answer 09-team
+Use scout → criteria → Done,copy,"Price, role, age, condition, nationality, bid or leave","Default striker results, no purchase or ongoing report verified",scout probe-search
+New staff → assistant → Enter,season,"Fee plus recurring quote, approach or pass",Both main approaches refused,hire kiddask
+New staff → assistant → Y,copy,"W44 copy only, Youtsos at 272 plus 15776","Replaced Lewington through reload, charge untested",probe-hire4 probe-join probe-persist
+Staff → sack incumbent,missed,Sack shown after hire,"List reordered, approached former assistant instead",probe-join probe-sack
+New staff → Insert,held,"Giunta at 660 plus 38280, retain helpful physio",No hire,physios
+New staff → Delete from assistants,copy,"Scout at 696 plus 40368, no bid",Delete from physios had returned to assistants,probe-scouts scouts
+"League tables, results and Cup results",season,Inspect division and rounds,"No opening league result, final record archived",table results cups 56-table 58-archive-cup
+Weekly fixtures and Fixture list,season,"Schedule, watch mark, page ahead",Followed four opening friendlies,weekly schedule 24-calendar 50-calendar
+Statistics and Player/team history,season,"Scorers, streaks and moves",Transfers retained in archive,stats history 56-stats 58-archive-history2
+Seasonal history,season,"Empty initially, save record when offered",Six views reached after rollover,archive 58-history 58-archive
+Other teams,season,Browse other sides,Read only inspection,teams
+Game configuration,season,"Manual selection, watch switch, sacking","Watched opener then boards, manual choices continued",config manual 01-rest 02-half
+Cashflow → Insert,held,Increase capacity by 1000 for 500000 or cancel,"No expansion, 6500 upkeep continued",cash seats 58-Statement
+Play next game → tactics,season,"Change press, line, protection, passing or hold","Full pitch press persisted, later short restored",tactics 34-push 51-after 53-after
+Captain → Enter,season,Keep Dowie or change or delegate,"Toss followed, later armband not independently checked",01-choice 01-taker
+"Watched → Space, Esc, End",season,"Commentary, bench and skip, no cost","Observed bench and result, stats selection inconclusive",01-commentary 01-pause 01-rest 01-after
+Team screen → Space → two picks,season,"Eligible bench, remaining display, cancel before confirmation","Dowie exchanged, six became five",02-break 02-request 02-execute 02-budget
+Interval → Play game,missed,Opportunity to chase at 0–3,"Standing hold advanced, no further coaching there",28-break 28-Result
+Injury notice → Enter or Space,season,Check eligible replacements and roles,"Both outfield options used at Brentford, one change left",08-MatchNotice7 08-repair 08-second
+"Shootout → nominate, undo",season,"Compare penalty bars, order unused players","Order corrected, three shootouts completed",14-undo 14-ten 18-Resultb 41-Resultb
+"Week news, draws and awards",season,Read then advance,Followed ties and monthly announcements,08-CupDraw 09-MonthAward 57-MonthAward
+"Ten left or expiry → Y, N or Esc",season,"Years, wage, internationals and fee","Dowie and Southgate renewed, Humphrey left",05-Contract 24-renew 55-response
+Job announcement → offer,season,Move or stay,"Declined Villa, still managing Palace",52-JobAnnouncement 53-Job 54-desk
+Season end → keep history → youth,season,"Review promotions, relegations, offer or release","Bunce retained, 1995/96 stable",58-Promoted 58-Relegated 58-accepted 58-roll
+"Keeper lost, ten men, dismissal, playoff",unavailable,No such Palace decision observed,No inference about legal remedies,56-table 58-roll
+"Direct set pieces, re-entry, separate extra-time coaching",unknown,No verified repeatable control in this trace,Penalty order verified separately,01-choice 14-Result
+"Loans, training, manual treatment, discipline, ticket prices",unknown,No verified route from desk or player menu,"Rest by selection only, no claim of engine absence",desk options
+Continuous events with Watch off,runner gap,Board and visible stops only,No continuous chances or clock in this capture path,02-half 02-Result

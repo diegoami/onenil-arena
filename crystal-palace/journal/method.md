@@ -1,0 +1,34 @@
+[Season index](README.md)
+
+# How to audit this run
+
+The Cloud workspace used the faithful Linux software desktop at [onenil 4da0cabc0139ad730ce10902107ced9426cc96e0](https://github.com/diegoami/onenil/tree/4da0cabc0139ad730ce10902107ced9426cc96e0), with [archaeology f5008f6e58033045028a877e65dfa330e2786219](https://github.com/diegoami/onenil-archaeology/tree/f5008f6e58033045028a877e65dfa330e2786219) for reference. Arena had no initial commit or runner. The README’s single-swap and PSG limits describe earlier milestones. This build allowed new careers, multiple edits, negotiation and rollover. The bundled fixture supplied none of these results.
+
+Private library inputs were 1-0.EXE, 1-0.PAL and ENGL-95.DAT. A separate writable folder held the league copy and new Palace save. The software window used Xvfb on a 1440 × 900 display and the [VileR Oldschool PC Fonts](https://int10h.org/oldschool-pc-fonts/) PxPlus IBM VGA 8x16 face under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Screens show the game UI. No font binary or game data file is included.
+
+```sh
+python3 desktop/faithful/fetch_font.py
+cargo build --manifest-path desktop/faithful/Cargo.toml --release --locked --features software --bin onenil-desktop
+```
+
+A local adapter used Session and drawn_frame from desktop/faithful/season_window_check.py. New game settings were club 105, clocks 12:23 and 10:23, England 1994/95, A Codex. XTest sent keys to the real window. The adapter checked screen type and waits for synchronisation, read displayed rows, and captured the game area at 720 × 400. A read-only helper projected the same desk, player details, skill bars and statement from F7 checkpoints. Availability uses the game’s cannot_play check. No future event or RNG data entered selection. I used standing instructions for groups of weeks and took over at exceptions. No replay for a better result. A separate earlier 31-slot headless pilot used different clocks and supplied no saves, results or observations to this ledger. Input aliases also required restarting name entry before the opening game.
+
+The live window was watched for Slavia. Space brought commentary, Escape opened the bench and End advanced play. F9 gave no verified audio indication. From Wednesday on I used Watch off and the desktop’s real boards. They retain the interval, substitution notices, scorers and shootouts but give less continuous evidence. Exact injury minutes, all chances, every card, named marking changes, captain continuity and ordinary dead-ball choices cannot be recovered. The first friendly team card showed nine, then six at the bench. Wednesday showed six before and five after the exchange. Competitive cards showed three. Treat the current screen as authoritative. Re-entry was not proved.
+
+## How to read the files
+
+- [Checkpoints](data/manifest.csv) contain SHA-256, byte count and filesystem UTC for 00, pre01 through pre58 and 01 through 58. These times identify files, not match dates. F7 before advancing includes edits. The numeric checkpoint after settlement includes the returned team. The original, checkpoints and season archive stay private. Reopen a copy with the same build and league to inspect a boundary.
+- [Frames](data/frames.csv) identify each PNG. Names ending in render are faithful offline desktop renders reached from the saved state via squad or tables. Other frames are live. All probe names are separate copies. Numeric suffixes can indicate repeated inputs. Filenames describe capture points and sometimes the intended action rather than its result.
+- [Original observations](data/observations.jsonl) start during W2. These are partial adapter records including visible board rows, refusals, standing plans and repeated keys. The wait suffix is a sequence identifier, never elapsed minutes. Raw labels can be wrong, especially Order at Millwall, repeated W13 team entries, and Watch-off spectator finals. [Reviewed decisions](data/decisions.jsonl) group retries and add manual notes. IDs are per-report references, not key timestamps. The basis column separates session notes, plans, readings and reconstruction. The reason for a manual action is not always timestamped before the outcome. Alternatives and player assessments include hindsight. [Weekly records](data/weeks.jsonl) join the two squad snapshots, cash and review.
+- [Fixtures](data/fixtures.csv) score Palace first, even away. W37, W51 and W57 showed other teams’ results. W58 reports the new season’s zero points and inherited desk position. Results before penalties count for goal totals. Slots are advances, sometimes only a few calendar days apart.
+- The [opening table render](shots/00-table-render.png) predates any league game. [Player data](data/players.csv) retain the game’s display labels. No invented value for a blank first position. Zero in a numeric field can also mean no amount shown. The rating is the details panel’s rating. Confidence is the observed morale indicator.
+
+## Reproduction notes for this revision
+
+**Escape and the injury notice.** In the [Brentford notice](shots/08-MatchNotice.png) the prompt says press any key. Send Escape. [The same notice remains](shots/08-MatchNotice7.png) through repeated attempts. Enter advanced to the [substitution path](shots/08-injury.png). The runner can stall. Accept when every advertised key advances once or the prompt names the supported keys and the adapter uses them. This is a prompt or input mismatch, not evidence that substitution is unavailable.
+
+**Penalty prompt classified as a team menu.** Reach [Millwall’s drawn board](shots/14-Result.png) and send the ordinary team confirmation while the wait is Order. It selects a kicker, then another on repeat. The intended pause was missed. [Undo](shots/14-undo.png) and [check the order](shots/14-ten.png). This was an adapter defect. Acceptance requires stopping before the first pick and verifying the chosen name after each key. The later [Sunderland sequence](shots/18-order1.png) used that distinction.
+
+**Score-blind interval.** Feed the original hold rule the [0–3 board](shots/28-Interval.png). It advanced through the [bench](shots/28-break.png) without reconsidering the deficit. The report retains the loss. Require explicit score orientation and a decision before resuming on both home and away deficits. The later [Ipswich change](shots/56-sub.png) exercises the corrected path.
+
+**Unresolved observations.** On the watched bench selecting [Match stats](shots/01-stats.png) did not give a clearly distinct page in [the next capture](shots/01-stats2.png). It should display a page or a clear unavailable indication. Retest with a stable highlighted row and compare before and after frames. W13 also repeated a [team frame](shots/13-team2.png) before recovery. Input timing is a plausible cause. Neither is confirmed as a game defect.
