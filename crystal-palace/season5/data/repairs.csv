@@ -1,0 +1,53 @@
+week,left,player,prior,goal,response,verified,next_view
+1,21,C Callaway,Hitchcock,Fisher,Fisher        $ P,Fisher,unknown
+1,21,G Southgate,Fisher,Blair,Blair         $ P,Blair,unknown
+1,21,B Mullen,Warner,Protect zone,Protect zone    P,Protect zone,unknown
+2,45,R Pitcher,H Yoryadis,Van Rooy,Van Rooy      F P,Van Rooy,Van Rooy
+2,45,K Mulville,Protect zone,H Yoryadis,H Yoryadis    m P,H Yoryadis,H Yoryadis
+2,45,G Southgate,Van Rooy,Faktor,Faktor        Ç P,Faktor,Faktor
+2,45,J Salako,Faktor,Protect zone,Protect zone    P,Protect zone,Protect zone
+2,29,C Callaway,Protect zone,Batista,Batista       $ P,Batista,Batista
+2,26,K Mulville,H Yoryadis,Ikonomidis,Ikonomidis    m P,Ikonomidis,Ikonomidis
+3,7,G Southgate,Protect zone,F'nbichler,F'nbichler    F P,F'nbichler,unknown
+5,22,C Callaway,Protect zone,Nowicki,Nowicki       ¢ P,Nowicki,Nowicki
+7,26,D Gordon,Grant,Awford,Awford        W P,Awford,Awford
+7,5,C Callaway,Protect zone,Whyte,Whyte         $ P,Whyte,unknown
+8,11,G Southgate,Protect zone,Keen,Keen          F P,Keen,unknown
+9,34,D Gordon,Protect zone,Hurst,Hurst         W P,Hurst,Hurst
+9,34,R Newman,Protect zone,Tinline,Tinline       Ç P,Tinline,Tinline
+9,16,C Callaway,Protect zone,Reeves,Reeves        ¢ P,Reeves,unknown
+11,16,K Mulville,Protect zone,Moreno,Moreno        m P,Moreno,Moreno
+14,26,J Salako,Dietrich,Feirsinger,Feirsinger    b P,Feirsinger,Feirsinger
+16,18,K Mulville,Protect zone,Thomas,Thomas        m P,Thomas,unknown
+17,18,M Kanerva,Jones,Dublin,Dublin        $ P,Dublin,unknown
+17,18,P Myers,Dublin,Jones,Jones         $ P,Jones,unknown
+19,26,P Myers,Protect zone,Lovell,Lovell        F P,Lovell,Lovell
+20,11,P Myers,Protect zone,Mladenovic,Mladenovic    F P,Mladenovic,unknown
+21,3,D Patterson,Mason,Fisher,Fisher        $ P,Fisher,unknown
+21,3,G Southgate,Fisher,Blair,Blair         $ P,Blair,unknown
+23,10,P Myers,Protect zone,French,French        F P,French,French
+23,5,D Gordon,Protect zone,Johnson,Johnson       b P,Johnson,unknown
+24,26,P Gregg,Klinsmann,Protect zone,Protect zone    P,Protect zone,Protect zone
+25,17,J O'Neill,Chvila,Hysky,Hysky         B P,Hysky,unknown
+26,24,D Patterson,Protect zone,Stuart,Stuart        $ P,Stuart,Stuart
+26,24,M Kanerva,Stuart,Amokachi,Amokachi      ¢ P,Amokachi,Amokachi
+28,31,D Gordon,Slater,Mitchell,Mitchell      W P,Mitchell,Mitchell
+28,27,C Fletcher,Protect zone,Sedgley,Sedgley       Ç P,Sedgley,Sedgley
+29,45,D Gordon,Abrahams,Hutchings,Hutchings     B P,Hutchings,unknown
+29,45,R Pitcher,Hutchings,Protect zone,Protect zone    P,Protect zone,unknown
+29,45,J O'Neill,Harrison,Abrahams,Abrahams      ¢ P,Abrahams,unknown
+29,45,A Pick,Protect zone,Harrison,Harrison      Ç P,Harrison,unknown
+30,14,V Robert,Chalmers,Protect zone,Protect zone    P,Protect zone,Protect zone
+30,14,D Gordon,Protect zone,Bernal,Bernal        W P,Bernal,Bernal
+32,28,D Gordon,Rankine,Van Blerk,Van Blerk     W P,Van Blerk,Van Blerk
+36,40,R Newman,Henry,Protect zone,Protect zone    P,Protect zone,Protect zone
+36,34,D Gordon,Grant,Mortimer,Mortimer      W P,Mortimer,Mortimer
+38,33,J O'Neill,Protect zone,Currie,Currie        F P,Currie,Currie
+40,9,D Gordon,McLair,Bruce,Bruce         W P,Bruce,unknown
+41,15,D Gordon,Lisztes,Simon,Simon         M P,Simon,unknown
+45,20,D Gordon,Petterson,Newby,Newby         W P,Newby,Newby
+50,7,R Newman,Protect zone,Thompson,Thompson      B P,Thompson,unknown
+52,32,D Patterson,Glover,Davis,Davis         $ P,Davis,Davis
+52,32,M Kanerva,Bradley,Glover,Glover        $ P,Glover,Glover
+52,32,J O'Neill,Edwards,Bradley,Bradley       $ P,Bradley,Bradley
+56,32,R Newman,Leslie,Proudfoot,Proudfoot     Ç P,Proudfoot,Proudfoot

@@ -1,0 +1,187 @@
+module,lines,source,documented finding references
+season/src/lib.rs,791,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/lib.rs,F167 F171 F175 F186 F198 F205 F207 F221 F240 F280 F322 F325 F326 F475 F479 F551 F624 F625 F643 F645 F648 F649 F700
+season/src/machine.rs,159,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/machine.rs,F03 F160 F167 F175
+season/src/menu/bid.rs,149,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/menu/bid.rs,F207 F208 F211 F547 F564 F619
+season/src/menu/job.rs,97,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/menu/job.rs,F255
+season/src/menu/market.rs,94,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/menu/market.rs,F286 F292
+season/src/menu/mod.rs,376,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/menu/mod.rs,F582 F623
+season/src/menu/player.rs,262,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/menu/player.rs,F207 F230 F268 F324 F330 F333 F335 F480 F550
+season/src/menu/scout.rs,154,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/menu/scout.rs,F210 F211 F547
+season/src/menu/settings.rs,13,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/menu/settings.rs,F229
+season/src/menu/squad.rs,139,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/menu/squad.rs,F169 F170 F207 F250 F377 F462
+season/src/menu/staff.rs,131,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/menu/staff.rs,F207 F471 F523 F563
+season/src/menu/watch.rs,24,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/menu/watch.rs,F252
+season/src/menu/youth.rs,200,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/menu/youth.rs,F200 F274 F491 F668
+season/src/new_game.rs,657,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/new_game.rs,F03 F05 F171 F180 F183 F187 F229 F233 F237 F255 F315 F318 F351 F399 F411 F415 F520 F543 F555
+season/src/season_end/clubs.rs,758,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/season_end/clubs.rs,F171 F173 F174 F179 F180 F185 F467
+season/src/season_end/head.rs,544,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/season_end/head.rs,F171 F179 F181 F184 F185 F186 F471 F487
+season/src/season_end/history.rs,444,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/season_end/history.rs,F03 F182 F191 F197 F240 F247 F248 F250
+season/src/season_end/mod.rs,5,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/season_end/mod.rs,
+season/src/season_end/players.rs,513,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/season_end/players.rs,F171 F172 F176 F178 F187 F188 F210 F387 F648
+season/src/transfers.rs,518,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/transfers.rs,F204 F208 F209 F326 F407 F648
+season/src/watch_boards.rs,172,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/watch_boards.rs,F287 F380 F383 F635 F636 F638
+season/src/week/awards.rs,382,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/awards.rs,F183 F186 F221 F222 F649
+season/src/week/computer_team.rs,741,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/computer_team.rs,F170 F178 F200 F210 F289 F375
+season/src/week/contracts.rs,176,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/contracts.rs,F193
+season/src/week/cup_tail.rs,102,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/cup_tail.rs,F206 F317 F487
+season/src/week/cups.rs,261,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/cups.rs,F186 F387
+season/src/week/duty.rs,180,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/duty.rs,F162
+season/src/week/eligibility.rs,41,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/eligibility.rs,F160 F162 F200
+season/src/week/european.rs,781,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/european.rs,F160 F197 F198 F206 F314 F317 F387 F435 F487 F523
+season/src/week/european_groups.rs,251,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/european_groups.rs,F197 F198
+season/src/week/finance.rs,484,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/finance.rs,F129 F201 F203 F204 F490 F643
+season/src/week/fulltime.rs,277,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/fulltime.rs,F276 F279 F327 F369 F380 F383 F635 F672
+season/src/week/generated.rs,250,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/generated.rs,F361 F423 F544
+season/src/week/goal.rs,390,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/goal.rs,F189 F279 F284 F287 F325 F329 F338 F340 F353
+season/src/week/headless.rs,357,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/headless.rs,F07 F09 F196 F454
+season/src/week/hooks.rs,114,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/hooks.rs,F195 F200 F317 F326 F375
+season/src/week/human_contracts.rs,628,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/human_contracts.rs,F207 F326 F345 F387 F476 F479 F563 F582 F624
+season/src/week/human_squads.rs,19,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/human_squads.rs,
+season/src/week/income.rs,392,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/income.rs,F161 F201 F202 F205 F206
+season/src/week/kit_colours.rs,90,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/kit_colours.rs,F276
+season/src/week/league_round.rs,382,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/league_round.rs,F153 F158 F159 F256 F258 F41
+season/src/week/league_tail.rs,209,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/league_tail.rs,F199 F206 F210 F223 F317
+season/src/week/leave.rs,349,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/leave.rs,F222 F255 F280 F320 F331 F625
+season/src/week/lineup_sort.rs,213,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/lineup_sort.rs,F334 F382 F386 F397 F400 F423
+season/src/week/managers.rs,427,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/managers.rs,F204 F208 F255 F271 F316 F320 F322 F625 F629
+season/src/week/market.rs,490,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/market.rs,F189 F190 F191 F192 F193 F207 F220 F232 F355 F400 F451 F551 F624
+season/src/week/marking.rs,201,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/marking.rs,F366 F382 F400
+season/src/week/match_play.rs,273,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/match_play.rs,F195 F287 F327 F334 F364
+season/src/week/matchday.rs,455,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/matchday.rs,F158 F199 F380 F700
+season/src/week/menu.rs,34,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/menu.rs,F224
+season/src/week/mod.rs,333,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/mod.rs,F220 F240 F475 F523
+season/src/week/new_players.rs,594,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/new_players.rs,F172 F178 F187 F188 F189 F200 F210 F359 F391 F451
+season/src/week/pause.rs,80,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/pause.rs,F324 F383
+season/src/week/prepare.rs,147,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/prepare.rs,F156 F161
+season/src/week/presentation.rs,58,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/presentation.rs,F179 F487
+season/src/week/proximity.rs,89,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/proximity.rs,F260 F284 F397
+season/src/week/result.rs,162,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/result.rs,F158 F159 F196 F223 F268 F296
+season/src/week/scene_codes.rs,202,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/scene_codes.rs,F260 F281 F287
+season/src/week/scene_fill.rs,88,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/scene_fill.rs,F09 F200 F260 F284 F334 F365
+season/src/week/short_step.rs,425,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/short_step.rs,F09 F279 F329 F383 F447 F454
+season/src/week/shown.rs,446,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/shown.rs,F000 F02 F205 F22 F261 F276 F285 F321 F338 F347 F349 F365 F375 F380 F386 F494 F638
+season/src/week/squad_pass.rs,664,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/squad_pass.rs,F172 F194 F195 F359
+season/src/week/stadium.rs,329,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/stadium.rs,F201 F490 F643
+season/src/week/staff_ratings.rs,341,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/staff_ratings.rs,F186 F204 F223 F261 F296
+season/src/week/substitute.rs,271,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/substitute.rs,F200 F268 F279 F324 F346 F365 F373
+season/src/week/substitutions.rs,241,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/substitutions.rs,F284 F340 F344 F364
+season/src/week/team_repair.rs,272,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/team_repair.rs,F169 F170 F28 F335 F380 F386
+season/src/week/team_screen.rs,262,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/team_screen.rs,F225 F285 F380 F457 F494
+season/src/week/team_setup.rs,350,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/team_setup.rs,F212 F214 F284 F328 F334 F357 F366 F370 F374 F544 F6
+desktop/faithful/src/application.rs,1527,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/application.rs,F221 F236 F238 F240 F241 F242 F248 F252 F399 F523 F625 F639 F643 F668 F679 F681 F7 F700 F9
+desktop/faithful/src/asking.rs,699,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/asking.rs,F207 F221 F5 F523 F582 F624 F625 F643 F645 F648 F649
+desktop/faithful/src/campaign_match.rs,253,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/campaign_match.rs,
+desktop/faithful/src/cashflow.rs,65,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/cashflow.rs,F490 F643
+desktop/faithful/src/contract_screen.rs,68,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/contract_screen.rs,F218 F624
+desktop/faithful/src/controller.rs,2496,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/controller.rs,F10 F124 F132 F133 F219 F228 F229 F235 F236 F238 F239 F252 F253 F256 F277 F295 F319 F466 F520 F523 F546 F558 F623 F634 F635 F638 F639 F642 F643 F644 F646 F647 F653 F672 F676 F679 F681 F682 F7 F9
+desktop/faithful/src/cups.rs,551,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/cups.rs,F186 F198 F216 F219 F256 F257 F258 F259 F475 F642 F644
+desktop/faithful/src/editor.rs,103,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/editor.rs,
+desktop/faithful/src/egui_window.rs,194,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/egui_window.rs,F10 F254 F624 F7 F9
+desktop/faithful/src/history.rs,366,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/history.rs,F218 F235 F241 F242 F243 F244 F246 F253 F645
+desktop/faithful/src/lib.rs,45,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/lib.rs,
+desktop/faithful/src/live_worker.rs,537,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/live_worker.rs,
+desktop/faithful/src/main.rs,86,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/main.rs,
+desktop/faithful/src/market.rs,489,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/market.rs,F127 F131
+desktop/faithful/src/market_screen.rs,762,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/market_screen.rs,F210 F211 F547 F624 F681 F683 F690
+desktop/faithful/src/match_view.rs,399,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/match_view.rs,F383 F389 F635 F638 F647 F690
+desktop/faithful/src/new_game.rs,809,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/new_game.rs,F224 F233 F234 F235 F237 F277 F318 F319 F399 F646 F683
+desktop/faithful/src/original_screen.rs,1141,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/original_screen.rs,F216 F217 F218 F219 F220 F224 F225 F226 F227 F228 F229 F241 F244 F253 F520 F532 F558 F563 F623 F624 F642 F643 F680 F681 F682
+desktop/faithful/src/other_teams.rs,432,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/other_teams.rs,F130 F132 F146 F149 F150
+desktop/faithful/src/played_league.rs,132,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/played_league.rs,F158 F159
+desktop/faithful/src/player_panel.rs,315,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/player_panel.rs,F212 F213 F214 F215 F483
+desktop/faithful/src/player_screen.rs,65,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/player_screen.rs,F339 F624
+desktop/faithful/src/quick.rs,312,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/quick.rs,
+desktop/faithful/src/remembered.rs,84,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/remembered.rs,F700
+desktop/faithful/src/render.rs,2489,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/render.rs,F132 F150 F159 F2 F3 F4 F41 F624 F625 F648 F7 F9
+desktop/faithful/src/scout_screen.rs,69,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/scout_screen.rs,F211 F547 F681
+desktop/faithful/src/software.rs,168,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/software.rs,F10 F254 F624 F7 F9
+desktop/faithful/src/squad_screen.rs,962,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/squad_screen.rs,F207 F230 F250 F254 F333 F339 F462 F582 F624 F639 F680 F690
+desktop/faithful/src/staff.rs,451,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/staff.rs,F128 F131
+desktop/faithful/src/staff_screen.rs,308,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/staff_screen.rs,F218 F224 F523 F682
+desktop/faithful/src/statistics.rs,447,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/statistics.rs,F133 F147 F153 F679
+desktop/faithful/src/t261_watch_off.rs,109,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/t261_watch_off.rs,F673 F9
+desktop/faithful/src/team_history.rs,616,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/team_history.rs,F232 F679
+desktop/faithful/src/teams_screen.rs,546,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/teams_screen.rs,F231 F244 F252 F254 F255 F277 F295 F676 F679 F682 F683
+desktop/faithful/src/timeline.rs,1228,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/timeline.rs,F124 F30
+desktop/faithful/src/watched.rs,1493,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/watched.rs,F224 F225 F261 F327 F378 F383 F389 F499 F624 F634 F635 F636 F638 F640 F641 F670 F672 F690 F9
+desktop/faithful/src/week.rs,518,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/week.rs,F03 F05 F129 F224 F229 F240 F241 F248 F635 F7
+desktop/faithful/src/week_boxes.rs,334,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/week_boxes.rs,F610 F624 F625 F648 F690
+desktop/faithful/src/week_pages.rs,246,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/week_pages.rs,F160 F292 F295 F435 F487
+desktop/faithful/src/worker.rs,185,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/worker.rs,
+desktop/faithful/src/youth_screen.rs,35,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/desktop/faithful/src/youth_screen.rs,F680
+engine/src/ai_selection.rs,913,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/ai_selection.rs,F23 F28
+engine/src/cache_helpers.rs,562,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/cache_helpers.rs,F31 F32
+engine/src/cache_selection.rs,227,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/cache_selection.rs,F32
+engine/src/condition_refresh.rs,382,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/condition_refresh.rs,
+engine/src/continuous.rs,769,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/continuous.rs,F07 F12 F14 F23
+engine/src/event_effects.rs,1190,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/event_effects.rs,F19
+engine/src/extra_event.rs,862,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/extra_event.rs,F17 F18
+engine/src/goal_effects.rs,1037,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/goal_effects.rs,F12 F13 F14
+engine/src/layout.rs,73,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/layout.rs,
+engine/src/lib.rs,1318,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/lib.rs,F02 F07 F09 F11
+engine/src/match_session.rs,682,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/match_session.rs,F07 F09 F12 F14 F21 F25 F34 F35
+engine/src/native_image.rs,248,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/native_image.rs,
+engine/src/neutral_input.rs,217,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/neutral_input.rs,
+engine/src/placement.rs,600,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/placement.rs,F02 F12 F13
+engine/src/player_cache.rs,770,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/player_cache.rs,F31 F33 F6
+engine/src/post_score.rs,741,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/post_score.rs,F20
+engine/src/quick_match.rs,197,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/quick_match.rs,F07 F12 F23
+engine/src/quick_reset.rs,737,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/quick_reset.rs,F21
+engine/src/ratings.rs,904,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/ratings.rs,F09 F15
+engine/src/rearrangement.rs,878,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/rearrangement.rs,F28 F35
+engine/src/replacement.rs,667,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/replacement.rs,F14 F24 F25 F27 F28
+engine/src/rng.rs,156,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/rng.rs,F02 F06 F08 F167 F175
+engine/src/role_cache.rs,636,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/role_cache.rs,F33
+engine/src/role_pairing.rs,728,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/role_pairing.rs,F29
+engine/src/role_scores.rs,394,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/role_scores.rs,F33
+engine/src/scene_assignment.rs,796,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/scene_assignment.rs,F26 F28
+engine/src/scene_codes.rs,673,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/scene_codes.rs,F30
+engine/src/setup.rs,1051,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/setup.rs,F26
+engine/src/shared_image_tests.rs,194,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/shared_image_tests.rs,
+engine/src/step_tail.rs,1048,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/step_tail.rs,F12 F15 F16
+engine/src/substitution.rs,452,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/substitution.rs,F22 F23
+engine/src/terminal.rs,497,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/terminal.rs,F34 F35
+engine/src/watched_ball.rs,422,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_ball.rs,F39
+engine/src/watched_compiled/action.rs,823,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/action.rs,F39
+engine/src/watched_compiled/action_graph.rs,120516,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/action_graph.rs,F39
+engine/src/watched_compiled/adjustment.rs,3094,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/adjustment.rs,F39
+engine/src/watched_compiled/caller.rs,444,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/caller.rs,
+engine/src/watched_compiled/caller_graph.rs,899,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/caller_graph.rs,F39
+engine/src/watched_compiled/cells.rs,168,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/cells.rs,F212 F213
+engine/src/watched_compiled/compiled.rs,1640,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/compiled.rs,F544 F638 F701
+engine/src/watched_compiled/interval_graph.rs,852,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/interval_graph.rs,F39
+engine/src/watched_compiled/interval_replacement.rs,123,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/interval_replacement.rs,
+engine/src/watched_compiled/lineup_validation.rs,193,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/lineup_validation.rs,
+engine/src/watched_compiled/match_graph.rs,16730,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/match_graph.rs,F39
+engine/src/watched_compiled/mod.rs,593,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/mod.rs,F39
+engine/src/watched_compiled/native.rs,601,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/native.rs,F10 F236 F261 F273 F276 F278 F279 F289 F326 F361 F364 F383 F403 F419 F499 F544 F634 F635 F636 F638 F872 F9
+engine/src/watched_compiled/owned_post_match.rs,955,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/owned_post_match.rs,
+engine/src/watched_compiled/post_match.rs,585,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/post_match.rs,
+engine/src/watched_compiled/post_match_graph.rs,9088,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/post_match_graph.rs,
+engine/src/watched_compiled/prepared.rs,1194,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/prepared.rs,F918
+engine/src/watched_compiled/prepared_graph.rs,1104,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/prepared_graph.rs,F39
+engine/src/watched_compiled/projections.rs,1226,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/projections.rs,F10 F447 F499 F634 F636 F637 F638 F640 F9
+engine/src/watched_compiled/selection.rs,5268,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/selection.rs,F39
+engine/src/watched_compiled/sevilla_reference.rs,449,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/sevilla_reference.rs,
+engine/src/watched_compiled/tick.rs,208,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/tick.rs,
+engine/src/watched_compiled/tick_graph.rs,9097,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/tick_graph.rs,F39
+engine/src/watched_compiled/watched_match.rs,1009,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_compiled/watched_match.rs,F40
+engine/src/watched_direction.rs,353,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_direction.rs,F39
+engine/src/watched_kickoff.rs,725,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_kickoff.rs,F39
+engine/src/watched_movement.rs,320,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_movement.rs,
+engine/src/watched_setup.rs,316,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_setup.rs,
+engine/src/watched_target.rs,613,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/engine/src/watched_target.rs,F39
+campaign/src/exe.rs,433,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/campaign/src/exe.rs,F01 F02
+campaign/src/guest.rs,404,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/campaign/src/guest.rs,F02 F03 F05 F156 F160 F351 F399 F411 F491 F668
+campaign/src/league_campaign.rs,1272,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/campaign/src/league_campaign.rs,F133
+campaign/src/league_display.rs,87,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/campaign/src/league_display.rs,
+campaign/src/league_table.rs,509,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/campaign/src/league_table.rs,F41
+campaign/src/lib.rs,731,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/campaign/src/lib.rs,F03 F1 F126 F156 F158 F159
+campaign/src/main.rs,93,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/campaign/src/main.rs,
+campaign/src/purchase.rs,308,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/campaign/src/purchase.rs,
+campaign/src/result.rs,549,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/campaign/src/result.rs,F1 F133
+campaign/src/sevilla_week.rs,87,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/campaign/src/sevilla_week.rs,
+campaign/src/staff.rs,267,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/campaign/src/staff.rs,
+campaign/src/statistics.rs,259,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/campaign/src/statistics.rs,F147 F153 F158 F159 F41
+campaign/src/storage.rs,88,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/campaign/src/storage.rs,
+campaign/src/world.rs,570,https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/campaign/src/world.rs,F03 F05 F133 F152 F156 F159

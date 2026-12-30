@@ -16,6 +16,24 @@ Begin with custom man-to-man. Match central defenders to forwards, backs to oppo
 
 Against stand ground test quick release with a longer option from a good passer. Against the trap test half pitch while holding protection constant. Count retained passes, offsides, chances and concessions separately. Treat both counters as hypotheses. Do not infer success from a single result or from the short match path.
 
+## After promotion · 1999/00 and beyond
+
+[Full report](https://github.com/diegoami/onenil-arena/blob/main/crystal-palace/season5/README.md) · [Handover](https://github.com/diegoami/onenil-arena/blob/main/crystal-palace/season5/58.md) · [Counter evidence](https://github.com/diegoami/onenil-arena/blob/main/crystal-palace/season5/tactics.md)
+
+### Season six · Stay up
+
+The home friendly with Southampton comes first. The reloaded squad has 31 names, 19 A and 12 B. Sine and Whitehead are still listed with zero weeks. Reserve £96,800 for the five graduating players until the next statement confirms the charge. With £481,352 cash and an initial £230,000 operating buffer that leaves **£154,552** before further commitments. Recompute the buffer from eight weeks of actual Premier League fixed costs. Include expected renewal fees, bonuses and the timing of sales.
+
+1. D Patterson is retiring with 26 weeks remaining. Start Townsley at natural centre-back alongside Kanerva in a friendly, try Callaway in the next, then test the better partnership against a direct opponent. Compare marking costs, jumping, condition and shots allowed. Keep the sweeper option. Martyn is 33 and A Patterson has 30 weeks left. Scout a successor who can actually challenge for the gloves. Plan for a natural forward on the bench while Armstrong recovers.
+2. Check both markets, then split targeted searches by role, nationality and price. Prefer 18–22. Take an older bridge only for an immediate uncovered post. Before selling a regular, name the replacement, set a total ceiling and identify three likely appearances. The Southgate trade worked financially because O’Neill was available. Make the sale conditional on credible fallback cover. A large offer alone would not have justified selling Weller.
+3. Refill both lists with rolling two-week trials, rotating positions and keeping a senior vacancy. Compare the 33/36/39 role-cell screens for ages 15/16/17 against alternatives in that post. Give Robert, Mullen and Pick meaningful opportunities. Track entries into play, including friendlies. Track senior recruits from their arrival counts. Give Fletcher and Mulville a route into the XI. Avoid weakening the only screen in front of defence with a one-goal lead or taking off the leading scorer when level just to meet a quota.
+4. Rebuild the map at kickoff and on each change. Leave forwards free unless a dangerous uncovered distributor warrants a compromise. Check for personal instructions that defeat a team change. When chasing, inspect the latest attempt and try an alternative runner before automatically reversing the passing length. The 15 deep-block starts with short passing and forward movement all lost at least one of those settings by last inspection. Separate deliberate lead protection from a failed attack.
+5. Review after four league games and every four thereafter. Compare shot and on-target margins, conceded chances, depth and cash with the relegation and promotion seasons. The previous Premier League campaign yielded 16 points and 66 goals against. Prioritize a sustainable defensive pairing and a second attacking route beyond Salako. Recheck the assistant after departures, physio quality when injuries cluster and scout availability before each search.
+
+### Seasons seven and eight
+
+If safe, target mid-table in year seven, replace the ageing right side in stages and build a second viable XI. If relegated, reset payroll immediately and keep the young spine for another promotion attempt. In year eight pursue the top half and a cup run only if the underlying chance balance and reserve depth support them. Keep one career record per season. Demonstrate a completely unattended season before running comparative careers.
+
 ## After 1997/98 · Division One priorities
 
 [Season review](https://github.com/diegoami/onenil-arena/blob/main/crystal-palace/season4/club.md) · [Rollover](https://github.com/diegoami/onenil-arena/blob/main/crystal-palace/season4/58.md)

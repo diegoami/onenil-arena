@@ -1,0 +1,59 @@
+week,competition,opponent,venue,shape,half,result,rank,points,funds,report
+1,Friendly #1,Bolton W,away,5-3-2,0–0,0–2,2,0,238529,01.md
+2,Friendly #2,PAOK Salonika,home,5-3-2,1–0,1–1,2,0,238579,02.md
+3,Friendly #3,Sturm Graz,away,5-3-2,1–1,1–2,2,0,233127,03.md
+4,Friendly #4,Arsenal,away,4-5-1,0–1,0–1,2,0,350909,04.md
+5,League match #1,Millwall,away,4-4-2,2–0,3–2,5,2,336029,05.md
+6,League match #2,Leicester City,home,5-3-2,0–1,1–2,7,2,388131,06.md
+7,League match #3,Charlton Ath,away,4-4-2,0–0,1–0,5,4,367809,07.md
+8,League Cup R#1,Stoke City,home,4-4-2,0–0,0–0 (4–5 pens),5,4,333214,08.md
+9,League match #4,Barnsley,home,4-4-2,3–0,3–0,4,6,315729,09.md
+10,No match,,,,,,4,6,287173,10.md
+11,League match #5,Middlesbro,away,5-3-2,1–0,1–0,4,8,278200,11.md
+12,No match,,,,,,4,8,294628,12.md
+13,League match #6,Norwich City,home,5-3-2,1–0,1–0,1,10,311453,13.md
+14,Friendly,Cas. Salzburg,away,5-3-2,0–0,0–0,1,10,310785,14.md
+15,League match #7,Arsenal,away,4-4-2,1–0,1–1,2,11,332639,15.md
+16,League match #8,Tranmere Rovers,home,5-3-2,3–1,3–1,1,13,340400,16.md
+17,League match #9,Coventry City,away,5-3-2,1–0,1–0,1,15,339901,17.md
+18,No match,,,,,,1,15,359289,18.md
+19,League match #10,Reading,home,5-3-2,0–0,1–0,1,17,369006,19.md
+20,Friendly,Cas. Salzburg,home,5-3-2,1–0,1–0,1,17,368156,20.md
+21,League match #11,Bolton W,away,5-3-2,1–1,1–1,3,18,359664,21.md
+22,No match,,,,,,3,18,1352322,22.md
+23,FA Cup R#1,Ipswich Town,away,4-4-2,1–0,1–0,3,18,748410,23.md
+24,League match #12,Port Vale,home,4-4-2,2–0,3–1,2,20,801123,24.md
+25,Friendly,Slavia Prague,away,5-3-2,0–1,0–2,2,20,804443,25.md
+26,League match #13,Everton,away,4-4-2,0–0,0–0,2,21,818781,26.md
+27,No match,,,,,,2,21,717179,27.md
+28,League match #14,Ipswich Town,home,4-4-2,0–0,1–0,2,23,728348,28.md
+29,FA Cup R#2,Brentford,home,5-3-2,2–1,3–1,2,23,802816,29.md
+30,League match #15,Stoke City,away,4-4-2,0–2,1–2,3,23,944816,30.md
+31,No match,,,,,,3,23,916510,31.md
+32,League match #16,Millwall,home,4-4-2,0–0,2–1,2,25,924444,32.md
+33,No match,,,,,,2,25,896130,33.md
+34,League match #17,Leicester City,away,5-3-2,0–0,1–0,2,27,897398,34.md
+35,FA Cup R#3,Wimbledon,away,4-4-2,0–0,0–1,2,27,645890,35.md
+36,League match #18,Charlton Ath,home,4-4-2,2–0,3–1,2,29,699102,36.md
+37,No match,,,,,,2,29,670372,37.md
+38,League match #19,Barnsley,away,4-4-2,0–0,1–2,3,29,587420,38.md
+39,No match,,,,,,3,29,558538,39.md
+40,League match #20,Middlesbro,home,5-3-2,0–0,0–0,3,30,571446,40.md
+41,Friendly,Ferencvaros,home,4-4-2,1–0,2–0,3,30,571116,41.md
+42,League match #21,Norwich City,away,5-3-2,1–0,1–0,3,32,603354,42.md
+43,No match,,,,,,3,32,574456,43.md
+44,League match #22,Arsenal,home,4-4-2,0–0,0–0,3,33,588472,44.md
+45,League match #23,Tranmere Rovers,away,4-4-2,2–0,3–0,2,35,570778,45.md
+46,No match,,,,,,2,35,541832,46.md
+47,League match #24,Coventry City,home,5-3-2,1–0,2–0,1,37,551928,47.md
+48,No match,,,,,,1,37,570966,48.md
+49,League match #25,Reading,away,5-3-2,1–1,1–1,3,38,503330,49.md
+50,League match #26,Bolton W,home,5-3-2,0–2,0–2,3,38,513440,50.md
+51,No match,,,,,,3,38,484370,51.md
+52,League match #27,Port Vale,away,5-3-2,2–0,6–0,3,40,473558,52.md
+53,No match,,,,,,3,40,444400,53.md
+54,League match #28,Everton,home,4-4-2,0–0,1–1,3,41,515158,54.md
+55,League match #29,Ipswich Town,away,4-4-2,1–0,1–0,3,43,511069,55.md
+56,League match #30,Stoke City,home,4-4-2,2–0,4–0,2,45,519066,56.md
+57,No match,,,,,,2,45,490016,57.md
+58,No match,,,,,,15,0,481352,58.md

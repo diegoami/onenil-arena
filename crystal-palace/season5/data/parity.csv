@@ -1,0 +1,26 @@
+row,desktop,runner,same
+1,┌─────────────────┐ ┌─Crystal Palace-────────────────,┌─────────────────┐ ┌─Crystal Palace-────────────────,True
+2,│ TEAM            │ │ formation                 5-3-2,│ TEAM            │ │ formation                 5-3-2,True
+3,├ Crystal Palace- ┤ ├─FIRST TEAM AVERAGES────────────,├ Crystal Palace- ┤ ├─FIRST TEAM AVERAGES────────────,True
+4,│ MANAGER         │ │ confidence       could be worse,│ MANAGER         │ │ confidence       could be worse,True
+5,├ Codex           ┤ │ fitness              acceptable,├ Codex           ┤ │ fitness              acceptable,True
+6,│ MONEY           │ │ energy                below par,│ MONEY           │ │ energy                below par,True
+7,"├ 273,447         ┤ │ hardness                average","├ 273,447         ┤ │ hardness                average",True
+8,│ LEAGUE POS.   2 │ ├─RATINGS────────┬────┬───┬───┬──,│ LEAGUE POS.   2 │ ├─RATINGS────────┬────┬───┬───┬──,True
+9,│ SEASON  1998/99 │ │ goalkeeper     │■■■■■■■■■■■■■■■,│ SEASON  1998/99 │ │ goalkeeper     │■■■■■■■■■■■■■■■,True
+10,└─────────────────┘ │ defence        │■■■■■■■■■■■■■■■,└─────────────────┘ │ defence        │■■■■■■■■■■■■■■■,True
+11,┌─────────────────┐ │ midfield       │■■■■■■■■■■■■■■■,┌─────────────────┐ │ midfield       │■■■■■■■■■■■■■■■,True
+12,│ NEXT OPPONENTS  │ │ attack         │■■■■■■■■■■■■■■■,│ NEXT OPPONENTS  │ │ attack         │■■■■■■■■■■■■■■■,True
+13,├ Bolton W------- ┤ ├───────────────┬┴┬─┬─┼─┬─┼─┬─┼─┬,├ Bolton W------- ┤ ├───────────────┬┴┬─┬─┼─┬─┼─┬─┼─┬,True
+14,"│ MANAGER         │ ├─TEAM VALUE────┤ │ │5,6│9│0,0│0│","│ MANAGER         │ ├─TEAM VALUE────┤ │ │5,6│9│0,0│0│",True
+15,├ Todd            ┤ ├─TACTICS───────┴─┴─┴─┴─┴─┴─┴─┴─┴,├ Todd            ┤ ├─TACTICS───────┴─┴─┴─┴─┴─┴─┴─┴─┴,True
+16,│ LEAGUE          │ │ positioning        push forward,│ LEAGUE          │ │ positioning        push forward,True
+17,├ DIVISION ONE    │ │ possession         pass quickly,├ DIVISION ONE    │ │ possession         pass quickly,True
+18,│ LEAGUE POS.  10 │ │ passing             long passes,│ LEAGUE POS.  10 │ │ passing             long passes,True
+19,╞═════════════════╡ │ aggression         avoid injury,╞═════════════════╡ │ aggression         avoid injury,True
+20,│COMPETITION      │ │ defence              half pitch,│COMPETITION      │ │ defence              half pitch,True
+21,├Friendly #1      ┤ │ protection      sag back to box,├Friendly #1      ┤ │ protection      sag back to box,True
+22,│VENUE       away │ │ offside               play safe,│VENUE       away │ │ offside               play safe,True
+23,└─────────────────┘ │ marking              man to man,└─────────────────┘ │ marking              man to man,True
+24,└────────────────────────────────,└────────────────────────────────,True
+25,Game saved.,INS-Change information  SPACEBAR-Squad,False

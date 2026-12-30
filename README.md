@@ -1,5 +1,7 @@
 # One-Nil Arena
 
+[**Crystal Palace · 1998/99 · Promoted**](crystal-palace/season5/README.md) · [Opponent-aware manager](crystal-palace/season5/method.md) · [Tactical findings](crystal-palace/season5/tactics.md) · [Next seasons](crystal-palace/season5/policy.md)
+
 [How a forward’s role changes the opponent’s marking · 43-fixture experiment](crystal-palace/tactics/counters/README.md)
 
 [Opponent tactics and custom marking](crystal-palace/tactics/README.md) · [Current manager plan](crystal-palace/journal/policy.md)

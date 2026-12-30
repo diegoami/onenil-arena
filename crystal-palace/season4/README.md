@@ -89,3 +89,5 @@ The top-eight aim was gone long before the last week. We lost the first four lea
 | [56](56.md) | League match #30 | Sheffield Wed | away | 1–1 | 2–1 | 15 | 16 | £335,623 |
 | [57](57.md) | No match |  |  |  |  | 15 | 16 | £304,535 |
 | [58](58.md) | No match |  |  |  |  | 2 | 0 | £273,447 |
+
+[Continue to 1998/99 · Division One](../season5/README.md)
