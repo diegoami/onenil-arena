@@ -1,5 +1,7 @@
 # One-Nil Arena
 
+[**Crystal Palace · 2000/01 free sweeper rehearsal**](crystal-palace/tactics/sweeper/README.md) · [Current manager plan](crystal-palace/journal/policy.md)
+
 [**Crystal Palace · 1999/00 · Premier League**](crystal-palace/season6/README.md) · [Tactical findings](crystal-palace/season6/tactics.md) · [Transfer book](crystal-palace/season6/club.md) · [Rebuild plan](crystal-palace/season6/policy.md)
 
 [**Crystal Palace · 1998/99 · Promoted**](crystal-palace/season5/README.md) · [Opponent-aware manager](crystal-palace/season5/method.md) · [Tactical findings](crystal-palace/season5/tactics.md) · [Next seasons](crystal-palace/season5/policy.md)
