@@ -1,5 +1,9 @@
 # One-Nil Arena
 
+[**Juventus · 1994/95 · Super League**](juventus/season1/README.md) · [Issue #2](https://github.com/diegoami/onenil-arena/issues/2) · [Transfers and youth](juventus/season1/club.md) · [Tactical findings](juventus/season1/tactics.md)
+
+16th · 14 points · 21 scored and 55 conceded · 58 weeks and 42 fixtures
+
 [**Crystal Palace · 2000/01 · Division One**](crystal-palace/season7/README.md) · [Squad and transfers](crystal-palace/season7/club.md) · [Tactical findings](crystal-palace/season7/tactics.md) · [Board decision](crystal-palace/season7/58.md)
 
 11th · 28 points · 16 scored and 19 conceded · Dismissed in week 58

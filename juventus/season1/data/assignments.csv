@@ -1,0 +1,463 @@
+week,role,name,mark,personal,instructions
+1,GK,O Barnes,Free,False,come out of box P / keep the ball / throw the ball / avoid injury
+1,SW,M Torricelli,Free,False,push forward    P / keep the ball / short passes / avoid injury    P
+1,CB,M Carrera,zonal,False,stay back       P / pass quickly    P / short passes / avoid injury
+1,CB,J Kohler,zonal,False,stay back       P / pass quickly    P / short passes / avoid injury    P
+1,DM,A Tacchinari,zonal,False,push forward / keep the ball / short passes / avoid injury
+1,CM,R Baggio,zonal,False,push forward / keep the ball / short passes / avoid injury
+1,LM,D Deschamps,zonal,False,push forward / keep the ball / short passes / avoid injury    P
+1,RM,A Conte,zonal,False,push forward / keep the ball / short passes / avoid injury
+1,FM,P Sousa,zonal,False,push forward / keep the ball / short passes / avoid injury    P
+1,CF,F Ravanelli,zonal,False,push forward / keep the ball / short passes / avoid injury
+1,ST,C Grabbi,zonal,False,push forward / keep the ball / short passes / avoid injury
+2,GK,O Barnes,Free,False,come out of box P / keep the ball / throw the ball / avoid injury
+2,SW,M Torricelli,Free,False,push forward    P / keep the ball / short passes / avoid injury    P
+2,CB,M Carrera,zonal,False,stay back       P / pass quickly    P / short passes / avoid injury
+2,CB,J Kohler,zonal,False,stay back       P / pass quickly    P / short passes / avoid injury    P
+2,DM,A Dore,zonal,False,push forward / keep the ball / short passes / avoid injury    P
+2,CM,R Baggio,zonal,False,push forward / keep the ball / short passes / avoid injury
+2,LM,D Deschamps,zonal,False,push forward / keep the ball / short passes / avoid injury    P
+2,RM,A Conte,zonal,False,push forward / keep the ball / short passes / avoid injury
+2,FM,P Sousa,zonal,False,push forward / keep the ball / short passes / avoid injury    P
+2,CF,E Fantini,zonal,False,push forward / keep the ball / short passes / avoid injury
+2,ST,G Vialli,zonal,False,push forward / keep the ball / short passes / avoid injury
+3,GK,G Harper,Free,False,come out of box P / keep the ball / throw the ball / avoid injury    P
+3,SW,M Torricelli,Free,False,push forward    P / keep the ball / short passes / avoid injury    P
+3,CB,J Kohler,zonal,False,stay back       P / pass quickly    P / short passes / avoid injury    P
+3,CB,M Carrera,zonal,False,stay back       P / pass quickly    P / short passes / avoid injury
+3,CM,A Conte,zonal,False,push forward / keep the ball / short passes / avoid injury
+3,LM,D Deschamps,zonal,False,push forward / keep the ball / short passes / avoid injury    P
+3,RM,E Wills,zonal,False,push forward / keep the ball / short passes / avoid injury
+3,FM,R Baggio,zonal,False,push forward / keep the ball / short passes / avoid injury
+3,CF,F Ravanelli,zonal,False,push forward / keep the ball / short passes / avoid injury
+3,ST,G Vialli,zonal,False,push forward / keep the ball / short passes / avoid injury
+3,ST,C Grabbi,zonal,False,push forward / keep the ball / short passes / avoid injury
+4,GK,G Harper,Free,False,come out of box P / keep the ball / throw the ball / avoid injury    P
+4,SW,M Torricelli,Free,False,push forward    P / keep the ball / short passes / avoid injury    P
+4,CB,J Kohler,zonal,False,stay back       P / pass quickly    P / short passes / avoid injury    P
+4,CB,M Carrera,zonal,False,stay back       P / pass quickly    P / short passes / avoid injury
+4,CM,A Conte,zonal,False,push forward / keep the ball / short passes / avoid injury
+4,LM,D Deschamps,zonal,False,push forward / keep the ball / short passes / avoid injury    P
+4,RM,E Wills,zonal,False,push forward / keep the ball / short passes / avoid injury
+4,FM,P Sousa,zonal,False,push forward / keep the ball / short passes / avoid injury    P
+4,CF,E Fantini,zonal,False,push forward / keep the ball / short passes / avoid injury
+4,ST,G Vialli,zonal,False,push forward / keep the ball / short passes / avoid injury
+4,ST,C Grabbi,zonal,False,push forward / keep the ball / short passes / avoid injury
+5,GK,A Peruzzi,Free,False,come out of box P / keep the ball / throw the ball / avoid injury
+5,SW,M Torricelli,Free,False,push forward    P / keep the ball / short passes / avoid injury    P
+5,CB,J Kohler,zonal,False,stay back       P / pass quickly    P / short passes / avoid injury    P
+5,CB,M Carrera,zonal,False,stay back       P / pass quickly    P / short passes / avoid injury
+5,DM,A Tacchinari,zonal,False,push forward / keep the ball / short passes / avoid injury
+5,CM,A Conte,zonal,False,push forward / keep the ball / short passes / avoid injury
+5,LM,D Deschamps,zonal,False,push forward / keep the ball / short passes / avoid injury    P
+5,RM,A Di Livio,zonal,False,push forward / keep the ball / short passes / avoid injury
+5,FM,R Baggio,zonal,False,push forward / keep the ball / short passes / avoid injury
+5,CF,F Ravanelli,zonal,False,push forward / keep the ball / short passes / avoid injury
+5,ST,G Vialli,zonal,False,push forward / keep the ball / short passes / avoid injury
+6,GK,O Barnes,Free,False,come out of box P / keep the ball / throw the ball / avoid injury
+6,SW,M Torricelli,Free,False,push forward    P / keep the ball / short passes / avoid injury    P
+6,CB,C Ferrera,zonal,False,stay back       P / pass quickly    P / short passes / avoid injury
+6,CB,M Carrera,zonal,False,stay back       P / pass quickly    P / short passes / avoid injury
+6,DM,A Dore,zonal,False,push forward / keep the ball / short passes / avoid injury    P
+6,CM,A Conte,zonal,False,push forward / keep the ball / short passes / avoid injury
+6,LM,D Deschamps,zonal,False,push forward / keep the ball / short passes / avoid injury    P
+6,RM,A Di Livio,zonal,False,push forward / keep the ball / short passes / avoid injury
+6,FM,R Baggio,zonal,False,push forward / keep the ball / short passes / avoid injury
+6,CF,F Ravanelli,zonal,False,push forward / keep the ball / short passes / avoid injury
+6,ST,G Vialli,zonal,False,push forward / keep the ball / short passes / avoid injury
+7,GK,A Peruzzi,Free,False,come out of box P / keep the ball / throw the ball / avoid injury
+7,SW,M Torricelli,Free,False,push forward    P / keep the ball / short passes / avoid injury    P
+7,CB,C Ferrera,zonal,False,stay back       P / pass quickly    P / short passes / avoid injury
+7,CB,M Carrera,zonal,False,stay back       P / pass quickly    P / short passes / avoid injury
+7,CM,S Tognon,zonal,False,push forward / keep the ball / short passes / avoid injury
+7,LM,A Conte,zonal,False,push forward / keep the ball / short passes / avoid injury
+7,RM,A Di Livio,zonal,False,push forward / keep the ball / short passes / avoid injury
+7,FM,R Baggio,zonal,False,push forward / keep the ball / short passes / avoid injury
+7,CF,F Ravanelli,zonal,False,push forward / keep the ball / short passes / avoid injury
+7,ST,A Del Piero,zonal,False,push forward / keep the ball / short passes / avoid injury
+7,ST,G Vialli,zonal,False,push forward / keep the ball / short passes / avoid injury
+9,GK,A Peruzzi,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+9,SW,M Torricelli,Free,False,push forward    P / pass quickly / short passes / avoid injury    P
+9,CB,J Kohler,G Durie (CF),False,stay back       P / pass quickly    P / short passes / avoid injury    P
+9,CB,M Carrera,C Miller (FM),False,stay back       P / pass quickly    P / short passes / avoid injury
+9,CM,A Conte,S McCall (DM),False,push forward / pass quickly / short passes / avoid injury
+9,LM,D Deschamps,B Laudrup (RW),False,push forward / pass quickly / short passes / avoid injury    P
+9,RM,A Di Livio,I Durrant (LM),False,push forward / pass quickly / short passes / avoid injury
+9,FM,R Baggio,A McLaren (SW),False,push forward / pass quickly / short passes / avoid injury
+9,CF,F Ravanelli,B Boli (CB),False,push forward / pass quickly / short passes / avoid injury
+9,ST,P Sousa,R Gough (CB),False,push forward / pass quickly / short passes / avoid injury    P
+9,ST,G Vialli,C Moore (RB),False,push forward / pass quickly / short passes / avoid injury
+10,GK,A Peruzzi,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+10,SW,M Torricelli,Free,False,push forward    P / pass quickly / short passes / avoid injury    P
+10,CB,C Ferrera,S Milosevic (ST),False,stay back       P / pass quickly    P / short passes / avoid injury
+10,CB,M Carrera,N Bjekovic (ST),False,stay back       P / pass quickly    P / short passes / avoid injury
+10,CM,S Tognon,A Nadj (DM),False,push forward / pass quickly / short passes / avoid injury
+10,LM,D Deschamps,D Ciric (RM),False,push forward / pass quickly / short passes / avoid injury    P
+10,RM,A Di Livio,D Tesovic (LM),False,push forward / pass quickly / short passes / avoid injury
+10,FM,R Baggio,I Tasevski (SW),False,push forward / pass quickly / short passes / avoid injury
+10,CF,F Ravanelli,V Mijalkovic (CB),False,push forward / pass quickly / short passes / avoid injury
+10,ST,P Sousa,M Cermelj (RB),False,push forward / pass quickly / short passes / avoid injury    P
+10,ST,G Vialli,Z Mirkovic (LB),False,push forward / pass quickly / short passes / avoid injury
+11,GK,A Peruzzi,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+11,SW,M Torricelli,Free,False,push forward    P / pass quickly / short passes / avoid injury    P
+11,CB,J Kohler,P Signori (ST),False,stay back       P / pass quickly    P / short passes / avoid injury    P
+11,CB,M Carrera,A Boksic (ST),False,stay back       P / pass quickly    P / short passes / avoid injury
+11,DM,A Tacchinari,R Bacci (ST),False,push forward / pass quickly / short passes / avoid injury
+11,CM,A Conte,R Di Matteo (DM),False,push forward / pass quickly / short passes / avoid injury
+11,LM,D Deschamps,D Fuser (RM),False,push forward / pass quickly / short passes / avoid injury    P
+11,RM,A Di Livio,A Winter (LM),False,push forward / pass quickly / short passes / avoid injury
+11,FM,R Baggio,C Bergodi (SW),False,push forward / pass quickly / short passes / avoid injury
+11,CF,E Fantini,P Negro (CB),False,push forward / pass quickly / short passes / avoid injury
+11,ST,G Vialli,J Chamot (RB),False,push forward / pass quickly / short passes / avoid injury
+12,GK,O Barnes,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+12,SW,M Torricelli,Free,False,push forward    P / pass quickly / short passes / avoid injury    P
+12,CB,C Ferrera,N Bjekovic (ST),False,stay back       P / pass quickly    P / short passes / avoid injury
+12,CB,M Carrera,S Milosevic (ST),False,stay back       P / pass quickly    P / short passes / avoid injury
+12,CM,A Conte,A Nadj (DM),False,push forward / pass quickly / short passes / avoid injury
+12,LM,D Deschamps,M Todorovic (RM),False,push forward / pass quickly / short passes / avoid injury    P
+12,RM,A Di Livio,D Tesovic (LM),False,push forward / pass quickly / short passes / avoid injury
+12,FM,R Baggio,I Tasevski (SW),False,push forward / pass quickly / short passes / avoid injury
+12,CF,F Ravanelli,V Mijalkovic (CB),False,push forward / pass quickly / short passes / avoid injury
+12,ST,P Sousa,M Cermelj (RB),False,push forward / pass quickly / short passes / avoid injury    P
+12,ST,G Vialli,Z Mirkovic (LB),False,push forward / pass quickly / short passes / avoid injury
+13,GK,A Peruzzi,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+13,CB,J Kohler,S Yuran (ST),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+13,CB,C Ferrera,L Drulovic (ST),True,stay back       P / pass quickly    P / long passes / avoid injury
+13,LB,M Carrera,I Domingos (CF),True,stay back       P / pass quickly    P / long passes / avoid injury
+13,RB,A Tacchinari,Protect zone,True,stay back       P / pass quickly / long passes / avoid injury
+13,CM,L Proudfoot,R Filipe (CM),True,push forward / pass quickly / long passes / avoid injury    P
+13,LM,S Tognon,V Kulkov (RM),True,push forward / pass quickly / long passes / avoid injury
+13,RM,A Conte,C Oceano (LM),True,push forward / pass quickly / long passes / avoid injury
+13,FM,R Baggio,J Costa (DM),True,push forward / pass quickly / long passes / avoid injury
+13,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+13,ST,C Grabbi,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+14,GK,A Peruzzi,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+14,CB,J Kohler,R Bacci (ST),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+14,CB,C Ferrera,A Boksic (ST),True,stay back       P / pass quickly    P / short passes / avoid injury
+14,LB,A Tacchinari,P Signori (ST),True,stay back       P / pass quickly / short passes / avoid injury
+14,RB,M Torricelli,A Winter (LM),True,stay back       P / pass quickly / short passes / avoid injury    P
+14,CM,P Sousa,R Di Matteo (DM),True,push forward / pass quickly / short passes / avoid injury    P
+14,LM,D Deschamps,G Venturin (RM),True,push forward / pass quickly / short passes / avoid injury    P
+14,RM,A Di Livio,G Favalli (LB),True,push forward / pass quickly / short passes / avoid injury
+14,CF,E Fantini,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+14,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+14,ST,C Grabbi,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+15,GK,A Peruzzi,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+15,CB,J Kohler,I Zamorano (ST),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+15,CB,C Ferrera,J Amavisca (ST),True,stay back       P / pass quickly    P / long passes / avoid injury
+15,LB,A Tacchinari,M Laudrup (FM),True,stay back       P / pass quickly / long passes / avoid injury
+15,RB,M Torricelli,Protect zone,True,stay back       P / pass quickly / long passes / avoid injury    P
+15,CM,A Conte,A Sandro (CM),True,push forward / pass quickly / long passes / avoid injury
+15,LM,D Deschamps,F Redondo (RM),True,push forward / pass quickly / long passes / avoid injury    P
+15,RM,A Di Livio,F Hierro (LM),True,push forward / pass quickly / long passes / avoid injury
+15,FM,R Baggio,L Enrique (DM),True,push forward / pass quickly / long passes / avoid injury
+15,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+15,ST,A Del Piero,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+16,GK,A Peruzzi,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+16,CB,J Kohler,E Amunike (CF),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+16,CB,C Ferrera,S Pinto (ST),True,stay back       P / pass quickly    P / long passes / avoid injury
+16,LB,A Tacchinari,L Filipe (RW),True,stay back       P / pass quickly / long passes / avoid injury
+16,RB,M Torricelli,N Valente (LM),True,stay back       P / pass quickly / long passes / avoid injury    P
+16,CM,A Conte,C Peixe (CM),True,push forward / pass quickly / long passes / avoid injury
+16,LM,D Deschamps,L Nelson (RB),True,push forward / pass quickly / long passes / avoid injury    P
+16,RM,A Di Livio,N Naybet (LB),True,push forward / pass quickly / long passes / avoid injury
+16,FM,R Baggio,K Balakov (FM),True,push forward / pass quickly / long passes / avoid injury
+16,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+16,ST,A Del Piero,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+17,GK,A Peruzzi,Free,False,come out of box P / pass quickly / throw the ball / go in hard
+17,CB,J Kohler,N Ouedec (ST),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+17,CB,C Ferrera,S Siasia (CF),True,stay back       P / pass quickly    P / short passes / go in hard
+17,LB,W Miller,J N'Doram (FM),True,stay back       P / pass quickly / short passes / go in hard
+17,RB,M Torricelli,R Pedros (LW),True,stay back       P / pass quickly / short passes / avoid injury    P
+17,CM,A Conte,C Pignol (CM),True,push forward / pass quickly / short passes / go in hard
+17,LM,D Deschamps,J Ferri (RW),True,push forward / pass quickly / short passes / avoid injury    P
+17,RM,A Di Livio,C Makelele (CM),True,push forward / pass quickly / short passes / go in hard
+17,FM,R Baggio,Protect zone,True,push forward / pass quickly / short passes / go in hard
+17,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / short passes / go in hard
+17,ST,A Del Piero,Protect zone,True,push forward / pass quickly / short passes / go in hard
+18,GK,J Edwards,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+18,CB,J Kohler,N Ouedec (ST),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+18,CB,C Ferrera,P Loko (CF),True,stay back       P / pass quickly    P / short passes / avoid injury
+18,LB,W Miller,J N'Doram (RW),True,stay back       P / pass quickly / short passes / avoid injury
+18,RB,A Tacchinari,J Ferri (FM),True,stay back       P / pass quickly / short passes / avoid injury
+18,CM,A Conte,C Makelele (CM),True,push forward / pass quickly / short passes / avoid injury
+18,LM,D Deschamps,C Pignol (CM),True,push forward / pass quickly / short passes / avoid injury    P
+18,RM,S Kirk,F Renou (LW),True,push forward    P / pass quickly / short passes / avoid injury    P
+18,CF,O Callaway,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+18,ST,A Del Piero,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+18,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+19,GK,A Peruzzi,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+19,CB,J Kohler,F Maurice (ST),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+19,CB,C Ferrera,J Debbah (ST),True,stay back       P / pass quickly    P / short passes / avoid injury
+19,LB,W Miller,C Rivenet (FM),True,stay back       P / pass quickly / short passes / avoid injury
+19,RB,M Torricelli,S Deplace (LM),True,stay back       P / pass quickly / short passes / avoid injury    P
+19,CM,A Conte,E Roy (DM),True,push forward / pass quickly / short passes / avoid injury
+19,LM,D Deschamps,G Anselmini (RB),True,push forward / pass quickly / short passes / avoid injury    P
+19,RM,A Di Livio,M Amaros (LB),True,push forward / pass quickly / short passes / avoid injury
+19,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+19,ST,A Del Piero,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+19,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+21,GK,A Peruzzi,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+21,CB,J Kohler,M Degryse (ST),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+21,CB,C Ferrera,Y Preko (ST),True,stay back       P / pass quickly    P / short passes / avoid injury
+21,LB,W Miller,D Boffin (RM),True,stay back       P / pass quickly / short passes / avoid injury
+21,RB,M Torricelli,P Zetterberg (LM),True,stay back       P / pass quickly / short passes / avoid injury    P
+21,CM,A Conte,J Bosman (FM),True,push forward / pass quickly / short passes / avoid injury
+21,LM,P Sousa,O Doll (RB),True,push forward / pass quickly / short passes / avoid injury    P
+21,RM,A Di Livio,B Crasson (LB),True,push forward / pass quickly / short passes / avoid injury
+21,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+21,ST,A Del Piero,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+21,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+24,GK,A Peruzzi,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+24,CB,J Kohler,T Brolin (ST),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+24,CB,C Ferrera,G Zola (ST),True,stay back       P / pass quickly    P / short passes / avoid injury
+24,LB,W Miller,R Sensini (RM),True,stay back       P / pass quickly / short passes / avoid injury
+24,RB,M Torricelli,M Crippa (LM),True,stay back       P / pass quickly / short passes / avoid injury    P
+24,CM,P Sousa,D Baggio (DM),True,push forward / pass quickly / short passes / avoid injury    P
+24,LM,D Deschamps,A Benarrivo (RB),True,push forward / pass quickly / short passes / avoid injury    P
+24,RM,A Di Livio,G Franchini (LB),True,push forward / pass quickly / short passes / avoid injury
+24,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+24,ST,A Del Piero,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+24,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+25,GK,N Blake,Free,False,come out of box P / pass quickly / throw the ball / avoid injury    P
+25,CB,M Carrera,S Yuran (ST),True,stay back       P / pass quickly    P / short passes / avoid injury
+25,CB,C Ferrera,L Drulovic (ST),True,stay back       P / pass quickly    P / short passes / avoid injury
+25,LB,W Miller,J Costa (DM),True,stay back       P / pass quickly / short passes / avoid injury
+25,RB,A Tacchinari,I Domingos (CF),True,stay back       P / pass quickly / short passes / avoid injury
+25,CM,A Conte,R Filipe (CM),True,push forward / pass quickly / short passes / avoid injury
+25,LM,P Sousa,V Kulkov (RM),True,push forward / pass quickly / short passes / avoid injury    P
+25,RM,I Primus,C Oceano (LM),True,push forward / pass quickly / short passes / avoid injury    P
+25,CF,O Rowe,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+25,ST,R Baggio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+25,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+26,GK,H Gundelach,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+26,CB,J Kohler,J Litmanen (ST),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+26,CB,C Ferrera,N Kanu (CF),True,stay back       P / pass quickly    P / short passes / avoid injury
+26,LB,A Tacchinari,P Van Vossen (RW),True,stay back       P / pass quickly / short passes / avoid injury
+26,RB,M Torricelli,M Overmars (LW),True,stay back       P / pass quickly / short passes / avoid injury    P
+26,CM,A Conte,E Davids (CM),True,push forward / pass quickly / short passes / avoid injury
+26,LM,D Deschamps,F Rijkaard (RB),True,push forward / pass quickly / short passes / avoid injury    P
+26,RM,A Di Livio,M Reiziger (LB),True,push forward / pass quickly / short passes / avoid injury
+26,FM,P Sousa,F De Boer (CB),True,push forward / pass quickly / short passes / avoid injury    P
+26,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+26,ST,R Baggio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+28,GK,H Gundelach,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+28,CB,A Paganin,N Pisarev (ST),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+28,CB,C Ferrera,M Muk'madiev (ST),True,stay back       P / pass quickly    P / short passes / avoid injury
+28,LB,W Miller,V Karpin (RM),True,stay back       P / pass quickly / short passes / avoid injury
+28,RB,M Torricelli,I Tsymbalar (LM),True,stay back       P / pass quickly / short passes / avoid injury    P
+28,CM,A Conte,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+28,LM,D Deschamps,V Ternavski (RB),True,push forward / pass quickly / short passes / avoid injury    P
+28,RM,A Di Livio,Y Nikiforov (LB),True,push forward / pass quickly / short passes / avoid injury
+28,FM,P Sousa,A Pyatnitski (DM),True,push forward / pass quickly / short passes / avoid injury    P
+28,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+28,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+29,GK,N Blake,Free,False,come out of box P / pass quickly / throw the ball / avoid injury    P
+29,CB,A Paganin,U Spies (ST),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+29,CB,C Ferrera,A Rraklli (ST),True,stay back       P / pass quickly    P / short passes / avoid injury
+29,LB,W Miller,A Borodyuk (DM),True,stay back       P / pass quickly / short passes / avoid injury
+29,RB,A Tacchinari,R Cardoso (FM),True,stay back       P / pass quickly / short passes / avoid injury
+29,CM,A Conte,A Zeyer (CM),True,push forward / pass quickly / short passes / avoid injury
+29,LM,D Deschamps,R Kohl (RM),True,push forward / pass quickly / short passes / avoid injury    P
+29,RM,N Booth,M Braun (LM),True,push forward / pass quickly / short passes / avoid injury
+29,CF,R Poulton,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+29,ST,R Baggio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+29,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+30,GK,H Gundelach,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+30,CB,J Kohler,V Besch'nykh (ST),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+30,CB,C Ferrera,F Neubarth (ST),True,stay back       P / pass quickly    P / short passes / avoid injury
+30,LB,W Miller,Protect zone,True,stay back       P / pass quickly / short passes / avoid injury
+30,RB,M Torricelli,B Hobsch (FM),True,stay back       P / pass quickly / short passes / avoid injury    P
+30,CM,A Conte,A Wiedener (CM),True,push forward / pass quickly / short passes / avoid injury
+30,LM,D Deschamps,T Wolter (RM),True,push forward / pass quickly / short passes / avoid injury    P
+30,RM,A Di Livio,M Votava (LM),True,push forward / pass quickly / short passes / avoid injury
+30,FM,R Baggio,R Bratseth (DM),True,push forward / pass quickly / short passes / avoid injury
+30,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+30,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+32,GK,H Gundelach,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+32,CB,C Ferrera,K Riedle (CF),True,stay back       P / pass quickly    P / short passes / avoid injury
+32,CB,A Paganin,S Chapuisat (ST),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+32,LB,W Miller,A Moller (FM),True,stay back       P / pass quickly / short passes / avoid injury
+32,RB,M Torricelli,M Zorc (LW),True,stay back       P / pass quickly / short passes / avoid injury    P
+32,CM,A Conte,T Franck (CM),True,push forward / pass quickly / short passes / avoid injury
+32,LM,D Deschamps,S Reuter (RW),True,push forward / pass quickly / short passes / avoid injury    P
+32,RM,A Di Livio,K Reinhardt (CM),True,push forward / pass quickly / short passes / avoid injury
+32,FM,R Baggio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+32,CF,E Fantini,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+32,ST,A Del Piero,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+34,GK,H Gundelach,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+34,SW,M Torricelli,Free,False,stay back       P / pass quickly / short passes / avoid injury    P
+34,CB,C Ferrera,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury
+34,CB,J Kohler,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury    P
+34,DM,A Tacchinari,Protect zone,True,stay back       P / pass quickly / short passes / avoid injury
+34,CM,P Sousa,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+34,LM,D Deschamps,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+34,RM,A Di Livio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+34,FM,R Baggio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+34,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+34,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+35,GK,J Edwards,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+35,CB,A Paganin,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury    P
+35,CB,C Ferrera,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury
+35,LB,W Miller,Protect zone,True,stay back       P / pass quickly / short passes / avoid injury
+35,RB,A Tacchinari,Protect zone,True,stay back       P / pass quickly / short passes / avoid injury
+35,CM,A Conte,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+35,LM,D Deschamps,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+35,RM,J Hutchings,C Oceano (LM),False,push forward    P / pass quickly / short passes / avoid injury
+35,CF,O Rowe,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+35,ST,R Baggio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+35,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+36,GK,H Gundelach,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+36,SW,M Torricelli,Free,False,stay back       P / pass quickly / short passes / avoid injury    P
+36,CB,J Kohler,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury    P
+36,CB,C Ferrera,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury
+36,DM,A Tacchinari,Protect zone,True,stay back       P / pass quickly / short passes / avoid injury
+36,CM,A Conte,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+36,LM,P Sousa,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+36,RM,A Di Livio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+36,FM,R Baggio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+36,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+36,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+38,GK,H Gundelach,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+38,SW,M Torricelli,Free,False,stay back       P / pass quickly / short passes / avoid injury    P
+38,CB,C Ferrera,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury
+38,CB,A Paganin,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury    P
+38,DM,A Tacchinari,Protect zone,True,stay back       P / pass quickly / short passes / avoid injury
+38,CM,A Conte,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+38,LM,P Sousa,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+38,RM,A Di Livio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+38,FM,R Baggio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+38,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+38,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+40,GK,H Gundelach,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+40,SW,M Torricelli,Free,False,stay back       P / pass quickly / short passes / avoid injury    P
+40,CB,C Ferrera,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury
+40,CB,J Kohler,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury    P
+40,DM,A Tacchinari,Protect zone,True,stay back       P / pass quickly / short passes / avoid injury
+40,CM,A Conte,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+40,LM,D Deschamps,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+40,RM,A Di Livio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+40,FM,P Sousa,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+40,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+40,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+41,GK,H Gundelach,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+41,CB,A Paganin,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury    P
+41,CB,C Ferrera,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury
+41,LB,W Miller,Protect zone,True,stay back       P / pass quickly / short passes / avoid injury
+41,RB,A Tacchinari,Protect zone,True,stay back       P / pass quickly / short passes / avoid injury
+41,CM,P Sousa,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+41,LM,D Deschamps,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+41,RM,H Faulkner,J Neun (LW),False,push forward / pass quickly / short passes / avoid injury
+41,CF,O Callaway,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+41,ST,R Baggio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+41,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+42,GK,H Gundelach,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+42,SW,M Torricelli,Free,False,stay back       P / pass quickly / short passes / avoid injury    P
+42,CB,J Kohler,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury    P
+42,CB,C Ferrera,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury
+42,DM,A Paganin,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury    P
+42,CM,A Conte,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+42,LM,D Deschamps,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+42,RM,A Di Livio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+42,FM,R Baggio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+42,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+42,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+44,GK,A Peruzzi,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+44,SW,M Torricelli,Free,False,stay back       P / pass quickly / short passes / avoid injury    P
+44,CB,C Ferrera,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury
+44,CB,A Paganin,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury    P
+44,DM,A Tacchinari,Protect zone,True,stay back       P / pass quickly / short passes / avoid injury
+44,CM,A Conte,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+44,LM,D Deschamps,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+44,RM,A Di Livio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+44,FM,R Baggio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+44,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+44,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+45,GK,H Gundelach,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+45,SW,M Torricelli,Free,False,stay back       P / pass quickly / short passes / avoid injury    P
+45,CB,C Ferrera,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury
+45,CB,J Kohler,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury    P
+45,DM,A Tacchinari,Protect zone,True,stay back       P / pass quickly / short passes / avoid injury
+45,CM,P Sousa,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+45,LM,D Deschamps,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+45,RM,A Di Livio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+45,FM,R Baggio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+45,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+45,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+47,GK,H Gundelach,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+47,SW,M Torricelli,Free,False,stay back       P / pass quickly / short passes / avoid injury    P
+47,CB,C Ferrera,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury
+47,CB,J Kohler,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury    P
+47,DM,A Tacchinari,Protect zone,True,stay back       P / pass quickly / short passes / avoid injury
+47,CM,A Conte,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+47,LM,D Deschamps,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+47,RM,A Di Livio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+47,FM,R Baggio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+47,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+47,ST,A Del Piero,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+49,GK,H Gundelach,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+49,SW,M Torricelli,Free,False,stay back       P / pass quickly / short passes / avoid injury    P
+49,CB,C Ferrera,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury
+49,CB,A Paganin,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury    P
+49,DM,A Tacchinari,Protect zone,True,stay back       P / pass quickly / short passes / avoid injury
+49,CM,A Conte,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+49,LM,D Deschamps,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+49,RM,A Di Livio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+49,FM,R Baggio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+49,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+49,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+50,GK,H Gundelach,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+50,SW,M Torricelli,Free,False,stay back       P / pass quickly / short passes / avoid injury    P
+50,CB,C Ferrera,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury
+50,CB,J Kohler,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury    P
+50,DM,A Tacchinari,Protect zone,True,stay back       P / pass quickly / short passes / avoid injury
+50,CM,A Conte,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+50,LM,P Sousa,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+50,RM,A Di Livio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+50,FM,R Baggio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+50,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+50,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+52,GK,H Gundelach,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+52,SW,A Paganin,Free,False,stay back       P / pass quickly    P / short passes / avoid injury    P
+52,CB,C Ferrera,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury
+52,CB,J Kohler,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury    P
+52,DM,A Tacchinari,Protect zone,True,stay back       P / pass quickly / short passes / avoid injury
+52,CM,A Conte,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+52,LM,D Deschamps,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+52,RM,A Di Livio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+52,FM,R Baggio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+52,CF,E Fantini,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+52,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+54,GK,H Gundelach,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+54,SW,M Torricelli,Free,False,stay back       P / pass quickly / short passes / avoid injury    P
+54,CB,C Ferrera,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury
+54,CB,J Kohler,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury    P
+54,DM,A Paganin,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury    P
+54,CM,A Conte,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+54,LM,D Deschamps,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+54,RM,A Di Livio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+54,FM,R Baggio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+54,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+54,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+55,GK,H Gundelach,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+55,SW,M Torricelli,Free,False,stay back       P / pass quickly / short passes / avoid injury    P
+55,CB,C Ferrera,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury
+55,CB,J Kohler,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury    P
+55,DM,A Tacchinari,Protect zone,True,stay back       P / pass quickly / short passes / avoid injury
+55,CM,P Sousa,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+55,LM,D Deschamps,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+55,RM,A Conte,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+55,FM,R Baggio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+55,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+55,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+56,GK,H Gundelach,Free,False,come out of box P / pass quickly / throw the ball / avoid injury
+56,SW,M Torricelli,Free,False,stay back       P / pass quickly / short passes / avoid injury    P
+56,CB,C Ferrera,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury
+56,CB,J Kohler,Protect zone,True,stay back       P / pass quickly    P / short passes / avoid injury    P
+56,DM,A Tacchinari,Protect zone,True,stay back       P / pass quickly / short passes / avoid injury
+56,CM,P Sousa,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+56,LM,D Deschamps,Protect zone,True,push forward / pass quickly / short passes / avoid injury    P
+56,RM,A Di Livio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+56,FM,R Baggio,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+56,CF,F Ravanelli,Protect zone,True,push forward / pass quickly / short passes / avoid injury
+56,ST,G Vialli,Protect zone,True,push forward / pass quickly / short passes / avoid injury

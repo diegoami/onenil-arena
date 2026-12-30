@@ -1,0 +1,45 @@
+{"week": 1, "requested": ["sweeper", "centre back", "goalkeeper", "centre forward", "right back", "left back", "striker", "right midfield", "left midfield", "defensive midfield", "central midfield"], "size": 30}
+{"week": 3, "requested": ["forward midfield", "left winger", "right winger", "sweeper", "centre back", "goalkeeper", "centre forward", "right back", "left back", "striker", "right midfield"], "size": 33}
+{"week": 5, "requested": ["left midfield", "defensive midfield", "central midfield", "forward midfield", "left winger", "right winger", "sweeper", "centre back", "goalkeeper", "centre forward", "right back"], "size": 33}
+{"week": 7, "requested": ["left back", "striker", "right midfield", "left midfield", "defensive midfield", "central midfield", "forward midfield", "left winger", "right winger", "sweeper", "centre back"], "size": 33}
+{"week": 9, "requested": ["goalkeeper", "centre forward", "right back", "left back", "striker", "right midfield", "left midfield", "defensive midfield", "central midfield", "forward midfield", "left winger"], "size": 32}
+{"week": 11, "requested": ["right winger", "sweeper", "centre back", "goalkeeper", "centre forward", "right back", "left back", "striker", "right midfield", "left midfield", "defensive midfield"], "size": 35}
+{"week": 13, "requested": ["central midfield", "forward midfield", "left winger", "right winger", "sweeper", "centre back", "goalkeeper", "centre forward", "right back", "left back", "striker"], "size": 37}
+{"week": 15, "requested": ["right midfield", "left midfield", "defensive midfield", "central midfield", "forward midfield", "left winger", "right winger", "sweeper", "centre back", "goalkeeper"], "size": 40}
+{"week": 17, "requested": ["centre forward", "right back", "left back", "striker", "right midfield", "left midfield", "defensive midfield"], "size": 40}
+{"week": 19, "requested": ["central midfield", "forward midfield", "left winger", "right winger", "sweeper", "centre back"], "size": 40}
+{"week": 21, "requested": ["goalkeeper", "centre forward", "right back", "left back", "striker", "right midfield"], "size": 40}
+{"week": 23, "requested": ["left midfield", "defensive midfield", "central midfield"], "size": 40}
+{"week": 25, "requested": ["forward midfield", "left winger", "right winger"], "size": 40}
+{"week": 27, "requested": ["sweeper", "centre back"], "size": 40}
+{"week": 28, "requested": ["goalkeeper"], "size": 40}
+{"week": 29, "requested": ["centre forward", "right back"], "size": 40}
+{"week": 30, "requested": ["left back"], "size": 40}
+{"week": 31, "requested": ["striker", "right midfield"], "size": 40}
+{"week": 32, "requested": ["left midfield"], "size": 40}
+{"week": 33, "requested": ["defensive midfield", "central midfield"], "size": 40}
+{"week": 34, "requested": ["forward midfield"], "size": 40}
+{"week": 35, "requested": ["left winger", "right winger"], "size": 40}
+{"week": 36, "requested": ["sweeper"], "size": 40}
+{"week": 37, "requested": ["centre back", "goalkeeper"], "size": 40}
+{"week": 38, "requested": ["centre forward"], "size": 40}
+{"week": 39, "requested": ["right back", "left back"], "size": 40}
+{"week": 40, "requested": ["striker"], "size": 40}
+{"week": 41, "requested": ["right midfield", "left midfield"], "size": 40}
+{"week": 42, "requested": ["defensive midfield"], "size": 40}
+{"week": 43, "requested": ["central midfield", "forward midfield"], "size": 40}
+{"week": 44, "requested": ["left winger"], "size": 40}
+{"week": 45, "requested": ["right winger", "sweeper"], "size": 40}
+{"week": 46, "requested": ["centre back"], "size": 40}
+{"week": 47, "requested": ["goalkeeper", "centre forward"], "size": 40}
+{"week": 48, "requested": ["right back"], "size": 40}
+{"week": 49, "requested": ["left back", "striker"], "size": 40}
+{"week": 50, "requested": ["right midfield"], "size": 40}
+{"week": 51, "requested": ["left midfield", "defensive midfield"], "size": 40}
+{"week": 52, "requested": ["central midfield"], "size": 40}
+{"week": 53, "requested": ["forward midfield", "left winger"], "size": 40}
+{"week": 54, "requested": ["right winger"], "size": 40}
+{"week": 55, "requested": ["sweeper", "centre back"], "size": 40}
+{"week": 56, "requested": ["goalkeeper"], "size": 40}
+{"week": 57, "requested": ["centre forward", "right back"], "size": 40}
+{"week": 58, "requested": ["left back"], "size": 40}

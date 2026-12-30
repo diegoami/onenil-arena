@@ -1,0 +1,121 @@
+{"week": 1, "left": 45, "out": "C Grabbi", "incoming": "G Vialli", "status": "confirmed"}
+{"week": 1, "left": 34, "out": "M Carrera", "incoming": "C Ferrera", "status": "requested"}
+{"week": 1, "left": 33, "out": "M Carrera", "incoming": "C Ferrera", "status": "confirmed"}
+{"week": 1, "left": 28, "out": "O Barnes", "incoming": "M Rampulla", "status": "requested"}
+{"week": 1, "left": 27, "out": "O Barnes", "incoming": "M Rampulla", "status": "confirmed"}
+{"week": 2, "left": 66, "out": "G Vialli", "incoming": "C Grabbi", "status": "requested"}
+{"week": 2, "left": 65, "out": "G Vialli", "incoming": "C Grabbi", "status": "confirmed"}
+{"week": 2, "left": 61, "out": "M Carrera", "incoming": "A Tacchinari", "status": "requested"}
+{"week": 2, "left": 60, "out": "M Carrera", "incoming": "A Tacchinari", "status": "confirmed"}
+{"week": 2, "left": 34, "out": "O Barnes", "incoming": "M Rampulla", "status": "requested"}
+{"week": 2, "left": 28, "out": "O Barnes", "incoming": "M Rampulla", "status": "confirmed"}
+{"week": 3, "left": 56, "out": "F Ravanelli", "incoming": "P Sousa", "status": "requested"}
+{"week": 3, "left": 55, "out": "F Ravanelli", "incoming": "P Sousa", "status": "confirmed"}
+{"week": 3, "left": 45, "out": "M Carrera", "incoming": "A Tacchinari", "status": "confirmed"}
+{"week": 3, "left": 34, "out": "G Harper", "incoming": "M Rampulla", "status": "requested"}
+{"week": 3, "left": 32, "out": "G Harper", "incoming": "M Rampulla", "status": "confirmed"}
+{"week": 4, "left": 45, "out": "E Fantini", "incoming": "R Baggio", "status": "confirmed"}
+{"week": 4, "left": 34, "out": "M Carrera", "incoming": "A Tacchinari", "status": "requested"}
+{"week": 4, "left": 29, "out": "M Carrera", "incoming": "A Tacchinari", "status": "confirmed"}
+{"week": 4, "left": 17, "out": "G Harper", "incoming": "M Rampulla", "status": "requested"}
+{"week": 4, "left": 13, "out": "G Harper", "incoming": "M Rampulla", "status": "confirmed"}
+{"week": 5, "left": 34, "out": "G Vialli", "incoming": "C Grabbi", "status": "requested"}
+{"week": 5, "left": 33, "out": "G Vialli", "incoming": "C Grabbi", "status": "confirmed"}
+{"week": 5, "left": 18, "out": "M Carrera", "incoming": "N Bunce", "status": "requested"}
+{"week": 5, "left": 16, "out": "M Carrera", "incoming": "N Bunce", "status": "confirmed"}
+{"week": 6, "left": 45, "out": "F Ravanelli", "incoming": "P Sousa", "status": "confirmed"}
+{"week": 6, "left": 17, "out": "C Ferrera", "incoming": "J Kohler", "status": "requested"}
+{"week": 6, "left": 17, "out": "C Ferrera", "incoming": "J Kohler", "status": "confirmed"}
+{"week": 7, "left": 45, "out": "F Ravanelli", "incoming": "E Fantini", "status": "confirmed"}
+{"week": 7, "left": 17, "out": "M Carrera", "incoming": "A Tacchinari", "status": "requested"}
+{"week": 7, "left": 13, "out": "M Carrera", "incoming": "A Tacchinari", "status": "confirmed"}
+{"week": 9, "left": 34, "out": "G Vialli", "incoming": "C Grabbi", "status": "requested"}
+{"week": 9, "left": 31, "out": "G Vialli", "incoming": "C Grabbi", "status": "confirmed"}
+{"week": 10, "left": 34, "out": "F Ravanelli", "incoming": "E Fantini", "status": "requested"}
+{"week": 10, "left": 34, "out": "F Ravanelli", "incoming": "E Fantini", "status": "confirmed"}
+{"week": 11, "left": 34, "out": "E Fantini", "incoming": "A Godfrey", "status": "requested"}
+{"week": 11, "left": 32, "out": "E Fantini", "incoming": "A Godfrey", "status": "confirmed"}
+{"week": 11, "left": 17, "out": "J Kohler", "incoming": "C Ferrera", "status": "requested"}
+{"week": 11, "left": 17, "out": "J Kohler", "incoming": "C Ferrera", "status": "confirmed"}
+{"week": 12, "left": 34, "out": "G Vialli", "incoming": "C Grabbi", "status": "requested"}
+{"week": 12, "left": 32, "out": "G Vialli", "incoming": "C Grabbi", "status": "confirmed"}
+{"week": 13, "left": 34, "out": "F Ravanelli", "incoming": "E Fantini", "status": "requested"}
+{"week": 13, "left": 29, "out": "F Ravanelli", "incoming": "E Fantini", "status": "confirmed"}
+{"week": 14, "left": 45, "out": "G Vialli", "incoming": "A Del Piero", "status": "confirmed"}
+{"week": 14, "left": 34, "out": "J Kohler", "incoming": "M Carrera", "status": "requested"}
+{"week": 14, "left": 31, "out": "J Kohler", "incoming": "M Carrera", "status": "confirmed"}
+{"week": 14, "left": 17, "out": "A Peruzzi", "incoming": "M Rampulla", "status": "requested"}
+{"week": 14, "left": 16, "out": "A Peruzzi", "incoming": "M Rampulla", "status": "confirmed"}
+{"week": 15, "left": 34, "out": "A Del Piero", "incoming": "G Vialli", "status": "requested"}
+{"week": 15, "left": 34, "out": "A Del Piero", "incoming": "G Vialli", "status": "confirmed"}
+{"week": 16, "left": 34, "out": "A Del Piero", "incoming": "G Vialli", "status": "requested"}
+{"week": 16, "left": 34, "out": "A Del Piero", "incoming": "G Vialli", "status": "confirmed"}
+{"week": 17, "left": 34, "out": "A Del Piero", "incoming": "G Vialli", "status": "requested"}
+{"week": 17, "left": 31, "out": "A Del Piero", "incoming": "G Vialli", "status": "confirmed"}
+{"week": 18, "left": 45, "out": "O Callaway", "incoming": "E Fantini", "status": "confirmed"}
+{"week": 18, "left": 42, "out": "J Kohler", "incoming": "M Carrera", "status": "requested"}
+{"week": 18, "left": 42, "out": "J Kohler", "incoming": "M Carrera", "status": "confirmed"}
+{"week": 18, "left": 34, "out": "J Edwards", "incoming": "M Rampulla", "status": "requested"}
+{"week": 18, "left": 34, "out": "J Edwards", "incoming": "M Rampulla", "status": "confirmed"}
+{"week": 19, "left": 34, "out": "F Ravanelli", "incoming": "E Fantini", "status": "requested"}
+{"week": 19, "left": 30, "out": "F Ravanelli", "incoming": "E Fantini", "status": "confirmed"}
+{"week": 21, "left": 34, "out": "F Ravanelli", "incoming": "E Fantini", "status": "requested"}
+{"week": 21, "left": 31, "out": "F Ravanelli", "incoming": "E Fantini", "status": "confirmed"}
+{"week": 24, "left": 34, "out": "F Ravanelli", "incoming": "E Fantini", "status": "requested"}
+{"week": 24, "left": 34, "out": "F Ravanelli", "incoming": "E Fantini", "status": "confirmed"}
+{"week": 25, "left": 67, "out": "G Vialli", "incoming": "A Del Piero", "status": "requested"}
+{"week": 25, "left": 66, "out": "G Vialli", "incoming": "A Del Piero", "status": "confirmed"}
+{"week": 25, "left": 56, "out": "M Carrera", "incoming": "N Bunce", "status": "requested"}
+{"week": 25, "left": 55, "out": "M Carrera", "incoming": "N Bunce", "status": "confirmed"}
+{"week": 25, "left": 34, "out": "N Blake", "incoming": "A Peruzzi", "status": "requested"}
+{"week": 25, "left": 32, "out": "N Blake", "incoming": "A Peruzzi", "status": "confirmed"}
+{"week": 26, "left": 56, "out": "R Baggio", "incoming": "M Carrera", "status": "confirmed"}
+{"week": 28, "left": 34, "out": "G Vialli", "incoming": "A Del Piero", "status": "requested"}
+{"week": 28, "left": 33, "out": "G Vialli", "incoming": "A Del Piero", "status": "confirmed"}
+{"week": 29, "left": 54, "out": "G Vialli", "incoming": "A Del Piero", "status": "requested"}
+{"week": 29, "left": 54, "out": "G Vialli", "incoming": "A Del Piero", "status": "confirmed"}
+{"week": 29, "left": 45, "out": "A Paganin", "incoming": "N Bunce", "status": "confirmed"}
+{"week": 29, "left": 34, "out": "N Blake", "incoming": "A Peruzzi", "status": "requested"}
+{"week": 29, "left": 31, "out": "N Blake", "incoming": "A Peruzzi", "status": "confirmed"}
+{"week": 30, "left": 81, "out": "F Ravanelli", "incoming": "A Paganin", "status": "confirmed"}
+{"week": 32, "left": 34, "out": "E Fantini", "incoming": "P Sousa", "status": "requested"}
+{"week": 32, "left": 32, "out": "E Fantini", "incoming": "P Sousa", "status": "confirmed"}
+{"week": 34, "left": 34, "out": "G Vialli", "incoming": "A Del Piero", "status": "requested"}
+{"week": 34, "left": 34, "out": "G Vialli", "incoming": "A Del Piero", "status": "confirmed"}
+{"week": 35, "left": 60, "out": "G Vialli", "incoming": "A Del Piero", "status": "requested"}
+{"week": 35, "left": 60, "out": "G Vialli", "incoming": "A Del Piero", "status": "confirmed"}
+{"week": 35, "left": 53, "out": "A Paganin", "incoming": "N Bunce", "status": "requested"}
+{"week": 35, "left": 53, "out": "A Paganin", "incoming": "N Bunce", "status": "confirmed"}
+{"week": 35, "left": 34, "out": "J Edwards", "incoming": "A Peruzzi", "status": "requested"}
+{"week": 35, "left": 24, "out": "J Edwards", "incoming": "A Peruzzi", "status": "confirmed"}
+{"week": 36, "left": 43, "out": "F Ravanelli", "incoming": "A Paganin", "status": "confirmed"}
+{"week": 36, "left": 34, "out": "G Vialli", "incoming": "R Poulton", "status": "requested"}
+{"week": 36, "left": 30, "out": "G Vialli", "incoming": "R Poulton", "status": "confirmed"}
+{"week": 38, "left": 34, "out": "G Vialli", "incoming": "A Del Piero", "status": "requested"}
+{"week": 38, "left": 33, "out": "G Vialli", "incoming": "A Del Piero", "status": "confirmed"}
+{"week": 40, "left": 45, "out": "G Vialli", "incoming": "A Del Piero", "status": "confirmed"}
+{"week": 41, "left": 45, "out": "G Vialli", "incoming": "A Del Piero", "status": "confirmed"}
+{"week": 41, "left": 34, "out": "A Paganin", "incoming": "N Bunce", "status": "requested"}
+{"week": 41, "left": 33, "out": "A Paganin", "incoming": "N Bunce", "status": "confirmed"}
+{"week": 41, "left": 23, "out": "H Gundelach", "incoming": "A Peruzzi", "status": "requested"}
+{"week": 41, "left": 22, "out": "H Gundelach", "incoming": "A Peruzzi", "status": "confirmed"}
+{"week": 42, "left": 45, "out": "G Vialli", "incoming": "A Del Piero", "status": "confirmed"}
+{"week": 44, "left": 34, "out": "G Vialli", "incoming": "A Del Piero", "status": "requested"}
+{"week": 44, "left": 20, "out": "G Vialli", "incoming": "A Del Piero", "status": "confirmed"}
+{"week": 45, "left": 34, "out": "G Vialli", "incoming": "A Del Piero", "status": "requested"}
+{"week": 45, "left": 31, "out": "G Vialli", "incoming": "A Del Piero", "status": "confirmed"}
+{"week": 45, "left": 17, "out": "J Kohler", "incoming": "A Paganin", "status": "requested"}
+{"week": 45, "left": 14, "out": "J Kohler", "incoming": "A Paganin", "status": "confirmed"}
+{"week": 47, "left": 45, "out": "A Del Piero", "incoming": "G Vialli", "status": "requested"}
+{"week": 47, "left": 45, "out": "A Del Piero", "incoming": "G Vialli", "status": "confirmed"}
+{"week": 47, "left": 16, "out": "A Di Livio", "incoming": "A Paganin", "status": "confirmed"}
+{"week": 49, "left": 39, "out": "G Vialli", "incoming": "A Del Piero", "status": "requested"}
+{"week": 49, "left": 38, "out": "G Vialli", "incoming": "A Del Piero", "status": "confirmed"}
+{"week": 50, "left": 34, "out": "G Vialli", "incoming": "A Del Piero", "status": "requested"}
+{"week": 50, "left": 33, "out": "G Vialli", "incoming": "A Del Piero", "status": "confirmed"}
+{"week": 52, "left": 45, "out": "G Vialli", "incoming": "A Del Piero", "status": "confirmed"}
+{"week": 54, "left": 34, "out": "G Vialli", "incoming": "A Del Piero", "status": "requested"}
+{"week": 54, "left": 31, "out": "G Vialli", "incoming": "A Del Piero", "status": "confirmed"}
+{"week": 55, "left": 45, "out": "G Vialli", "incoming": "A Del Piero", "status": "confirmed"}
+{"week": 56, "left": 34, "out": "G Vialli", "incoming": "A Del Piero", "status": "requested"}
+{"week": 56, "left": 31, "out": "G Vialli", "incoming": "A Del Piero", "status": "confirmed"}

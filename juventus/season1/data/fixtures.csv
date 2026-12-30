@@ -1,0 +1,59 @@
+week,competition,opponent,venue,shape,half,result,rank,points,funds,report
+1,Friendly #1,Bor. Dortmund,home,3-5-2,0–0,1–0,1,0,454786,01.md
+2,Friendly #2,Ajax,away,3-5-2,0–3,1–3,1,0,277490,02.md
+3,Friendly #3,Kaiserslautern,away,3-4-3,0–2,1–2,1,0,131338,03.md
+4,Friendly #4,Werder Bremen,home,3-4-3,0–1,0–2,1,0,-6988,04.md
+5,League match #1,Bor. Dortmund,home,3-5-2,0–0,0–2,15,0,-880426,05.md
+6,League match #2,Roda,away,3-5-2,0–2,0–3,16,0,-992525,06.md
+7,League match #3,Dep. La Coruna,home,3-4-3,1–2,2–3,16,0,-1136921,07.md
+8,No match,,,,,,16,0,1065627,08.md
+9,League match #4,Rangers,away,3-4-3,0–3,0–4,16,0,937986,09.md
+10,Eurpn Cup R#1 L#1,Part. Belgrade,home,3-4-3,0–1,0–2,16,0,904120,10.md
+11,League match #5,Lazio,home,3-5-2,1–1,2–1,15,2,749760,11.md
+12,Eurpn Cup R#1 L#2,Part. Belgrade,away,3-4-3,0–1,1–2,15,2,812880,12.md
+13,League match #6,Porto,away,4-4-2,0–2,0–3,16,2,564908,13.md
+14,Friendly,Lazio,away,4-3-3,0–2,0–2,16,2,429218,14.md
+15,League match #7,Real Madrid,home,4-4-2,0–0,0–1,16,2,3812239,15.md
+16,League match #8,Sporting Lisbon,away,4-4-2,0–0,0–2,16,2,3739561,16.md
+17,League match #9,Nantes,home,4-4-2,1–1,1–2,16,2,2488914,17.md
+18,Friendly,Nantes,home,4-3-3,0–0,1–1,16,2,2403594,18.md
+19,League match #10,Lyon,away,4-3-3,2–2,2–2,16,3,2263335,19.md
+20,No match,,,,,,16,3,2070521,20.md
+21,League match #11,Anderlecht,home,4-3-3,1–1,1–2,16,3,1939698,21.md
+22,No match,,,,,,16,3,1746900,22.md
+23,No match,,,,,,16,3,1553704,23.md
+24,League match #12,Parma,away,4-3-3,0–1,0–2,16,3,1482511,24.md
+25,Friendly,Porto,home,4-3-3,0–4,0–6,16,3,2985369,25.md
+26,League match #13,Ajax,home,4-4-2,0–1,0–1,16,3,2869535,26.md
+27,No match,,,,,,16,3,1305661,27.md
+28,League match #14,Spartak Moscow,home,4-4-2,1–0,1–1,16,4,2977697,28.md
+29,Friendly,Freiburg,home,4-3-3,1–2,1–3,16,4,2862071,29.md
+30,League match #15,Werder Bremen,away,4-4-2,0–0,0–2,16,4,2830323,30.md
+31,No match,,,,,,16,4,2667925,31.md
+32,League match #16,Bor. Dortmund,away,4-4-2,0–2,0–3,16,4,2588053,32.md
+33,No match,,,,,,16,4,2425679,33.md
+34,League match #17,Roda,home,3-5-2,0–0,0–0,16,5,2314650,34.md
+35,Friendly,Porto,away,4-3-3,0–3,0–3,16,5,2203602,35.md
+36,League match #18,Dep. La Coruna,away,3-5-2,1–0,1–1,16,6,2158215,36.md
+37,No match,,,,,,16,6,1995841,37.md
+38,League match #19,Rangers,home,3-5-2,0–0,1–0,16,8,1862748,38.md
+39,No match,,,,,,16,8,1700366,39.md
+40,League match #20,Lazio,away,3-5-2,1–2,1–3,16,8,1640085,40.md
+41,Friendly,Bor. M'gladbach,away,4-3-3,0–0,0–2,16,8,1546371,41.md
+42,League match #21,Porto,home,3-5-2,0–1,0–1,16,8,1511478,42.md
+43,No match,,,,,,16,8,1349128,43.md
+44,League match #22,Real Madrid,away,3-5-2,0–0,0–2,16,8,1308514,44.md
+45,League match #23,Sporting Lisbon,home,3-5-2,2–2,3–2,16,10,1193419,45.md
+46,No match,,,,,,16,10,1031077,46.md
+47,League match #24,Nantes,away,3-5-2,1–2,2–2,16,11,939125,47.md
+48,No match,,,,,,16,11,841783,48.md
+49,League match #25,Lyon,home,3-5-2,0–0,0–3,16,11,749856,49.md
+50,League match #26,Anderlecht,away,3-5-2,0–0,0–0,15,12,626947,50.md
+51,No match,,,,,,15,12,464653,51.md
+52,League match #27,Parma,home,3-5-2,0–1,1–3,16,12,384398,52.md
+53,No match,,,,,,16,12,222136,53.md
+54,League match #28,Ajax,away,3-5-2,0–0,1–1,16,13,151776,54.md
+55,League match #29,Spartak Moscow,away,3-5-2,1–2,1–2,16,13,52167,55.md
+56,League match #30,Werder Bremen,home,3-5-2,1–1,1–1,16,14,-40305,56.md
+57,No match,,,,,,16,14,-202620,57.md
+58,No match,,,,,,16,14,-365181,58.md

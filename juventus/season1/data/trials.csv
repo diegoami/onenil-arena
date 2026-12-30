@@ -1,0 +1,160 @@
+week,name,role,age,job,comparison,profile,improved,reason,outcome
+2,A Dore,defensive midfield,15,central marker,J Kohler,"marking 9, tackling 10, blocking 7, jumping 6, clearing 6",—,distinctive pair among same-age or younger trials,Signed £180
+2,O Barnes,goalkeeper,17,shot stopper,A Peruzzi,"stopping 9, handling 8, one_on_one 8, kicking 8, penalty_stopping 8",—,distinctive pair among same-age or younger trials,Signed £184
+2,N Bunce,sweeper,17,central marker,J Kohler,"marking 9, tackling 10, blocking 7, jumping 6, clearing 6",—,distinctive pair among same-age or younger trials,Signed £194
+2,G Daniel,centre back,15,free sweeper,J Kohler,"clearing 2, blocking 3, tackling 3, jumping 1, short 3, long 3",—,review only,no credible role yet
+2,E Frazar,left back,16,wide marker,D Deschamps,"marking 2, tackling 4, blocking 4, crossing 2, short 4",—,review only,no credible role yet
+2,T Jagroop,right back,17,wide marker,D Deschamps,"marking 15, tackling 13, blocking 13, crossing 8, short 11",marking,distinctive pair among same-age or younger trials,unaffordable wage
+2,C Mangan,central midfield,17,screen,A Conte,"marking 8, tackling 8, blocking 5, short 8, long 8",—,review only,no credible role yet
+2,A Bourne,left midfield,15,wide marker,D Deschamps,"marking 5, tackling 6, blocking 4, crossing 5, short 6",tackling,review only,no credible role yet
+2,B Ivers,right midfield,16,wide marker,D Deschamps,"marking 3, tackling 3, blocking 3, crossing 3, short 3",—,review only,no credible role yet
+2,D Forrester,centre forward,17,aerial outlet,E Fantini,"jumping 5, heading_accuracy 2, heading_power 4, space 2, touch 1",jumping,review only,no credible role yet
+2,G Reay,striker,15,aerial outlet,E Fantini,"jumping 1, heading_accuracy 4, heading_power 3, space 4, touch 8",—,review only,no credible role yet
+4,E Wills,right midfield,15,wide marker,D Deschamps,"marking 10, tackling 9, blocking 8, crossing 10, short 5",—,distinctive pair among same-age or younger trials,unaffordable wage
+4,G Harper,goalkeeper,17,shot stopper,A Peruzzi,"stopping 10, handling 10, one_on_one 10, kicking 9, penalty_stopping 9",—,distinctive pair among same-age or younger trials,unaffordable wage
+4,S Pashen,sweeper,17,free sweeper,J Kohler,"clearing 4, blocking 4, tackling 3, jumping 2, short 3, long 3",—,review only,no credible role yet
+4,V Robinson,centre back,17,free sweeper,J Kohler,"clearing 9, blocking 9, tackling 11, jumping 10, short 5, long 5",—,distinctive pair among same-age or younger trials,unaffordable wage
+4,J Hedworth,right back,15,wide marker,D Deschamps,"marking 5, tackling 5, blocking 4, crossing 6, short 2",tackling,review only,no credible role yet
+4,D Burns,forward midfield,15,supplier,P Sousa,"short 10, touch 9, long 5, space 6, dribbling 8",short,distinctive pair among same-age or younger trials,unaffordable wage
+4,H Rowe,left winger,15,wide outlet,D Deschamps,"crossing 13, dribbling 11, space 7, touch 13, short 11",—,distinctive pair among same-age or younger trials,unaffordable wage
+4,A Bates,right winger,16,wide outlet,D Deschamps,"crossing 3, dribbling 3, space 1, touch 3, short 3",touch,review only,no credible role yet
+4,T Eastland,centre forward,17,runner,R Baggio,"space 11, accuracy 11, touch 12, dribbling 13, power 7","dribbling, power",distinctive pair among same-age or younger trials,unaffordable wage
+4,V Savage,left back,17,wide marker,D Deschamps,"marking 10, tackling 9, blocking 10, crossing 4, short 6",—,distinctive pair among same-age or younger trials,unaffordable wage
+4,N Higgins,striker,17,runner,R Baggio,"space 11, accuracy 9, touch 8, dribbling 7, power 6",space,distinctive pair among same-age or younger trials,unaffordable wage
+6,W Sturgess,sweeper,15,free sweeper,J Kohler,"clearing 6, blocking 12, tackling 11, jumping 5, short 11, long 12",—,distinctive pair among same-age or younger trials,unaffordable wage
+6,A Marriott,defensive midfield,15,central marker,J Kohler,"marking 4, tackling 5, blocking 4, jumping 4, clearing 4",tackling,review only,no credible role yet
+6,E Blake,central midfield,17,screen,A Conte,"marking 8, tackling 8, blocking 5, short 8, long 8","short, long",review only,no credible role yet
+6,W Howard,left midfield,17,wide marker,D Deschamps,"marking 11, tackling 10, blocking 6, crossing 11, short 9","marking, short",distinctive pair among same-age or younger trials,unaffordable wage
+6,D Upshall,forward midfield,16,supplier,P Sousa,"short 10, touch 12, long 9, space 9, dribbling 14",—,distinctive pair among same-age or younger trials,unaffordable wage
+6,S Bowder,left winger,16,wide outlet,D Deschamps,"crossing 9, dribbling 8, space 4, touch 6, short 8",—,distinctive pair among same-age or younger trials,unaffordable wage
+6,A Bourne,right winger,17,wide outlet,D Deschamps,"crossing 7, dribbling 7, space 3, touch 7, short 5",—,review only,no credible role yet
+6,L Mendis,centre back,15,free sweeper,J Kohler,"clearing 6, blocking 5, tackling 7, jumping 4, short 7, long 8",long,review only,no credible role yet
+6,M Christian,goalkeeper,17,shot stopper,O Barnes,"stopping 7, handling 7, one_on_one 7, kicking 6, penalty_stopping 6",one_on_one,review only,no credible role yet
+6,R Stuart,centre forward,17,aerial outlet,E Fantini,"jumping 10, heading_accuracy 12, heading_power 12, space 10, touch 11","heading_accuracy, heading_power",distinctive pair among same-age or younger trials,unaffordable wage
+6,V Bird,right back,17,wide marker,D Deschamps,"marking 11, tackling 10, blocking 9, crossing 11, short 5",—,distinctive pair among same-age or younger trials,unaffordable wage
+8,P Banthorpe,left back,17,wide marker,D Deschamps,"marking 10, tackling 9, blocking 8, crossing 11, short 7",—,distinctive pair among same-age or younger trials,unaffordable wage
+8,A Bradley,defensive midfield,17,central marker,J Kohler,"marking 10, tackling 8, blocking 10, jumping 4, clearing 6","marking, blocking",distinctive pair among same-age or younger trials,unaffordable wage
+8,K Saddler,central midfield,15,screen,A Conte,"marking 7, tackling 7, blocking 5, short 6, long 6",—,review only,no credible role yet
+8,R Craig,left midfield,15,wide marker,D Deschamps,"marking 6, tackling 6, blocking 4, crossing 6, short 7",—,review only,no credible role yet
+8,L Thomas,right midfield,15,wide marker,D Deschamps,"marking 3, tackling 4, blocking 2, crossing 2, short 5",—,review only,no credible role yet
+8,N Yates,forward midfield,16,supplier,P Sousa,"short 6, touch 6, long 3, space 6, dribbling 6",dribbling,review only,no credible role yet
+8,E Sunderland,left winger,17,wide outlet,D Deschamps,"crossing 7, dribbling 7, space 4, touch 7, short 6",space,review only,no credible role yet
+8,E Logan,right winger,16,wide outlet,D Deschamps,"crossing 6, dribbling 7, space 4, touch 6, short 5",space,review only,no credible role yet
+8,K Terry,striker,15,aerial outlet,E Fantini,"jumping 1, heading_accuracy 5, heading_power 3, space 6, touch 6",—,review only,no credible role yet
+8,B Pilgrim,sweeper,15,free sweeper,J Kohler,"clearing 4, blocking 5, tackling 7, jumping 4, short 6, long 6",—,review only,no credible role yet
+8,N Chatfield,centre back,15,free sweeper,J Kohler,"clearing 5, blocking 5, tackling 4, jumping 2, short 4, long 4",—,review only,no credible role yet
+10,A Donovan,goalkeeper,17,shot stopper,O Barnes,"stopping 6, handling 7, one_on_one 4, kicking 5, penalty_stopping 5",—,review only,no credible role yet
+10,I Savage,left back,17,wide marker,D Deschamps,"marking 8, tackling 7, blocking 7, crossing 9, short 4",blocking,review only,no credible role yet
+10,S Kirk,right back,15,wide outlet,D Deschamps,"crossing 8, dribbling 7, space 4, touch 4, short 4",—,distinctive pair among same-age or younger trials,Signed £130
+10,R Rickerby,defensive midfield,16,central marker,J Kohler,"marking 8, tackling 7, blocking 8, jumping 3, clearing 4",—,review only,no credible role yet
+10,L Proudfoot,central midfield,17,screen,A Conte,"marking 9, tackling 10, blocking 7, short 8, long 8",tackling,distinctive pair among same-age or younger trials,Signed £170
+10,T Fox,left midfield,15,wide marker,D Deschamps,"marking 1, tackling 2, blocking 2, crossing 2, short 1",—,review only,no credible role yet
+10,P Nguyen,right midfield,16,wide marker,D Deschamps,"marking 5, tackling 5, blocking 4, crossing 4, short 7",marking,review only,no credible role yet
+10,A Godfrey,centre forward,15,aerial outlet,E Fantini,"jumping 3, heading_accuracy 8, heading_power 7, space 13, touch 12",—,distinctive pair among same-age or younger trials,Signed £310
+10,A Sakala,striker,17,aerial outlet,E Fantini,"jumping 2, heading_accuracy 5, heading_power 4, space 5, touch 5",heading_power,review only,no credible role yet
+10,E Goddard,forward midfield,15,supplier,P Sousa,"short 8, touch 7, long 4, space 6, dribbling 7","short, touch, long",review only,no credible role yet
+10,T Clifford,left winger,15,wide outlet,D Deschamps,"crossing 3, dribbling 5, space 5, touch 5, short 4",touch,review only,no credible role yet
+12,H Hutchings,goalkeeper,17,shot stopper,O Barnes,"stopping 6, handling 6, one_on_one 6, kicking 6, penalty_stopping 5",kicking,review only,no credible role yet
+12,M Shiels,sweeper,17,free sweeper,J Kohler,"clearing 2, blocking 3, tackling 4, jumping 2, short 3, long 3",—,review only,no credible role yet
+12,S Rowe,centre back,16,free sweeper,J Kohler,"clearing 5, blocking 4, tackling 5, jumping 3, short 5, long 5",clearing,review only,no credible role yet
+12,L Steele,right back,15,wide marker,D Deschamps,"marking 5, tackling 4, blocking 4, crossing 5, short 3",—,review only,no credible role yet
+12,I Primus,right winger,16,wide outlet,D Deschamps,"crossing 8, dribbling 9, space 4, touch 8, short 7",—,distinctive pair among same-age or younger trials,Signed £158
+12,I Mark,centre forward,17,aerial outlet,E Fantini,"jumping 6, heading_accuracy 8, heading_power 7, space 7, touch 7",—,review only,no credible role yet
+12,D Eastland,left back,15,wide marker,D Deschamps,"marking 4, tackling 4, blocking 3, crossing 5, short 2","tackling, crossing",review only,no credible role yet
+12,N Nugent,striker,16,aerial outlet,E Fantini,"jumping 8, heading_accuracy 9, heading_power 9, space 8, touch 8",heading_power,review only,no credible role yet
+12,N Booth,right midfield,15,wide marker,D Deschamps,"marking 10, tackling 10, blocking 7, crossing 9, short 11",short,distinctive pair among same-age or younger trials,Signed £192
+12,S Stay,left midfield,16,wide marker,D Deschamps,"marking 2, tackling 3, blocking 1, crossing 1, short 3",tackling,review only,no credible role yet
+12,H Hamilton,defensive midfield,15,central marker,J Kohler,"marking 3, tackling 3, blocking 2, jumping 2, clearing 2",—,review only,no credible role yet
+14,P Bickley,sweeper,16,free sweeper,J Kohler,"clearing 3, blocking 4, tackling 5, jumping 3, short 7, long 6","blocking, short",review only,no credible role yet
+14,K Mitchell,central midfield,16,screen,A Conte,"marking 2, tackling 4, blocking 2, short 4, long 5",—,review only,no credible role yet
+14,I Westlake,forward midfield,16,supplier,P Sousa,"short 5, touch 4, long 2, space 4, dribbling 4",—,review only,no credible role yet
+14,D Pope,left winger,17,wide outlet,D Deschamps,"crossing 10, dribbling 8, space 6, touch 9, short 10","crossing, short",distinctive pair among same-age or younger trials,Signed £170
+14,D Pashen,right winger,17,wide outlet,D Deschamps,"crossing 8, dribbling 8, space 5, touch 8, short 6","crossing, touch",review only,no credible role yet
+14,N Woan,centre back,16,free sweeper,J Kohler,"clearing 5, blocking 5, tackling 5, jumping 3, short 5, long 4","clearing, tackling, short",review only,no credible role yet
+14,J Edwards,goalkeeper,17,shot stopper,O Barnes,"stopping 8, handling 8, one_on_one 8, kicking 8, penalty_stopping 8","one_on_one, kicking, penalty_stopping",distinctive pair among same-age or younger trials,Signed £166
+14,O Callaway,centre forward,15,aerial outlet,E Fantini,"jumping 3, heading_accuracy 9, heading_power 7, space 11, touch 10","space, touch",distinctive pair among same-age or younger trials,Signed £204
+14,J Hutchings,right back,17,wide marker,D Deschamps,"marking 9, tackling 8, blocking 8, crossing 2, short 5","marking, short",distinctive pair among same-age or younger trials,Signed £148
+14,C Darlington,left back,15,wide marker,D Deschamps,"marking 5, tackling 9, blocking 9, crossing 6, short 9",blocking,distinctive pair among same-age or younger trials,Signed £192
+14,B Mark,striker,16,aerial outlet,E Fantini,"jumping 2, heading_accuracy 7, heading_power 4, space 8, touch 7",—,review only,no credible role yet
+16,F Higgins,centre back,15,free sweeper,C Ferrera,"clearing 4, blocking 4, tackling 4, jumping 4, short 2, long 2",—,review only,no credible role yet
+16,O Evans,sweeper,17,free sweeper,C Ferrera,"clearing 3, blocking 3, tackling 4, jumping 2, short 3, long 4",—,review only,no credible role yet
+16,N Bellamy,goalkeeper,17,shot stopper,O Barnes,"stopping 3, handling 3, one_on_one 3, kicking 3, penalty_stopping 3",—,review only,no credible role yet
+16,J Palfrey,defensive midfield,15,central marker,J Kohler,"marking 4, tackling 5, blocking 3, jumping 2, clearing 3",—,review only,no credible role yet
+16,N Gregg,central midfield,15,screen,A Conte,"marking 6, tackling 7, blocking 8, short 5, long 9",blocking,review only,no credible role yet
+16,H Maddison,left midfield,15,wide marker,D Deschamps,"marking 4, tackling 4, blocking 2, crossing 4, short 4",—,review only,no credible role yet
+16,J Pitts,right midfield,17,wide marker,D Deschamps,"marking 2, tackling 2, blocking 2, crossing 2, short 1",blocking,review only,no credible role yet
+16,W Woodhall,forward midfield,17,supplier,P Sousa,"short 13, touch 10, long 7, space 6, dribbling 13",—,distinctive pair among same-age or younger trials,unaffordable wage
+16,D Dawson,left winger,15,wide outlet,D Deschamps,"crossing 7, dribbling 8, space 4, touch 7, short 6",—,distinctive pair among same-age or younger trials,Signed £134
+16,H Faulkner,right winger,16,wide outlet,D Deschamps,"crossing 9, dribbling 10, space 5, touch 9, short 9",short,distinctive pair among same-age or younger trials,Signed £194
+18,F Duberry,left back,17,wide marker,D Deschamps,"marking 5, tackling 5, blocking 5, crossing 6, short 4",—,review only,no credible role yet
+18,A Mangan,right back,15,wide marker,D Deschamps,"marking 5, tackling 9, blocking 8, crossing 6, short 9","tackling, crossing, short",distinctive pair among same-age or younger trials,Signed £192
+18,T Potts,left midfield,17,wide marker,D Deschamps,"marking 4, tackling 4, blocking 2, crossing 4, short 4",—,review only,no credible role yet
+18,H Vernon,centre forward,17,aerial outlet,E Fantini,"jumping 0, heading_accuracy 5, heading_power 5, space 6, touch 6",heading_power,review only,no credible role yet
+18,C Carrington,striker,15,aerial outlet,E Fantini,"jumping 2, heading_accuracy 6, heading_power 3, space 6, touch 6","heading_accuracy, heading_power, space",review only,no credible role yet
+18,G Greenhalgh,right midfield,15,wide marker,D Deschamps,"marking 6, tackling 6, blocking 4, crossing 3, short 5",marking,review only,no credible role yet
+18,P Johnson,defensive midfield,17,central marker,J Kohler,"marking 2, tackling 2, blocking 1, jumping 1, clearing 1",—,review only,no credible role yet
+20,M Briggs,central midfield,16,screen,A Conte,"marking 4, tackling 5, blocking 3, short 6, long 6",long,review only,no credible role yet
+20,G Powell,forward midfield,17,supplier,P Sousa,"short 5, touch 7, long 5, space 4, dribbling 7",—,review only,no credible role yet
+20,F Popham,left winger,16,wide outlet,D Deschamps,"crossing 3, dribbling 3, space 1, touch 3, short 2",—,review only,no credible role yet
+20,S Millington,right winger,17,wide outlet,D Deschamps,"crossing 7, dribbling 8, space 5, touch 8, short 7",—,review only,no credible role yet
+20,V Owen,sweeper,15,free sweeper,C Ferrera,"clearing 4, blocking 4, tackling 4, jumping 2, short 4, long 4","clearing, blocking",review only,no credible role yet
+20,W Forrester,centre back,16,free sweeper,C Ferrera,"clearing 3, blocking 3, tackling 3, jumping 3, short 1, long 4","jumping, long",review only,no credible role yet
+22,N Blake,goalkeeper,17,shot stopper,O Barnes,"stopping 10, handling 10, one_on_one 10, kicking 9, penalty_stopping 9",one_on_one,matches deputy on both core actions,Signed £184
+22,R Curtis,left back,17,wide marker,D Deschamps,"marking 3, tackling 5, blocking 4, crossing 4, short 4",—,review only,no credible role yet
+22,I Cordner,right back,16,wide marker,D Deschamps,"marking 3, tackling 5, blocking 5, crossing 4, short 5",—,review only,no credible role yet
+22,O Rowe,centre forward,17,runner,A Del Piero,"space 10, accuracy 9, touch 9, dribbling 8, power 6",space,distinctive pair among same-age or younger trials,Signed £172
+22,R Poulton,striker,15,aerial outlet,E Fantini,"jumping 2, heading_accuracy 7, heading_power 4, space 9, touch 8",space,distinctive pair among same-age or younger trials,Signed £162
+22,M Pilgrim,right midfield,16,wide marker,D Deschamps,"marking 6, tackling 6, blocking 4, crossing 6, short 5","marking, tackling, blocking, crossing",review only,no credible role yet
+24,G Woodhall,defensive midfield,16,central marker,J Kohler,"marking 3, tackling 3, blocking 2, jumping 1, clearing 2",clearing,review only,no credible role yet
+24,B Birkman,left midfield,15,wide marker,D Deschamps,"marking 3, tackling 1, blocking 4, crossing 7, short 6",—,review only,no credible role yet
+24,T White,central midfield,16,screen,A Conte,"marking 7, tackling 7, blocking 6, short 6, long 6",—,review only,no credible role yet
+26,E Mitchell,forward midfield,16,supplier,P Sousa,"short 8, touch 9, long 7, space 5, dribbling 10","short, dribbling",review only,no credible role yet
+26,I Corcoran,left winger,16,wide outlet,D Deschamps,"crossing 9, dribbling 9, space 4, touch 10, short 8",touch,distinctive pair among same-age or younger trials,protect three rotating places
+26,C Maddison,right winger,16,wide outlet,D Deschamps,"crossing 9, dribbling 10, space 6, touch 10, short 8",—,distinctive pair among same-age or younger trials,protect three rotating places
+28,N Dootson,sweeper,16,free sweeper,C Ferrera,"clearing 4, blocking 4, tackling 4, jumping 4, short 2, long 5",—,review only,no credible role yet
+28,V Rivers,centre back,15,free sweeper,C Ferrera,"clearing 6, blocking 5, tackling 6, jumping 6, short 3, long 3",clearing,review only,no credible role yet
+29,W Lister,goalkeeper,17,shot stopper,A Peruzzi,"stopping 13, handling 13, one_on_one 13, kicking 12, penalty_stopping 11","handling, one_on_one",distinctive pair among same-age or younger trials,protect three rotating places
+30,H Rowatt,centre forward,17,aerial outlet,E Fantini,"jumping 2, heading_accuracy 7, heading_power 5, space 8, touch 8",—,review only,no credible role yet
+30,D Gawith,right back,15,wide marker,D Deschamps,"marking 3, tackling 3, blocking 2, crossing 3, short 2",tackling,review only,no credible role yet
+31,O Nicholas,left back,16,wide marker,D Deschamps,"marking 5, tackling 6, blocking 6, crossing 6, short 3",—,review only,no credible role yet
+32,E Julian,striker,17,aerial outlet,E Fantini,"jumping 1, heading_accuracy 3, heading_power 2, space 4, touch 5",touch,review only,no credible role yet
+32,W Murray,right midfield,16,wide marker,D Deschamps,"marking 4, tackling 4, blocking 3, crossing 4, short 4",—,review only,no credible role yet
+33,I Shipperley,left midfield,15,wide marker,D Deschamps,"marking 5, tackling 5, blocking 4, crossing 4, short 6",short,review only,no credible role yet
+34,T McIlhargey,defensive midfield,15,central marker,C Ferrera,"marking 5, tackling 5, blocking 4, jumping 2, clearing 2","marking, blocking",review only,no credible role yet
+34,P Anderson,central midfield,16,screen,A Conte,"marking 11, tackling 11, blocking 7, short 10, long 10",long,distinctive pair among same-age or younger trials,protect three rotating places
+35,H Ho Wai,forward midfield,15,supplier,P Sousa,"short 5, touch 6, long 3, space 6, dribbling 3",—,review only,no credible role yet
+36,V Paul,left winger,16,wide outlet,D Deschamps,"crossing 8, dribbling 8, space 4, touch 7, short 8",dribbling,review only,no credible role yet
+36,C Ingham,right winger,17,wide outlet,D Deschamps,"crossing 9, dribbling 9, space 5, touch 9, short 7","crossing, touch",distinctive pair among same-age or younger trials,protect three rotating places
+37,W Johnson,sweeper,17,free sweeper,C Ferrera,"clearing 9, blocking 9, tackling 8, jumping 4, short 8, long 7",—,distinctive pair among same-age or younger trials,protect three rotating places
+38,I Young,centre back,16,free sweeper,C Ferrera,"clearing 5, blocking 5, tackling 6, jumping 5, short 3, long 3",—,review only,no credible role yet
+38,M Prokas,goalkeeper,17,shot stopper,A Peruzzi,"stopping 9, handling 9, one_on_one 9, kicking 8, penalty_stopping 8","handling, one_on_one",distinctive pair among same-age or younger trials,protect three rotating places
+39,L Wallace,centre forward,16,aerial outlet,E Fantini,"jumping 6, heading_accuracy 4, heading_power 7, space 3, touch 2",—,review only,no credible role yet
+40,F McFatter,right back,16,wide marker,D Deschamps,"marking 10, tackling 9, blocking 7, crossing 10, short 5",short,distinctive pair among same-age or younger trials,protect three rotating places
+40,L Walker,left back,16,wide marker,D Deschamps,"marking 10, tackling 9, blocking 8, crossing 10, short 6",—,distinctive pair among same-age or younger trials,protect three rotating places
+41,K Lord,striker,16,aerial outlet,E Fantini,"jumping 0, heading_accuracy 2, heading_power 1, space 2, touch 2",—,review only,no credible role yet
+42,W Barclay,right midfield,16,wide marker,D Deschamps,"marking 6, tackling 6, blocking 4, crossing 6, short 6",—,review only,no credible role yet
+42,N Bradshaw,left midfield,15,wide marker,D Deschamps,"marking 5, tackling 5, blocking 3, crossing 5, short 5",—,review only,no credible role yet
+43,K Briggs,defensive midfield,16,central marker,C Ferrera,"marking 4, tackling 5, blocking 3, jumping 3, clearing 3",—,review only,no credible role yet
+44,J Keen,central midfield,15,screen,A Conte,"marking 2, tackling 2, blocking 2, short 4, long 4",long,review only,no credible role yet
+44,H Meeson,forward midfield,17,supplier,P Sousa,"short 6, touch 7, long 6, space 4, dribbling 7",—,review only,no credible role yet
+45,D Bowder,left winger,17,wide outlet,D Deschamps,"crossing 4, dribbling 4, space 1, touch 3, short 3","crossing, dribbling, short",review only,no credible role yet
+46,W Pulsen,right winger,15,wide outlet,D Deschamps,"crossing 5, dribbling 6, space 3, touch 5, short 4",—,review only,no credible role yet
+46,O Wall,sweeper,16,free sweeper,C Ferrera,"clearing 8, blocking 8, tackling 10, jumping 9, short 6, long 6",—,distinctive pair among same-age or younger trials,protect three rotating places
+47,C Dale,centre back,16,free sweeper,C Ferrera,"clearing 7, blocking 7, tackling 6, jumping 7, short 4, long 3",—,review only,no credible role yet
+48,O Wyatt,goalkeeper,17,shot stopper,A Peruzzi,"stopping 10, handling 9, one_on_one 9, kicking 9, penalty_stopping 9",—,distinctive pair among same-age or younger trials,protect three rotating places
+48,V Duberry,centre forward,17,aerial outlet,E Fantini,"jumping 1, heading_accuracy 6, heading_power 3, space 7, touch 6",—,review only,no credible role yet
+49,T Chapman,right back,15,wide marker,D Deschamps,"marking 4, tackling 4, blocking 4, crossing 4, short 2",—,review only,no credible role yet
+50,C Townsley,left back,16,wide marker,D Deschamps,"marking 5, tackling 5, blocking 4, crossing 6, short 3",—,review only,no credible role yet
+50,B Crocker,striker,15,aerial outlet,E Fantini,"jumping 6, heading_accuracy 7, heading_power 7, space 7, touch 7",—,distinctive pair among same-age or younger trials,protect three rotating places
+51,L Lancashire,right midfield,16,wide marker,D Deschamps,"marking 10, tackling 9, blocking 6, crossing 10, short 9",—,distinctive pair among same-age or younger trials,protect three rotating places
+52,R Nugent,left midfield,15,wide marker,D Deschamps,"marking 4, tackling 4, blocking 2, crossing 4, short 4","tackling, short",review only,no credible role yet
+52,M Stay,defensive midfield,16,central marker,C Ferrera,"marking 5, tackling 6, blocking 4, jumping 2, clearing 3",tackling,review only,no credible role yet
+53,M Collins,central midfield,17,screen,A Conte,"marking 7, tackling 7, blocking 6, short 10, long 9",—,review only,no credible role yet
+54,E McNeil,forward midfield,16,supplier,P Sousa,"short 4, touch 5, long 4, space 3, dribbling 6",—,review only,no credible role yet
+54,K Aylward,left winger,17,runner,A Del Piero,"space 9, accuracy 10, touch 9, dribbling 9, power 8",—,distinctive pair among same-age or younger trials,protect three rotating places
+55,D Rodgers,right winger,17,wide outlet,D Deschamps,"crossing 4, dribbling 4, space 2, touch 4, short 3",—,review only,no credible role yet
+56,R Phelps,sweeper,16,free sweeper,C Ferrera,"clearing 5, blocking 6, tackling 9, jumping 5, short 7, long 7","tackling, jumping",review only,no credible role yet
+56,D Osmand,centre back,16,free sweeper,C Ferrera,"clearing 3, blocking 3, tackling 3, jumping 2, short 3, long 3","blocking, jumping",review only,no credible role yet
+57,E Lawson,goalkeeper,17,shot stopper,A Peruzzi,"stopping 5, handling 5, one_on_one 5, kicking 5, penalty_stopping 5",penalty_stopping,review only,no credible role yet
+58,L Bates,centre forward,15,aerial outlet,E Fantini,"jumping 6, heading_accuracy 7, heading_power 7, space 7, touch 7",—,distinctive pair among same-age or younger trials,protect three rotating places
+58,N Hayes,right back,15,wide marker,D Deschamps,"marking 3, tackling 4, blocking 5, crossing 3, short 4",—,review only,no credible role yet
