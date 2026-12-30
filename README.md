@@ -1,5 +1,7 @@
 # One-Nil Arena
 
+[How a forward’s role changes the opponent’s marking · 43-fixture experiment](crystal-palace/tactics/counters/README.md)
+
 [Opponent tactics and custom marking](crystal-palace/tactics/README.md) · [Current manager plan](crystal-palace/journal/policy.md)
 
 [**Crystal Palace · 1997/98 Premier League**](crystal-palace/season4/README.md) · [Club ledger](crystal-palace/season4/club.md) · [Manager plan](crystal-palace/season4/policy.md) · [Offline journal](https://github.com/diegoami/onenil-arena/raw/refs/heads/main/crystal-palace/Palace-1997-98.html)

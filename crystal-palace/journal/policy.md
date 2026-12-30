@@ -4,6 +4,10 @@
 
 ## Opponent-specific selection and marking
 
+[Two-sided marking experiment](../tactics/counters/README.md)
+
+Inspect both teams’ Mark rows and individual overrides before selecting the final shape. Against automatic man-to-man with one CB and both full-backs, compare CF + ST with ST + ST. Forecast the assignments in both directions. Prefer the change only if it frees a useful receiver or improves a matchup enough to justify the position change. Check who picks up the winger and whether the striker suits the role. With two CBs or zonal, seek a different reason to change. Recheck after sorting and before kickoff. Never replay a fixture to choose between outcomes.
+
 [Matchup guide, 430 checks and the QPR example](../tactics/README.md)
 
 This supersedes the fixed formation and passing defaults below. Use watched play for tactical evaluation. Before confirming the XI, record both teams’ roles, switches and personal overrides. Count opposing outfielders except centre-backs and sweepers. Reserve the keeper, sweeper and scoring outlets from marking. If short, compare replacing the sweeper with a centre-back, adding a midfielder or leaving the least dangerous full-back free. Preserve attacking quality.

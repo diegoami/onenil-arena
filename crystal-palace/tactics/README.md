@@ -1,5 +1,7 @@
 # Who picks up the spare full-back?
 
+[**Experiment · How to free a player by changing somebody else’s role**](counters/README.md)
+
 [Manager plan](../journal/policy.md) · [43 lineups](coverage.csv) · [430 panel readings](readings.csv) · [Forecast script](review.py)
 
 **Check the assignments before confirming the team.** With automatic man-to-man on, both Palace forwards got marking jobs in 42 of 43 starting lineups. In 37 at least one opponent other than a keeper, sweeper or centre-back went without a named marker. The forecast matched the game’s pre-match panels in all 430 outfield slots. This establishes how assignments work. We have no controlled win-rate estimate.
