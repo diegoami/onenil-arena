@@ -2,6 +2,16 @@
 
 # First manager for onenil-arena
 
+## Opponent-specific selection and marking
+
+[Matchup guide, 430 checks and the QPR example](../tactics/README.md)
+
+This supersedes the fixed formation and passing defaults below. Use watched play for tactical evaluation. Before confirming the XI, record both teams’ roles, switches and personal overrides. Count opposing outfielders except centre-backs and sweepers. Reserve the keeper, sweeper and scoring outlets from marking. If short, compare replacing the sweeper with a centre-back, adding a midfielder or leaving the least dangerous full-back free. Preserve attacking quality.
+
+Begin with custom man-to-man. Match central defenders to forwards, backs to opposite wingers and wide midfielders to opposite backs. Compare Marking with Finding space and check condition. Set the forwards to personal Protect zone. Read every assignment back on the match screen and repeat after any reshuffle. Record uncovered threats explicitly. Use zonal cover when following a runner repeatedly opens a worse gap.
+
+Against stand ground test quick release with a longer option from a good passer. Against the trap test half pitch while holding protection constant. Count retained passes, offsides, chances and concessions separately. Treat both counters as hypotheses. Do not infer success from a single result or from the short match path.
+
 ## After 1997/98 · Division One priorities
 
 [Season review](https://github.com/diegoami/onenil-arena/blob/main/crystal-palace/season4/club.md) · [Rollover](https://github.com/diegoami/onenil-arena/blob/main/crystal-palace/season4/58.md)
