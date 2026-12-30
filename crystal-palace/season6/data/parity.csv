@@ -1,0 +1,26 @@
+row,desktop,runner,same
+1,┌─────────────────┐ ┌─Crystal Palace-────────────────,┌─────────────────┐ ┌─Crystal Palace-────────────────,True
+2,│ TEAM            │ │ formation                 4-4-2,│ TEAM            │ │ formation                 4-4-2,True
+3,├ Crystal Palace- ┤ ├─FIRST TEAM AVERAGES────────────,├ Crystal Palace- ┤ ├─FIRST TEAM AVERAGES────────────,True
+4,│ MANAGER         │ │ confidence             positive,│ MANAGER         │ │ confidence             positive,True
+5,├ Codex           ┤ │ fitness              reasonable,├ Codex           ┤ │ fitness              reasonable,True
+6,│ MONEY           │ │ energy                   lively,│ MONEY           │ │ energy                   lively,True
+7,"├ 481,352         ┤ │ hardness                   calm","├ 481,352         ┤ │ hardness                   calm",True
+8,│ LEAGUE POS.  15 │ ├─RATINGS────────┬────┬───┬───┬──,│ LEAGUE POS.  15 │ ├─RATINGS────────┬────┬───┬───┬──,True
+9,│ SEASON  1999/00 │ │ goalkeeper     │■■■■■■■■■■■■■■■,│ SEASON  1999/00 │ │ goalkeeper     │■■■■■■■■■■■■■■■,True
+10,└─────────────────┘ │ defence        │■■■■■■■■■■■■■■■,└─────────────────┘ │ defence        │■■■■■■■■■■■■■■■,True
+11,┌─────────────────┐ │ midfield       │■■■■■■■■■■■■■■■,┌─────────────────┐ │ midfield       │■■■■■■■■■■■■■■■,True
+12,│ NEXT OPPONENTS  │ │ attack         │■■■■■■■■■■■■■■■,│ NEXT OPPONENTS  │ │ attack         │■■■■■■■■■■■■■■■,True
+13,├ Southampton---- ┤ ├───────────────┬┴┬─┬─┼─┬─┼─┬─┼─┬,├ Southampton---- ┤ ├───────────────┬┴┬─┬─┼─┬─┼─┬─┼─┬,True
+14,"│ MANAGER         │ ├─TEAM VALUE────┤ │ │4,8│8│0,0│0│","│ MANAGER         │ ├─TEAM VALUE────┤ │ │4,8│8│0,0│0│",True
+15,├ Taylor          ┤ ├─TACTICS───────┴─┴─┴─┴─┴─┴─┴─┴─┴,├ Taylor          ┤ ├─TACTICS───────┴─┴─┴─┴─┴─┴─┴─┴─┴,True
+16,│ LEAGUE          │ │ positioning        push forward,│ LEAGUE          │ │ positioning        push forward,True
+17,├ PREMIER LEAGUE  │ │ possession        keep the ball,├ PREMIER LEAGUE  │ │ possession        keep the ball,True
+18,│ LEAGUE POS.  11 │ │ passing            short passes,│ LEAGUE POS.  11 │ │ passing            short passes,True
+19,╞═════════════════╡ │ aggression         avoid injury,╞═════════════════╡ │ aggression         avoid injury,True
+20,│COMPETITION      │ │ defence              half pitch,│COMPETITION      │ │ defence              half pitch,True
+21,├Friendly #1      ┤ │ protection      sag back to box,├Friendly #1      ┤ │ protection      sag back to box,True
+22,│VENUE       home │ │ offside               play safe,│VENUE       home │ │ offside               play safe,True
+23,└─────────────────┘ │ marking              man to man,└─────────────────┘ │ marking              man to man,True
+24,└────────────────────────────────,└────────────────────────────────,True
+25,Game saved.,INS-Change information  SPACEBAR-Squad,False

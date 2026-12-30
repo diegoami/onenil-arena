@@ -1,0 +1,65 @@
+week,left,player,prior,goal,response,verified,next_view
+1,27,D Gordon,Kenna,Martin,Martin        W P,Martin,Martin
+2,34,R Newman,Protect zone,Sandeman,Sandeman      D P,Sandeman,Sandeman
+2,7,C Callaway,Edwards,Glover,Glover        $ P,Glover,unknown
+2,7,J O'Neill,Glover,Bradley,Bradley       $ P,Bradley,unknown
+2,7,A Pick,Chenoweth,Klinsmann,Klinsmann     B P,Klinsmann,unknown
+3,27,R Pitcher,McLoughlin,Fickling,Fickling      m P,Fickling,Fickling
+3,27,R Newman,Mitchell,Pearson,Pearson       D P,Pearson,Pearson
+4,33,P Townsley,Protect zone,Randall,Randall       $ P,Randall,Randall
+4,33,C Callaway,Randall,Sterling,Sterling      $ P,Sterling,Sterling
+4,33,A Pick,Protect zone,Otto,Otto          Ç P,Otto,Otto
+4,22,R Pitcher,Protect zone,Hiley,Hiley         m P,Hiley,Hiley
+4,5,R Newman,Gray,Sellars,Sellars       D P,Sellars,unknown
+5,13,D Gordon,Harkness,May,May           W P,May,unknown
+7,19,D Gordon,Woan,Warner,Warner        M P,Warner,Warner
+8,6,D Gordon,Protect zone,Southall,Southall      W P,Southall,unknown
+8,6,R Newman,Mean,Morris,Morris        Ç P,Morris,unknown
+9,23,D Gordon,Merson,Morrow,Morrow        W P,Morrow,Morrow
+15,18,C Callaway,Protect zone,Campbell,Campbell      ¢ P,Campbell,unknown
+17,15,R Pitcher,Protect zone,Giggs,Giggs         w P,Giggs,Giggs
+18,21,D Patterson,Protect zone,Wrack,Wrack         $ P,Wrack,Wrack
+19,30,J O'Neill,Warhurst,Rush,Rush          D P,Rush,Rush
+19,30,R Newman,Rush,Warhurst,Warhurst      ¢ P,Warhurst,Warhurst
+20,18,D Gordon,Powell,Prytz,Prytz         W P,Prytz,unknown
+21,58,P Townsley,Robinson,Barmby,Barmby        F P,Barmby,Barmby
+21,58,J O'Neill,Barmby,Robinson,Robinson      $ P,Robinson,Robinson
+23,26,P Townsley,Nelson,McSwegan,McSwegan      $ P,McSwegan,McSwegan
+23,3,D Gordon,Protect zone,Bent,Bent          W P,Bent,unknown
+24,18,D Gordon,Protect zone,Hoyland,Hoyland       W P,Hoyland,unknown
+25,16,P O'Driscoll,Babb,Protect zone,Protect zone    P,Protect zone,Protect zone
+25,7,M Kanerva,Rudgley,Tognon,Tognon        Ç P,Tognon,unknown
+25,7,J O'Neill,Tognon,Rudgley,Rudgley       ¢ P,Rudgley,unknown
+26,12,P Townsley,Whitson,Penrice,Penrice       F P,Penrice,unknown
+26,12,J O'Neill,Penrice,Whitson,Whitson       $ P,Whitson,unknown
+28,53,P Townsley,Druce,Ince,Ince          F P,Ince,Ince
+28,53,J O'Neill,Ince,Druce,Druce         $ P,Druce,Druce
+28,8,R Newman,Protect zone,Myers,Myers         D P,Myers,unknown
+32,71,P Townsley,Swales,Tognon,Tognon        Ç P,Tognon,Tognon
+32,71,J O'Neill,Tognon,Swales,Swales        $ P,Swales,Swales
+34,11,J O'Neill,Protect zone,Thomas,Protect zone    P,Protect zone,Protect zone
+34,7,J O'Neill,Protect zone,Thomas,Protect zone    P,Protect zone,Protect zone
+34,5,J O'Neill,Protect zone,Thomas,Protect zone    P,Protect zone,Protect zone
+34,3,J O'Neill,Protect zone,Thomas,Protect zone    P,Protect zone,Protect zone
+34,1,J O'Neill,Protect zone,Thomas,Protect zone    P,Protect zone,unknown
+35,32,A Forrai,Protect zone,Barton,Barton        B P,Barton,Barton
+36,15,M Kanerva,Collymore,Shaw,Shaw          m P,Shaw,Shaw
+36,15,R Pitcher,Shaw,Collymore,Collymore     ¢ P,Collymore,Collymore
+38,32,D Gordon,Merson,Morrow,Morrow        W P,Morrow,Morrow
+40,61,P Townsley,Gillespie,Clark,Clark         Ç P,Clark,Clark
+40,61,J O'Neill,Clark,Gillespie,Gillespie     $ P,Gillespie,Gillespie
+40,28,D Gordon,Fox,Horsefield,Horsefield    W P,Horsefield,Horsefield
+42,28,J Salako,Protect zone,Widrington,Widrington    b P,Widrington,Widrington
+45,17,P Townsley,Head,Klioeyev,Klioeyev      Ç P,Klioeyev,unknown
+45,17,J O'Neill,Klioeyev,Head,Head          $ P,Head,unknown
+47,15,R Pitcher,Protect zone,Giggs,Giggs         w P,Giggs,Giggs
+49,10,D Gordon,Kovacevic,Lynch,Lynch         W P,Lynch,unknown
+49,10,R Pitcher,Protect zone,Wilcox,Le Saux       b P,Le Saux,unknown
+52,89,P Townsley,Phelan,Hoyland,Hoyland       $ P,Hoyland,Hoyland
+52,89,M Kanerva,Protect zone,Phelan,Phelan        ¢ P,Phelan,Phelan
+52,13,P Townsley,Hoyland,Jones,Jones         Ç P,Jones,unknown
+52,13,J O'Neill,Jones,Hoyland,Hoyland       $ P,Hoyland,unknown
+54,53,P Townsley,Hutchison,Penrice,Penrice       F P,Penrice,Penrice
+54,53,J O'Neill,Penrice,Hutchison,Hutchison     $ P,Hutchison,Hutchison
+54,26,D Gordon,Protect zone,Poric,Poric         W P,Poric,Poric
+56,24,D Gordon,Unsworth,Jackson,Jackson       W P,Jackson,Jackson

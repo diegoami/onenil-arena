@@ -102,3 +102,5 @@ Palace score first. Position, points and cash are after settlement. Week 58 show
 | [56](56.md) | League match #30 | Stoke City | home | 2–0 | 4–0 | 2 | 45 | £519,066 |
 | [57](57.md) | No match |  |  |  |  | 2 | 45 | £490,016 |
 | [58](58.md) | No match |  |  |  |  | 15 | 0 | £481,352 |
+
+[Continue to 1999/00 · Premier League](../season6/README.md)

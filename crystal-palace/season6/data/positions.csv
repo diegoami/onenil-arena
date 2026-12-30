@@ -1,0 +1,84 @@
+week,player,kickoff,first_live,opponent
+1,P Townsley,push forward    P,push forward    P,Southampton
+1,R Pitcher,stay back       P,stay back       P,Southampton
+2,P Townsley,push forward    P,push forward    P,Port Vale
+2,R Pitcher,stay back       P,stay back       P,Port Vale
+3,P Townsley,push forward    P,push forward    P,Portsmouth
+3,R Pitcher,stay back       P,stay back       P,Portsmouth
+4,P Townsley,push forward    P,push forward    P,Birmingham City
+4,R Pitcher,stay back       P,stay back       P,Birmingham City
+5,P Townsley,push forward    P,push forward    P,Liverpool
+5,R Pitcher,stay back       P,stay back       P,Liverpool
+6,P Townsley,push forward    P,push forward    P,Wimbledon
+6,R Pitcher,stay back       P,stay back       P,Wimbledon
+7,P Townsley,push forward    P,push forward    P,Nottingham F
+7,R Pitcher,stay back       P,stay back       P,Nottingham F
+8,P Townsley,push forward    P,unknown,Bournemouth
+8,R Pitcher,stay back       P,unknown,Bournemouth
+9,P Townsley,push forward    P,push forward    P,Arsenal
+9,R Pitcher,stay back       P,stay back       P,Arsenal
+11,P Townsley,push forward    P,push forward    P,Newcastle Utd
+11,R Pitcher,stay back       P,stay back       P,Newcastle Utd
+13,P Townsley,stay back       P,stay back       P,Southampton
+13,R Pitcher,push forward    P,push forward    P,Southampton
+14,P Townsley,stay back       P,stay back       P,W.B.A
+14,R Pitcher,push forward    P,push forward    P,W.B.A
+15,P Townsley,stay back       P,stay back       P,Sheffield Wed
+15,R Pitcher,stay back       P,stay back       P,Sheffield Wed
+16,P Townsley,stay back       P,stay back       P,Q.P.R
+16,R Pitcher,stay back       P,stay back       P,Q.P.R
+17,R Pitcher,stay back       P,stay back       P,Manchester Utd
+18,P Townsley,stay back       P,stay back       P,Derby County
+18,R Pitcher,push forward    P,push forward    P,Derby County
+19,P Townsley,stay back       P,stay back       P,Blackburn R
+19,R Pitcher,stay back       P,stay back       P,Blackburn R
+20,P Townsley,stay back       P,stay back       P,Orebro
+20,R Pitcher,stay back       P,stay back       P,Orebro
+21,P Townsley,stay back       P,stay back       P,Tottenham H
+21,R Pitcher,push forward    P,push forward    P,Tottenham H
+23,P Townsley,stay back       P,stay back       P,Notts County
+23,R Pitcher,push forward    P,push forward    P,Notts County
+24,P Townsley,stay back       P,stay back       P,Leeds Utd
+24,R Pitcher,stay back       P,stay back       P,Leeds Utd
+25,P Townsley,stay back       P,stay back       P,Liverpool
+25,R Pitcher,stay back       P,stay back       P,Liverpool
+26,P Townsley,stay back       P,stay back       P,West Ham Utd
+26,R Pitcher,stay back       P,stay back       P,West Ham Utd
+28,P Townsley,stay back       P,stay back       P,Chelsea
+28,R Pitcher,push forward    P,push forward    P,Chelsea
+29,P Townsley,stay back       P,stay back       P,Portsmouth
+29,R Pitcher,push forward    P,push forward    P,Portsmouth
+30,P Townsley,stay back       P,stay back       P,Everton
+30,R Pitcher,stay back       P,stay back       P,Everton
+32,P Townsley,stay back       P,stay back       P,Liverpool
+32,R Pitcher,stay back       P,stay back       P,Liverpool
+34,P Townsley,stay back       P,stay back       P,Wimbledon
+34,R Pitcher,stay back       P,stay back       P,Wimbledon
+35,P Townsley,stay back       P,stay back       P,Wimbledon
+35,R Pitcher,stay back       P,stay back       P,Wimbledon
+36,P Townsley,stay back       P,stay back       P,Nottingham F
+36,R Pitcher,stay back       P,stay back       P,Nottingham F
+38,P Townsley,stay back       P,stay back       P,Arsenal
+38,R Pitcher,stay back       P,stay back       P,Arsenal
+40,P Townsley,stay back       P,stay back       P,Newcastle Utd
+40,R Pitcher,push forward    P,push forward    P,Newcastle Utd
+42,P Townsley,stay back       P,stay back       P,Southampton
+42,R Pitcher,push forward    P,push forward    P,Southampton
+44,P Townsley,stay back       P,stay back       P,Sheffield Wed
+44,R Pitcher,stay back       P,stay back       P,Sheffield Wed
+45,P Townsley,stay back       P,stay back       P,Q.P.R
+45,R Pitcher,stay back       P,stay back       P,Q.P.R
+47,P Townsley,stay back       P,stay back       P,Manchester Utd
+47,R Pitcher,stay back       P,stay back       P,Manchester Utd
+49,P Townsley,stay back       P,stay back       P,Blackburn R
+49,R Pitcher,stay back       P,stay back       P,Blackburn R
+50,P Townsley,stay back       P,stay back       P,Tottenham H
+50,R Pitcher,stay back       P,stay back       P,Tottenham H
+52,P Townsley,stay back       P,stay back       P,Leeds Utd
+52,R Pitcher,stay back       P,stay back       P,Leeds Utd
+54,P Townsley,stay back       P,stay back       P,West Ham Utd
+54,R Pitcher,stay back       P,stay back       P,West Ham Utd
+55,P Townsley,stay back       P,stay back       P,Chelsea
+55,R Pitcher,stay back       P,stay back       P,Chelsea
+56,P Townsley,stay back       P,stay back       P,Everton
+56,R Pitcher,stay back       P,stay back       P,Everton

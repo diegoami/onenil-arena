@@ -1,0 +1,59 @@
+week,competition,opponent,venue,shape,half,result,rank,points,funds,report
+1,Friendly #1,Southampton,home,4-4-2,0–0,0–0,15,0,372547,01.md
+2,Friendly #2,Port Vale,away,4-4-2,0–1,0–1,15,0,357398,02.md
+3,Friendly #3,Portsmouth,home,4-4-2,0–0,1–0,15,0,343070,03.md
+4,Friendly #4,Birmingham City,home,4-4-2,1–0,2–0,15,0,329208,04.md
+5,League match #1,Liverpool,home,4-4-2,0–2,0–2,15,0,334190,05.md
+6,League match #2,Wimbledon,away,4-4-2,0–1,0–1,16,0,391342,06.md
+7,League match #3,Nottingham F,home,4-5-1,0–0,0–0,14,1,387714,07.md
+8,League Cup R#1,Bournemouth,home,4-4-2,0–0,2–0,14,1,426549,08.md
+9,League match #4,Arsenal,away,4-4-2,1–1,1–1,12,2,442706,09.md
+10,No match,,,,,,12,2,412988,10.md
+11,League match #5,Newcastle Utd,home,4-4-2,0–2,1–2,14,2,419466,11.md
+12,No match,,,,,,14,2,440764,12.md
+13,League match #6,Southampton,home,4-4-2,0–1,0–2,15,2,438568,13.md
+14,League Cup R#2,W.B.A,home,4-4-2,1–0,1–0,15,2,478756,14.md
+15,League match #7,Sheffield Wed,away,4-4-2,1–0,2–0,13,4,490144,15.md
+16,League match #8,Q.P.R,home,4-4-2,0–0,0–0,12,5,489033,16.md
+17,League match #9,Manchester Utd,away,4-5-1,0–1,0–3,12,5,510484,17.md
+18,League Cup R#3,Derby County,home,4-4-2,1–0,1–0,12,5,613653,18.md
+19,League match #10,Blackburn R,home,4-5-1,0–2,0–3,14,5,623415,19.md
+20,Friendly,Orebro,home,4-5-1,0–0,1–1,14,5,612340,20.md
+21,League match #11,Tottenham H,away,4-4-2,0–2,0–3,15,5,616868,21.md
+22,No match,,,,,,15,5,586954,22.md
+23,FA Cup R#1,Notts County,away,4-4-2,1–0,2–1,15,5,377254,23.md
+24,League match #12,Leeds Utd,home,4-4-2,0–0,0–1,16,5,429534,24.md
+25,League Cup QF,Liverpool,away,4-4-2,0–1,0–3,16,5,699532,25.md
+26,League match #13,West Ham Utd,away,4-4-2,1–0,1–2,16,5,692958,26.md
+27,No match,,,,,,16,5,663072,27.md
+28,League match #14,Chelsea,home,4-4-2,1–2,2–3,16,5,658054,28.md
+29,FA Cup R#2,Portsmouth,home,4-4-2,1–1,1–1 (3–1 pens),16,5,709785,29.md
+30,League match #15,Everton,away,4-4-2,3–0,3–2,15,7,1080043,30.md
+31,No match,,,,,,15,7,1051577,31.md
+32,League match #16,Liverpool,away,4-4-2,0–3,0–4,15,7,1096659,32.md
+33,No match,,,,,,15,7,702567,33.md
+34,League match #17,Wimbledon,home,4-4-2,0–0,0–0,15,8,700125,34.md
+35,FA Cup R#3,Wimbledon,away,4-4-2,0–0,0–1,15,8,740322,35.md
+36,League match #18,Nottingham F,away,4-4-2,0–1,1–4,15,8,809822,36.md
+37,No match,,,,,,15,8,780262,37.md
+38,League match #19,Arsenal,home,4-4-2,0–0,0–1,15,8,786404,38.md
+39,No match,,,,,,15,8,756860,39.md
+40,League match #20,Newcastle Utd,away,4-4-2,0–3,1–6,15,8,787434,40.md
+41,No match,,,,,,15,8,757930,41.md
+42,League match #21,Southampton,away,4-4-2,0–0,0–0,15,9,799698,42.md
+43,No match,,,,,,15,9,770194,43.md
+44,League match #22,Sheffield Wed,home,4-4-2,0–1,0–1,15,9,764762,44.md
+45,League match #23,Q.P.R,away,4-4-2,0–3,0–5,15,9,764550,45.md
+46,No match,,,,,,15,9,735102,46.md
+47,League match #24,Manchester Utd,home,4-4-2,1–0,1–0,15,11,736416,47.md
+48,No match,,,,,,15,11,756952,48.md
+49,League match #25,Blackburn R,away,4-4-2,2–1,2–1,15,13,726626,49.md
+50,League match #26,Tottenham H,home,4-4-2,0–1,0–1,15,13,724390,50.md
+51,No match,,,,,,15,13,636030,51.md
+52,League match #27,Leeds Utd,away,4-4-2,1–0,2–3,15,13,677646,52.md
+53,No match,,,,,,15,13,648286,53.md
+54,League match #28,West Ham Utd,home,4-4-2,0–2,0–2,15,13,691676,54.md
+55,League match #29,Chelsea,away,4-4-2,0–2,1–3,15,13,698612,55.md
+56,League match #30,Everton,home,4-5-1,0–0,0–1,15,13,621398,56.md
+57,No match,,,,,,15,13,592382,57.md
+58,No match,,,,,,1,0,563366,58.md

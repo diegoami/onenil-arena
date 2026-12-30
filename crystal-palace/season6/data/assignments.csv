@@ -1,0 +1,421 @@
+week,player,initial,goal,response,setup,first_live
+1,P Townsley,Watson        ¢,Watson,Watson        ¢ P,Watson,Watson
+1,C Callaway,Protect zone,Dodd,Dodd          B P,Dodd,Dodd
+1,D Gordon,Protect zone,Kenna,Kenna         W P,Kenna,Kenna
+1,R Pitcher,Protect zone,Maddison,Maddison      m P,Maddison,Maddison
+1,J O'Neill,Protect zone,Heaney,Heaney        F P,Heaney,Heaney
+1,C Fletcher,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+1,R Newman,Protect zone,Belly,Belly         D P,Belly,Belly
+1,J Salako,Protect zone,Benali,Benali        b P,Benali,Benali
+1,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+1,B Mullen,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+2,P Townsley,Protect zone,Davis,Davis         $ P,Davis,Davis
+2,C Callaway,Protect zone,Edwards,Edwards       $ P,Edwards,Edwards
+2,D Gordon,Protect zone,V Der Laan,V Der Laan    M P,V Der Laan,V Der Laan
+2,R Pitcher,Protect zone,Heggs,Heggs         m P,Heggs,Heggs
+2,J O'Neill,Protect zone,Glover,Glover        $ P,Glover,Glover
+2,A Pick,Protect zone,Chenoweth,Chenoweth     B P,Chenoweth,Chenoweth
+2,R Newman,Protect zone,Guppy,Guppy         D P,Guppy,Guppy
+2,J Salako,Protect zone,Onttonen,Onttonen      b P,Onttonen,Onttonen
+2,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+2,B Mullen,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+3,P Townsley,Protect zone,Powell,Powell        $ P,Powell,Powell
+3,C Callaway,Protect zone,Creaney,Creaney       $ P,Creaney,Creaney
+3,D Gordon,Protect zone,Dolby,Dolby         M P,Dolby,Dolby
+3,R Pitcher,Protect zone,McLoughlin,McLoughlin    m P,McLoughlin,McLoughlin
+3,J O'Neill,Protect zone,Hendrie,Hendrie       B P,Hendrie,Hendrie
+3,A Pick,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+3,R Newman,Protect zone,Mitchell,Mitchell      D P,Mitchell,Mitchell
+3,J Salako,Protect zone,Russell,Russell       b P,Russell,Russell
+3,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+3,B Mullen,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+4,P Townsley,Protect zone,O'Keefe,O'Keefe       $ P,O'Keefe,O'Keefe
+4,C Callaway,Protect zone,Randall,Randall       $ P,Randall,Randall
+4,D Gordon,Protect zone,Frain,Frain         M P,Frain,Frain
+4,R Pitcher,Protect zone,Spackman,Spackman      m P,Spackman,Spackman
+4,J O'Neill,Protect zone,Shearer,Shearer       F P,Shearer,Shearer
+4,A Pick,Protect zone,Hunt,Hunt          Ç P,Hunt,Hunt
+4,R Newman,Protect zone,Gray,Gray          D P,Gray,Gray
+4,J Salako,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+4,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+4,V Robert,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+5,P Townsley,Protect zone,Swales,Swales        $ P,Swales,Swales
+5,M Kanerva,Protect zone,Rudgley,Rudgley       ¢ P,Rudgley,Rudgley
+5,D Gordon,Protect zone,Harkness,Harkness      W P,Harkness,Harkness
+5,R Pitcher,Protect zone,Shail,Shail         w P,Shail,Shail
+5,J O'Neill,Protect zone,Tognon,Tognon        Ç P,Tognon,Tognon
+5,S Reece,Protect zone,Jones,Jones         B P,Jones,Jones
+5,R Newman,Protect zone,Urwin,Urwin         D P,Urwin,Urwin
+5,J Salako,Protect zone,Bjornebye,Bjornebye     b P,Bjornebye,Bjornebye
+5,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+5,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+6,P Townsley,Protect zone,Toshack,Toshack       ¢ P,Toshack,Toshack
+6,M Kanerva,Protect zone,Preece,Preece        $ P,Preece,Preece
+6,D Gordon,Protect zone,Gayle,Gayle         W P,Gayle,Gayle
+6,R Pitcher,Protect zone,Morris,Morris        w P,Morris,Morris
+6,J O'Neill,Protect zone,Thomas,Thomas        Ç P,Thomas,Thomas
+6,S Reece,Protect zone,Perry,Perry         B P,Perry,Perry
+6,R Newman,Protect zone,Leonh'dsen,Leonh'dsen    D P,Leonh'dsen,Leonh'dsen
+6,J Salako,Protect zone,Staunton,Staunton      b P,Staunton,Staunton
+6,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+6,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+7,P Townsley,Protect zone,Stone,Stone         W P,Stone,Stone
+7,M Kanerva,Protect zone,Collymore,Collymore     ¢ P,Collymore,Collymore
+7,D Gordon,Protect zone,Woan,Woan          M P,Woan,Woan
+7,R Pitcher,Protect zone,Shaw,Shaw          m P,Shaw,Shaw
+7,J O'Neill,Protect zone,Roy,Roy           w P,Roy,Roy
+7,C Fletcher,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+7,S Reece,Protect zone,Lyttle,Lyttle        B P,Lyttle,Lyttle
+7,R Newman,Protect zone,Gemmill,Gemmill       D P,Gemmill,Gemmill
+7,J Salako,Protect zone,Favalli,Favalli       b P,Favalli,Favalli
+7,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+8,P Townsley,Protect zone,Fletcher,Fletcher      ¢ P,Fletcher,unknown
+8,M Kanerva,Protect zone,Murray,Murray        $ P,Murray,unknown
+8,D Gordon,Protect zone,Robinson,Robinson      W P,Robinson,unknown
+8,R Pitcher,Protect zone,Brissett,Brissett      m P,Brissett,unknown
+8,J O'Neill,Protect zone,Jones,Jones         F P,Jones,unknown
+8,S Reece,Protect zone,Young,Young         B P,Young,unknown
+8,R Newman,Protect zone,Mean,Mean          Ç P,Mean,unknown
+8,J Salako,Protect zone,Beardsmore,Beardsmore    b P,Beardsmore,unknown
+8,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,unknown
+8,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,unknown
+9,P Townsley,Protect zone,Pedersen,Pedersen      $ P,Pedersen,Pedersen
+9,M Kanerva,Protect zone,Hartson,Hartson       ¢ P,Hartson,Hartson
+9,D Gordon,Protect zone,Merson,Merson        W P,Merson,Merson
+9,R Pitcher,Protect zone,Parlour,Parlour       w P,Parlour,Parlour
+9,J O'Neill,Protect zone,Wright,Wright        Ç P,Wright,Wright
+9,S Reece,Protect zone,Charles,Charles       B P,Charles,Charles
+9,R Newman,Protect zone,Walsh,Walsh         D P,Walsh,Walsh
+9,J Salako,Protect zone,Ellis,Ellis         b P,Ellis,Ellis
+9,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+9,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+11,P Townsley,Protect zone,Kitson,Kitson        ¢ P,Kitson,Kitson
+11,M Kanerva,Protect zone,Horsefield,Horsefield    $ P,Horsefield,Horsefield
+11,D Gordon,Protect zone,Fox,Fox           W P,Fox,Fox
+11,R Pitcher,Protect zone,Hammond,Hammond       m P,Hammond,Hammond
+11,J O'Neill,Protect zone,Lee,Lee           F P,Lee,Lee
+11,C Fletcher,Protect zone,Clark,Clark         Ç P,Clark,Clark
+11,R Newman,Protect zone,Hottiger,Hottiger      B P,Hottiger,Hottiger
+11,J Salako,Protect zone,Beagrie,Beagrie       b P,Beagrie,Beagrie
+11,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+11,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+13,P Townsley,Protect zone,Watson,Watson        ¢ P,Watson,Watson
+13,M Kanerva,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+13,D Gordon,Protect zone,Martin,Martin        W P,Martin,Martin
+13,R Pitcher,Protect zone,Maddison,Maddison      m P,Maddison,Maddison
+13,J O'Neill,Protect zone,Heaney,Heaney        F P,Heaney,Heaney
+13,S Reece,Protect zone,Dodd,Dodd          B P,Dodd,Dodd
+13,R Newman,Protect zone,Magilton,Magilton      D P,Magilton,Magilton
+13,J Salako,Protect zone,Benali,Benali        b P,Benali,Benali
+13,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+13,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+14,P Townsley,Protect zone,Shakespear,Shakespear    ¢ P,Shakespear,Shakespear
+14,M Kanerva,Protect zone,Scales,Scales        $ P,Scales,Scales
+14,D Gordon,Protect zone,Donovan,Donovan       W P,Donovan,Donovan
+14,R Pitcher,Protect zone,Kerslake,Kerslake      m P,Kerslake,Kerslake
+14,J O'Neill,Protect zone,Robinson,Robinson      F P,Robinson,Robinson
+14,S Reece,Protect zone,Burgess,Burgess       B P,Burgess,Burgess
+14,R Newman,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+14,J Salako,Protect zone,Childs,Childs        b P,Childs,Childs
+14,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+14,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+15,P Townsley,Protect zone,Campbell,Campbell      ¢ P,Campbell,Campbell
+15,M Kanerva,Protect zone,Mountfield,Mountfield    F P,Mountfield,Mountfield
+15,D Gordon,Protect zone,Yorke,Yorke         W P,Yorke,Yorke
+15,R Pitcher,Protect zone,Sinton,Sinton        w P,Sinton,Sinton
+15,J O'Neill,Protect zone,Gaudino,Gaudino       Ç P,Gaudino,Gaudino
+15,S Reece,Protect zone,Atherton,Atherton      B P,Atherton,Atherton
+15,R Newman,Protect zone,Southgate,Southgate     D P,Southgate,Southgate
+15,J Salako,Protect zone,Nolan,Nolan         b P,Nolan,Nolan
+15,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+15,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+16,P Townsley,Protect zone,Head,Head          $ P,Head,Head
+16,M Kanerva,Protect zone,Dichio,Dichio        ¢ P,Dichio,Dichio
+16,D Gordon,Protect zone,Impey,Impey         W P,Impey,Impey
+16,R Pitcher,Protect zone,Sinclair,Sinclair      w P,Sinclair,Sinclair
+16,J O'Neill,Protect zone,Klioeyev,Klioeyev      Ç P,Klioeyev,Klioeyev
+16,S Reece,Protect zone,Moulds,Moulds        B P,Moulds,Moulds
+16,R Newman,Protect zone,Horne,Horne         D P,Horne,Horne
+16,J Salako,Protect zone,Lowe,Lowe          b P,Lowe,Lowe
+16,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+16,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+17,D Patterson,Protect zone,Jewell,Jewell        ¢ P,Jewell,Jewell
+17,M Kanerva,Protect zone,Kancelskis,Kancelskis    $ P,Kancelskis,Kancelskis
+17,D Gordon,Protect zone,Cole,Cole          W P,Cole,Cole
+17,R Pitcher,Protect zone,Barbosa,Barbosa       w P,Barbosa,Barbosa
+17,J O'Neill,Protect zone,Keane,Keane         F P,Keane,Keane
+17,C Fletcher,Protect zone,Sharpe,Sharpe        Ç P,Sharpe,Sharpe
+17,S Reece,Protect zone,Neville,Neville       B P,Neville,Neville
+17,R Newman,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+17,J Salako,Protect zone,Shutt,Shutt         b P,Shutt,Shutt
+17,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+18,P Townsley,Protect zone,Wrack,Wrack         $ P,Wrack,Wrack
+18,M Kanerva,Protect zone,Gabbiadini,Gabbiadini    $ P,Gabbiadini,Gabbiadini
+18,D Gordon,Protect zone,Trollope,Trollope      M P,Trollope,Trollope
+18,R Pitcher,Protect zone,Wilmot,Wilmot        m P,Wilmot,Wilmot
+18,J O'Neill,Protect zone,Mills,Mills         $ P,Mills,Mills
+18,S Reece,Protect zone,Kavanagh,Kavanagh      B P,Kavanagh,Kavanagh
+18,R Newman,Protect zone,Drury,Drury         D P,Drury,Drury
+18,J Salako,Protect zone,Wassall,Wassall       b P,Wassall,Wassall
+18,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+18,B Mullen,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+19,P Townsley,Protect zone,Coster,Coster        $ P,Coster,Coster
+19,M Kanerva,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+19,D Gordon,Protect zone,Kovacevic,Kovacevic     W P,Kovacevic,Kovacevic
+19,R Pitcher,Protect zone,Wilcox,Wilcox        w P,Wilcox,Wilcox
+19,J O'Neill,Protect zone,Warhurst,Warhurst      ¢ P,Warhurst,Warhurst
+19,C Fletcher,Protect zone,Sherwood,Sherwood      Ç P,Sherwood,Sherwood
+19,S Reece,Protect zone,Wright,Wright        B P,Wright,Wright
+19,R Newman,Protect zone,Rush,Rush          D P,Rush,Rush
+19,J Salako,Protect zone,Le Saux,Le Saux       b P,Le Saux,Le Saux
+19,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+20,P Townsley,Protect zone,Stefansson,Stefansson    ¢ P,Stefansson,Stefansson
+20,M Kanerva,Protect zone,Fursth,Fursth        ¢ P,Fursth,Fursth
+20,D Gordon,Protect zone,Powell,Powell        W P,Powell,Powell
+20,R Pitcher,Protect zone,Wisen,Wisen         w P,Wisen,Wisen
+20,J O'Neill,Protect zone,Eriksson,Eriksson      $ P,Eriksson,Eriksson
+20,A Pick,Protect zone,Griffith,Griffith      Ç P,Griffith,Griffith
+20,S Reece,Protect zone,Stahl,Stahl         B P,Stahl,Stahl
+20,R Newman,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+20,J Salako,Protect zone,Andersson,Andersson     b P,Andersson,Andersson
+20,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+21,P Townsley,Protect zone,Robinson,Robinson      $ P,Robinson,Robinson
+21,M Kanerva,Protect zone,Powell,Powell        $ P,Powell,Powell
+21,D Gordon,Protect zone,Jessen,Jessen        M P,Jessen,Jessen
+21,R Pitcher,Protect zone,Dumitrescu,Dumitrescu    m P,Dumitrescu,Dumitrescu
+21,J O'Neill,Protect zone,Barmby,Barmby        F P,Barmby,Barmby
+21,S Reece,Protect zone,Hendry,Hendry        B P,Hendry,Hendry
+21,R Newman,Protect zone,Nethercott,Nethercott    D P,Nethercott,Nethercott
+21,J Salako,Protect zone,Ripley,Ripley        b P,Ripley,Ripley
+21,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+21,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+23,P Townsley,Protect zone,Nelson,Nelson        $ P,Nelson,Nelson
+23,M Kanerva,Protect zone,Eacott,Eacott        ¢ P,Eacott,Eacott
+23,D Gordon,Protect zone,Devlin,Devlin        W P,Devlin,Devlin
+23,R Pitcher,Protect zone,Groves,Groves        m P,Groves,Groves
+23,J O'Neill,Protect zone,Rodger,Rodger        F P,Rodger,Rodger
+23,S Reece,Protect zone,Marsden,Marsden       B P,Marsden,Marsden
+23,R Newman,Protect zone,Pardew,Pardew        Ç P,Pardew,Pardew
+23,J Salako,Protect zone,Johnson,Johnson       b P,Johnson,Johnson
+23,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+23,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+24,P Townsley,Protect zone,Phelan,Phelan        ¢ P,Phelan,Phelan
+24,M Kanerva,Protect zone,Steed,Steed         $ P,Steed,Steed
+24,D Gordon,Protect zone,Wallace,Wallace       W P,Wallace,Wallace
+24,R Pitcher,Protect zone,Speed,Speed         w P,Speed,Speed
+24,J O'Neill,Protect zone,Jones,Jones         Ç P,Jones,Jones
+24,S Reece,Protect zone,Bond,Bond          B P,Bond,Bond
+24,R Newman,Protect zone,Radebe,Radebe        D P,Radebe,Radebe
+24,J Salako,Protect zone,Glover,Glover        b P,Glover,Glover
+24,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+24,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+25,P Townsley,Protect zone,Swales,Swales        $ P,Swales,Swales
+25,M Kanerva,Protect zone,Rudgley,Rudgley       ¢ P,Rudgley,Rudgley
+25,D Gordon,Protect zone,McManaman,McManaman     W P,McManaman,McManaman
+25,R Pitcher,Protect zone,Shail,Shail         w P,Shail,Shail
+25,J O'Neill,Protect zone,Tognon,Tognon        Ç P,Tognon,Tognon
+25,S Reece,Protect zone,Jones,Jones         B P,Jones,Jones
+25,R Newman,Protect zone,Urwin,Urwin         D P,Urwin,Urwin
+25,J Salako,Protect zone,Bjornebye,Bjornebye     b P,Bjornebye,Bjornebye
+25,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+25,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+26,P Townsley,Protect zone,Whitson,Whitson       $ P,Whitson,Whitson
+26,M Kanerva,Protect zone,Sheron,Sheron        ¢ P,Sheron,Sheron
+26,D Gordon,Protect zone,Eyres,Eyres         W P,Eyres,Eyres
+26,R Pitcher,Protect zone,Holmes,Holmes        w P,Holmes,Holmes
+26,J O'Neill,Protect zone,Penrice,Penrice       F P,Penrice,Penrice
+26,S Reece,Protect zone,Poric,Poric         B P,Poric,Poric
+26,R Newman,Protect zone,Williamson,Williamson    Ç P,Williamson,Williamson
+26,J Salako,Protect zone,McAllister,McAllister    b P,McAllister,McAllister
+26,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+26,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+28,P Townsley,Protect zone,Druce,Druce         $ P,Druce,Druce
+28,M Kanerva,Protect zone,Cantona,Cantona       $ P,Cantona,Cantona
+28,D Gordon,Protect zone,Anderton,Anderton      M P,Anderton,Anderton
+28,R Pitcher,Protect zone,Thompson,Thompson      m P,Thompson,Thompson
+28,J O'Neill,Protect zone,Ince,Ince          F P,Ince,Ince
+28,S Reece,Protect zone,Rich,Rich          B P,Rich,Rich
+28,R Newman,Protect zone,Popescu,Popescu       D P,Popescu,Popescu
+28,J Salako,Protect zone,Sinclair,Sinclair      b P,Sinclair,Sinclair
+28,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+28,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+29,P Townsley,Protect zone,Powell,Powell        $ P,Powell,Powell
+29,M Kanerva,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+29,D Gordon,Protect zone,Pearson,Pearson       M P,Pearson,Pearson
+29,R Pitcher,Protect zone,McLoughlin,McLoughlin    m P,McLoughlin,McLoughlin
+29,J O'Neill,Protect zone,Creaney,Creaney       $ P,Creaney,Creaney
+29,S Reece,Protect zone,Hendrie,Hendrie       B P,Hendrie,Hendrie
+29,R Newman,Protect zone,Mitchell,Mitchell      D P,Mitchell,Mitchell
+29,J Salako,Protect zone,Fickling,Fickling      b P,Fickling,Fickling
+29,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+29,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+30,P Townsley,Protect zone,Ferguson,Ferguson      ¢ P,Ferguson,Ferguson
+30,M Kanerva,Protect zone,Stuart,Stuart        $ P,Stuart,Stuart
+30,D Gordon,Protect zone,Unsworth,Unsworth      W P,Unsworth,Unsworth
+30,R Pitcher,Protect zone,H'chcliffe,H'chcliffe    w P,H'chcliffe,H'chcliffe
+30,J O'Neill,Protect zone,Ebbrell,Ebbrell       Ç P,Ebbrell,Ebbrell
+30,S Reece,Protect zone,Stannard,Stannard      B P,Stannard,Stannard
+30,R Newman,Protect zone,Fenton,Fenton        D P,Fenton,Fenton
+30,J Salako,Protect zone,Brankovic,Brankovic     b P,Brankovic,Brankovic
+30,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+30,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+32,P Townsley,Protect zone,Swales,Swales        $ P,Swales,Swales
+32,M Kanerva,Protect zone,Rudgley,Rudgley       ¢ P,Rudgley,Rudgley
+32,D Gordon,Protect zone,McManaman,McManaman     W P,McManaman,McManaman
+32,R Pitcher,Protect zone,Shail,Shail         w P,Shail,Shail
+32,J O'Neill,Protect zone,Tognon,Tognon        Ç P,Tognon,Tognon
+32,S Reece,Protect zone,May,May           B P,May,May
+32,R Newman,Protect zone,Urwin,Urwin         D P,Urwin,Urwin
+32,J Salako,Protect zone,Bjornebye,Bjornebye     b P,Bjornebye,Bjornebye
+32,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+32,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+34,P Townsley,Protect zone,Toshack,Toshack       ¢ P,Toshack,Toshack
+34,M Kanerva,Protect zone,Preece,Preece        $ P,Preece,Preece
+34,D Gordon,Protect zone,Gayle,Gayle         W P,Gayle,Gayle
+34,R Pitcher,Protect zone,Morris,Morris        w P,Morris,Morris
+34,J O'Neill,Protect zone,Thomas,Thomas        Ç P,Thomas,Thomas
+34,A Forrai,Gayle         W,Perry,Perry         B P,Perry,Perry
+34,R Newman,Protect zone,Leonh'dsen,Leonh'dsen    D P,Leonh'dsen,Leonh'dsen
+34,J Salako,Protect zone,Staunton,Staunton      b P,Staunton,Staunton
+34,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+34,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+35,P Townsley,Protect zone,Toshack,Toshack       ¢ P,Toshack,Toshack
+35,M Kanerva,Protect zone,Preece,Preece        $ P,Preece,Preece
+35,D Gordon,Protect zone,Gayle,Gayle         W P,Gayle,Gayle
+35,R Pitcher,Protect zone,Morris,Morris        w P,Morris,Morris
+35,R Mills,Preece        $,Thomas,Thomas        Ç P,Thomas,Thomas
+35,A Forrai,Protect zone,Perry,Perry         B P,Perry,Perry
+35,R Newman,Protect zone,Leonh'dsen,Leonh'dsen    D P,Leonh'dsen,Leonh'dsen
+35,J Salako,Protect zone,Staunton,Staunton      b P,Staunton,Staunton
+35,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+35,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+36,P Townsley,Protect zone,Stone,Stone         W P,Stone,Stone
+36,M Kanerva,Protect zone,Collymore,Collymore     ¢ P,Collymore,Collymore
+36,D Gordon,Protect zone,Woan,Woan          M P,Woan,Woan
+36,R Pitcher,Protect zone,Shaw,Shaw          m P,Shaw,Shaw
+36,R Mills,Protect zone,Roy,Roy           w P,Roy,Roy
+36,A Forrai,Protect zone,V D Heuvel,V D Heuvel    B P,V D Heuvel,V D Heuvel
+36,R Newman,Protect zone,Gemmill,Gemmill       D P,Gemmill,Gemmill
+36,J Salako,Protect zone,Favalli,Favalli       b P,Favalli,Favalli
+36,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+36,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+38,P Townsley,Protect zone,Pedersen,Pedersen      $ P,Pedersen,Pedersen
+38,M Kanerva,Protect zone,Hartson,Hartson       ¢ P,Hartson,Hartson
+38,D Gordon,Protect zone,Merson,Merson        W P,Merson,Merson
+38,R Pitcher,Protect zone,Parlour,Parlour       w P,Parlour,Parlour
+38,J O'Neill,Protect zone,Wright,Wright        Ç P,Wright,Wright
+38,A Forrai,Protect zone,Charles,Charles       B P,Charles,Charles
+38,R Newman,Protect zone,Walsh,Walsh         D P,Walsh,Walsh
+38,J Salako,Protect zone,Ellis,Ellis         b P,Ellis,Ellis
+38,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+38,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+40,P Townsley,Protect zone,Gillespie,Gillespie     $ P,Gillespie,Gillespie
+40,M Kanerva,Protect zone,Mathie,Mathie        ¢ P,Mathie,Mathie
+40,D Gordon,Protect zone,Fox,Fox           W P,Fox,Fox
+40,R Pitcher,Protect zone,Hyde,Hyde          m P,Hyde,Hyde
+40,J O'Neill,Protect zone,Clark,Clark         Ç P,Clark,Clark
+40,A Forrai,Protect zone,Hottiger,Hottiger      B P,Hottiger,Hottiger
+40,R Newman,Protect zone,Lee,Lee           F P,Lee,Lee
+40,J Salako,Protect zone,Beagrie,Beagrie       b P,Beagrie,Beagrie
+40,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+40,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+42,P Townsley,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+42,M Kanerva,Protect zone,Watson,Watson        ¢ P,Watson,Watson
+42,D Gordon,Protect zone,Martin,Martin        W P,Martin,Martin
+42,R Pitcher,Protect zone,Maddison,Maddison      m P,Maddison,Maddison
+42,J O'Neill,Protect zone,Heaney,Heaney        F P,Heaney,Heaney
+42,A Forrai,Protect zone,Dodd,Dodd          B P,Dodd,Dodd
+42,R Newman,Protect zone,Magilton,Magilton      D P,Magilton,Magilton
+42,J Salako,Protect zone,Benali,Benali        b P,Benali,Benali
+42,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+42,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+44,P Townsley,Protect zone,Hildersley,Hildersley    ¢ P,Hildersley,Hildersley
+44,M Kanerva,Protect zone,Mountfield,Mountfield    F P,Mountfield,Mountfield
+44,D Gordon,Protect zone,Yorke,Yorke         W P,Yorke,Yorke
+44,R Pitcher,Protect zone,Sinton,Sinton        w P,Sinton,Sinton
+44,J O'Neill,Protect zone,Gaudino,Gaudino       Ç P,Gaudino,Gaudino
+44,A Forrai,Protect zone,Atherton,Atherton      B P,Atherton,Atherton
+44,R Newman,Protect zone,Southgate,Southgate     D P,Southgate,Southgate
+44,J Salako,Protect zone,Nolan,Nolan         b P,Nolan,Nolan
+44,T Bussell,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+44,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+45,P Townsley,Protect zone,Head,Head          $ P,Head,Head
+45,M Kanerva,Protect zone,Dichio,Dichio        ¢ P,Dichio,Dichio
+45,D Gordon,Protect zone,Impey,Impey         W P,Impey,Impey
+45,R Pitcher,Protect zone,Sinclair,Sinclair      w P,Sinclair,Sinclair
+45,J O'Neill,Protect zone,Klioeyev,Klioeyev      Ç P,Klioeyev,Klioeyev
+45,A Forrai,Protect zone,Moulds,Moulds        B P,Moulds,Moulds
+45,R Newman,Protect zone,Horne,Horne         D P,Horne,Horne
+45,J Salako,Protect zone,Lowe,Lowe          b P,Lowe,Lowe
+45,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+45,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+47,P Townsley,Protect zone,Cole,Cole          $ P,Cole,Cole
+47,M Kanerva,Protect zone,Jewell,Jewell        ¢ P,Jewell,Jewell
+47,D Gordon,Protect zone,Kancelskis,Kancelskis    W P,Kancelskis,Kancelskis
+47,R Pitcher,Protect zone,Barbosa,Barbosa       w P,Barbosa,Barbosa
+47,J O'Neill,Protect zone,Keane,Keane         F P,Keane,Keane
+47,A Forrai,Protect zone,Neville,Neville       B P,Neville,Neville
+47,R Newman,Protect zone,Sharpe,Sharpe        Ç P,Sharpe,Sharpe
+47,J Salako,Protect zone,Shutt,Shutt         b P,Shutt,Shutt
+47,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+47,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+49,P Townsley,Protect zone,Coster,Coster        $ P,Coster,Coster
+49,M Kanerva,Protect zone,Warhurst,Warhurst      ¢ P,Warhurst,Warhurst
+49,D Gordon,Protect zone,Kovacevic,Kovacevic     W P,Kovacevic,Kovacevic
+49,R Pitcher,Protect zone,Wilcox,Wilcox        w P,Wilcox,Wilcox
+49,J O'Neill,Protect zone,Sherwood,Sherwood      Ç P,Sherwood,Sherwood
+49,A Forrai,Protect zone,Wright,Wright        B P,Wright,Wright
+49,R Newman,Protect zone,Rush,Rush          D P,Rush,Rush
+49,J Salako,Protect zone,Le Saux,Le Saux       b P,Le Saux,Le Saux
+49,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+49,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+50,P Townsley,Protect zone,Canham,Canham        $ P,Canham,Canham
+50,M Kanerva,Protect zone,Powell,Powell        $ P,Powell,Powell
+50,D Gordon,Protect zone,Hendry,Hendry        M P,Hendry,Hendry
+50,R Pitcher,Protect zone,Ripley,Ripley        m P,Ripley,Ripley
+50,J O'Neill,Protect zone,Barmby,Barmby        F P,Barmby,Barmby
+50,A Forrai,Protect zone,Coletta,Coletta       B P,Coletta,Coletta
+50,R Newman,Protect zone,Nethercott,Nethercott    D P,Nethercott,Nethercott
+50,J Salako,Protect zone,Edinburgh,Edinburgh     b P,Edinburgh,Edinburgh
+50,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+50,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+52,P Townsley,Protect zone,Phelan,Phelan        ¢ P,Phelan,Phelan
+52,M Kanerva,Protect zone,Steed,Steed         $ P,Steed,Protect zone
+52,D Gordon,Protect zone,Wallace,Wallace       W P,Wallace,Wallace
+52,R Pitcher,Protect zone,Pearson,Pearson       w P,Pearson,Pearson
+52,J O'Neill,Protect zone,Jones,Jones         Ç P,Jones,Jones
+52,A Forrai,Protect zone,Bond,Bond          B P,Bond,Bond
+52,R Newman,Protect zone,Radebe,Radebe        D P,Radebe,Radebe
+52,J Salako,Protect zone,Glover,Glover        b P,Glover,Glover
+52,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+52,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+54,P Townsley,Protect zone,Hutchison,Hutchison     $ P,Hutchison,Hutchison
+54,M Kanerva,Protect zone,Sheron,Sheron        ¢ P,Sheron,Sheron
+54,D Gordon,Protect zone,Whitson,Whitson       W P,Whitson,Whitson
+54,R Pitcher,Protect zone,Holmes,Holmes        w P,Holmes,Holmes
+54,J O'Neill,Protect zone,Penrice,Penrice       F P,Penrice,Penrice
+54,A Forrai,Protect zone,Eyres,Eyres         B P,Eyres,Eyres
+54,R Newman,Protect zone,Williamson,Williamson    Ç P,Williamson,Williamson
+54,J Salako,Protect zone,McAllister,McAllister    b P,McAllister,McAllister
+54,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+54,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+55,P Townsley,Protect zone,Hughes,Hughes        $ P,Hughes,Hughes
+55,M Kanerva,Protect zone,Druce,Druce         $ P,Druce,Druce
+55,D Gordon,Protect zone,Anderton,Anderton      M P,Anderton,Anderton
+55,R Pitcher,Protect zone,Thompson,Thompson      m P,Thompson,Thompson
+55,J O'Neill,Protect zone,Ince,Ince          F P,Ince,Ince
+55,A Forrai,Protect zone,Rich,Rich          B P,Rich,Rich
+55,R Newman,Protect zone,Barness,Barness       D P,Barness,Barness
+55,J Salako,Protect zone,Sinclair,Sinclair      b P,Sinclair,Sinclair
+55,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+55,C Weller,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+56,P Townsley,Protect zone,Amokachi,Amokachi      $ P,Amokachi,Amokachi
+56,M Kanerva,Protect zone,Ferguson,Ferguson      ¢ P,Ferguson,Ferguson
+56,D Gordon,Protect zone,Unsworth,Unsworth      W P,Unsworth,Unsworth
+56,R Pitcher,Protect zone,Stuart,Stuart        w P,Stuart,Stuart
+56,J O'Neill,Protect zone,Ebbrell,Ebbrell       Ç P,Ebbrell,Ebbrell
+56,A Pick,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone
+56,A Forrai,Protect zone,Stannard,Stannard      B P,Stannard,Stannard
+56,M Donovan,Fenton        D,Fenton,Fenton        D P,Fenton,Fenton
+56,J Salako,Protect zone,Brankovic,Brankovic     b P,Brankovic,Brankovic
+56,C Armstrong,Protect zone,Protect zone,Protect zone    P,Protect zone,Protect zone

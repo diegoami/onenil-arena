@@ -16,6 +16,30 @@ Begin with custom man-to-man. Match central defenders to forwards, backs to oppo
 
 Against stand ground test quick release with a longer option from a good passer. Against the trap test half pitch while holding protection constant. Count retained passes, offsides, chances and concessions separately. Treat both counters as hypotheses. Do not infer success from a single result or from the short match path.
 
+## After 1999/00 · Rebuild while challenging for promotion
+
+[Season six](https://github.com/diegoami/onenil-arena/blob/main/crystal-palace/season6/README.md) · [Final desk](https://github.com/diegoami/onenil-arena/blob/main/crystal-palace/season6/58.md) · [Verification failures](https://github.com/diegoami/onenil-arena/blob/main/crystal-palace/season6/tactics.md)
+
+### Season seven · Division One, 2000/01
+
+Start from the verified Derry City home friendly. Palace have £563,366. Reserve £71,500 for Newman and £13,500 for Pick until the first statement confirms the charges. With a provisional £240,000 operating buffer that leaves £238,366 before new commitments. Recompute eight weeks of actual costs at the first opportunity. The 32 names include Baker, Barrett, Sine and Whitehead listed at zero weeks. Account for all four until they actually leave.
+
+| Retiring during 2000/01 | Current weeks left | Immediate decision |
+| --- | --- | --- |
+| Armstrong | 24 | Start Bussell in a friendly, try two strikers separately. Search for a natural centre forward immediately |
+| Salako | 26 | Compare Gostic with Jackson in matched lanes. Prioritise crossing, control and an outlet under pressure |
+| Martyn | 50 | Give A Patterson a friendly and inspect both keeper lists from week one. His current level makes an external successor a priority |
+| Forrai | 90 | Use Reece regularly even while Forrai is fit. The retirement flag outranks the nominal remaining term for planning |
+
+1. Keep Townsley, Kanerva, O’Neill and Weller as the core unless an offer covers a verified upgrade and another genuine need. Review both market lists and targeted searches by age and role. Prefer young signings. A short-term veteran needs a named displaced player, budget and first three opportunities. Check retirement flags before committing and after birthdays.
+2. Keep cycling two-week trials through both squads. Compare age-adjusted role bars and the competition for a place. Plan starts for Donovan, Mills and Robert in the opening friendlies and competitive chances for Pick and Mulville before week 10. Record actual entries. An unused A place does little for a prospect. Give a young defender a senior partner instead of combining several development bonuses in one unit.
+3. Start with two finishers and a safer line. A second striker is a constraint when required. Re-score every alternative against the actual opposing XI. Mirror wide roles and leave the forwards free where feasible. Inspect personal locks in every slot. On a failed readback, check injury, removal and opponent availability. Immediately choose another marker if the original cannot cover. Stop repeating the same request. Preserve a forward substitute but bring him on earlier when a match has stalled.
+4. Review after four league games and every four thereafter. Track attempts, shots on target, availability, home points and scoring margins. Separate changes caused by an unavailable anchor from changes intended to improve service. Use the high line only after inspecting the opponent’s runners and the risk behind overlapping full-backs. Never evaluate a defensive setup on the clean sheet alone.
+
+### Season eight
+
+If promoted, use the common four-bar comparisons to identify which units still trail Premier League opponents before deciding on transfer fees. Build a side capable of creating chances at home before targeting mid-table. If still down, control fixed payroll and give the developing spine another promotion run. Postpone comparative experiments until an entire unsupervised season can handle the remaining exceptions.
+
 ## After promotion · 1999/00 and beyond
 
 [Full report](https://github.com/diegoami/onenil-arena/blob/main/crystal-palace/season5/README.md) · [Handover](https://github.com/diegoami/onenil-arena/blob/main/crystal-palace/season5/58.md) · [Counter evidence](https://github.com/diegoami/onenil-arena/blob/main/crystal-palace/season5/tactics.md)

@@ -1,0 +1,208 @@
+name,entry,decision,role,age,entry_cells,wage,competitive,friendly_estimate,pre_birthday_cells,outcome
+D Phelps,1,2,sweeper,17,11,0,0,0,,declined
+R Speake,1,2,goalkeeper,17,16,0,0,0,,declined
+J Goodwin,1,2,left back,16,23,0,0,0,,declined
+N Wyatt,1,2,right back,17,24,0,0,0,,declined
+S Wilson,1,2,right midfield,17,31,0,0,0,,declined
+O Mills,1,2,forward midfield,15,21,0,0,0,,declined
+D Mangan,1,2,striker,15,20,0,0,0,,declined
+K Frazar,1,2,defensive midfield,15,30,0,0,0,,declined
+H Darlington,1,2,left winger,15,9,0,0,0,,declined
+B Butcher,3,4,left midfield,16,24,0,0,0,,declined
+L Saddler,3,4,goalkeeper,17,21,0,0,0,,declined
+G McDonald,3,4,sweeper,16,19,0,0,0,,declined
+J Pilgrim,3,4,defensive midfield,15,14,0,0,0,,declined
+L Hillman,3,4,central midfield,17,20,0,0,0,,declined
+I Rowe,3,4,forward midfield,15,21,0,0,0,,declined
+E Harris,3,4,left winger,15,8,0,0,0,,declined
+T Birkman,3,4,right winger,15,24,0,0,0,,declined
+V Stevenson,3,4,centre back,16,15,0,0,0,,declined
+R Gameson,5,6,striker,16,26,0,0,0,,declined
+T Meeson,5,6,sweeper,17,26,0,0,0,,declined
+S Otway,5,6,centre back,17,28,0,0,0,,declined
+P Dore,5,6,central midfield,16,18,0,0,0,,declined
+B Carmichael,5,6,left midfield,17,24,0,0,0,,declined
+C Dawson,5,6,right winger,17,15,0,0,0,,declined
+R Harrington,5,6,centre forward,15,32,0,0,0,,declined
+M Rowe,5,6,left back,17,29,0,0,0,,declined
+D Clark,5,6,right midfield,15,27,0,0,0,,declined
+C Goodwin,7,8,defensive midfield,17,23,0,0,0,,declined
+S Pilgrim,7,8,left back,15,22,0,0,0,,declined
+S Woodward,7,8,right back,17,25,0,0,0,,declined
+V Craig,7,8,left midfield,17,29,0,0,0,,declined
+E Cook-Jones,7,8,right midfield,15,15,0,0,0,,declined
+J Saddler,7,8,centre forward,16,35,0,0,0,,declined
+F Pitts,7,8,striker,16,16,0,0,0,,declined
+W Dawson,7,8,forward midfield,16,17,0,0,0,,declined
+D Wright,7,8,goalkeeper,17,16,0,0,0,,declined
+K Gurney,9,10,right winger,17,14,0,0,0,,declined
+C Freeman,9,10,goalkeeper,17,25,0,0,0,,declined
+N Wiggans,9,10,right back,17,12,0,0,0,,declined
+T Johnson,9,10,defensive midfield,15,19,0,0,0,,declined
+H Goodliffe,9,10,forward midfield,15,16,0,0,0,,declined
+K Bennett,9,10,left winger,16,23,0,0,0,,declined
+V Pulsen,9,10,striker,17,21,0,0,0,,declined
+T Pilgrim,9,10,sweeper,17,18,0,0,0,,declined
+E Calderbank,9,10,central midfield,17,22,0,0,0,,declined
+H Carrs,11,12,left back,17,26,0,0,0,,declined
+L Ivers,11,12,sweeper,17,24,0,0,0,,declined
+P Congerton,11,12,centre back,16,15,0,0,0,,declined
+P Whalley,11,12,defensive midfield,17,29,0,0,0,,declined
+F Goodwin,11,12,central midfield,17,17,0,0,0,,declined
+L Richard,11,12,left winger,15,17,0,0,0,,declined
+P Hogg,11,12,right winger,15,16,0,0,0,,declined
+E Young,11,12,left midfield,16,17,0,0,0,,declined
+S Lister,11,12,centre forward,15,19,0,0,0,,declined
+J Souch,13,14,forward midfield,17,25,0,0,0,,declined
+I Swayle,13,14,centre back,17,21,0,0,0,,declined
+I Congerton,13,14,left back,17,24,0,0,0,,declined
+F Rush,13,14,left midfield,15,17,0,0,0,,declined
+W Whalley,13,14,right midfield,16,20,0,0,0,,declined
+A Donaldson,13,14,right winger,17,37,0,0,0,,declined
+N Goldring,13,14,centre forward,15,13,0,0,0,,declined
+W Crossey,13,14,striker,17,27,0,0,0,,declined
+D Marriott,13,14,right back,16,26,0,0,0,,declined
+O Murphy,15,16,sweeper,17,16,0,0,0,,declined
+K Nichols,15,16,goalkeeper,17,12,0,0,0,,declined
+I Hynes,15,16,left back,16,16,0,0,0,,declined
+N Payne,15,16,right back,15,18,0,0,0,,declined
+E Wadstaff,15,16,right midfield,17,23,0,0,0,,declined
+V McFatter,15,16,forward midfield,17,25,0,0,0,,declined
+I Owen,15,16,striker,16,21,0,0,0,,declined
+K Gunn,15,16,defensive midfield,17,32,0,0,0,,declined
+G Frazar,15,16,left winger,16,21,0,0,0,,declined
+E Thomson,17,18,left midfield,16,13,0,0,0,,declined
+O Brockwell,17,18,goalkeeper,17,29,0,0,0,,declined
+M Fist,17,18,sweeper,15,19,0,0,0,,declined
+R Mills,17,18,defensive midfield,16,36,192,2,0,40,youth
+R Leigh,17,18,central midfield,16,10,0,0,0,,declined
+M Donovan,17,18,forward midfield,15,36,200,1,0,38,youth
+G Lawson,17,18,left winger,16,21,0,0,0,,declined
+P Curtis,17,18,right winger,17,22,0,0,0,,declined
+A Graystone,17,18,centre back,17,18,0,0,0,,declined
+J Terry,19,20,left back,16,27,0,0,0,,declined
+G Appaih,19,20,sweeper,17,14,0,0,0,,declined
+E Atkinson,19,20,centre back,15,17,0,0,0,,declined
+E Hainsworth,19,20,central midfield,17,12,0,0,0,,declined
+R Owen,19,20,right winger,16,9,0,0,0,,declined
+B Dixon,19,20,left midfield,17,21,0,0,0,,declined
+W Sakala,19,20,centre forward,16,18,0,0,0,,declined
+H Gorman,21,22,forward midfield,16,29,0,0,0,,declined
+G Cameron,21,22,left back,17,19,0,0,0,,declined
+S Isherwood,21,22,left midfield,16,9,0,0,0,,declined
+J Nash,21,22,right midfield,17,21,0,0,0,,declined
+N Bradley,21,22,centre forward,16,24,0,0,0,,declined
+K Barthorpe,21,22,striker,17,28,0,0,0,,declined
+G Cranston,21,22,right back,17,17,0,0,0,,declined
+F Sutcliffe,23,24,goalkeeper,17,23,0,0,0,,declined
+P Mark,23,24,right back,16,12,0,0,0,,declined
+J Ivers,23,24,forward midfield,15,21,0,0,0,,declined
+P Bennett,23,24,striker,17,14,0,0,0,,declined
+E Carrington,23,24,defensive midfield,16,35,0,0,0,,declined
+W Kirk,23,24,left winger,16,15,0,0,0,,declined
+O Wilson,25,26,left midfield,17,12,0,0,0,,declined
+M Dixon,25,26,sweeper,16,31,0,0,0,,declined
+J Greenhalgh,25,26,defensive midfield,15,16,0,0,0,,declined
+F Christian,25,26,central midfield,15,13,0,0,0,,declined
+B Graham,25,26,left winger,17,22,0,0,0,,declined
+M Nguyen,25,26,right winger,15,16,0,0,0,,declined
+O Garvey,25,26,centre back,16,17,0,0,0,,declined
+E Bailey,27,28,striker,17,29,0,0,0,,declined
+B Pashen,27,28,centre back,17,20,0,0,0,,declined
+B Mangan,27,28,left midfield,16,32,0,0,0,,declined
+S Merrick,27,28,right winger,15,15,0,0,0,,declined
+W McCluskey,27,28,centre forward,16,10,0,0,0,,declined
+B Boyd,27,28,left back,17,19,0,0,0,,declined
+I Parfitt,27,28,right midfield,16,23,0,0,0,,declined
+W Gee,29,30,defensive midfield,17,16,0,0,0,,declined
+E Myall,29,30,left back,17,14,0,0,0,,declined
+P Lockhart,29,30,right back,15,13,0,0,0,,declined
+A Prins,29,30,right midfield,15,27,0,0,0,,declined
+W Pilgrim,29,30,striker,15,18,0,0,0,,declined
+P Briggs,29,30,forward midfield,16,16,0,0,0,,declined
+O Adams,29,30,goalkeeper,17,15,0,0,0,,declined
+E Roukin,31,32,centre back,15,17,0,0,0,,declined
+F Curtis,31,32,goalkeeper,17,18,0,0,0,,declined
+F Nash,31,32,sweeper,16,21,0,0,0,,declined
+S Simmonds,31,32,defensive midfield,17,33,0,0,0,,declined
+P Wright,31,32,forward midfield,15,16,0,0,0,,declined
+G Marriott,31,32,left winger,15,12,0,0,0,,declined
+C Tierney,31,32,central midfield,16,31,0,0,0,,declined
+R Rowbotham,31,32,right winger,16,23,0,0,0,,declined
+G Wilson,33,34,sweeper,15,18,0,0,0,,declined
+T Carroll,33,34,centre back,17,22,0,0,0,,declined
+R Westlake,33,34,central midfield,17,25,0,0,0,,declined
+J Micciche,33,34,left midfield,17,12,0,0,0,,declined
+D Clubb,33,34,right winger,17,14,0,0,0,,declined
+G Sutcliffe,33,34,centre forward,16,11,0,0,0,,declined
+P Myers,33,34,left back,17,20,0,0,0,,declined
+K Harper,35,36,left back,17,28,0,0,0,,declined
+D Caig,35,36,left midfield,17,15,0,0,0,,declined
+E Poulton,35,36,right midfield,15,21,0,0,0,,declined
+D Micciche,35,36,centre forward,17,14,0,0,0,,declined
+S Powell,35,36,striker,16,17,0,0,0,,declined
+V Fist,35,36,right back,17,19,0,0,0,,declined
+N Street,35,36,forward midfield,17,6,0,0,0,,declined
+C Sheriff,37,38,goalkeeper,17,27,0,0,0,,declined
+V Lord,37,38,right back,16,15,0,0,0,,declined
+K Harris,37,38,defensive midfield,15,16,0,0,0,,declined
+A Fairclough,37,38,forward midfield,17,27,0,0,0,,declined
+H Popham,37,38,striker,17,17,0,0,0,,declined
+B Howard,37,38,left winger,16,20,0,0,0,,declined
+D Whalley,37,38,sweeper,16,26,0,0,0,,declined
+N Palfrey,39,40,sweeper,17,32,0,0,0,,declined
+J Chatfield,39,40,defensive midfield,17,14,0,0,0,,declined
+F Milson,39,40,central midfield,17,22,0,0,0,,declined
+J Benjamin,39,40,left winger,15,11,0,0,0,,declined
+G Kirk,39,40,right winger,16,26,0,0,0,,declined
+K Caig,39,40,centre back,16,25,0,0,0,,declined
+V De Sousa,39,40,left midfield,16,24,0,0,0,,declined
+J Barfoot,41,42,centre back,15,13,0,0,0,,declined
+O Coleman,41,42,left back,17,10,0,0,0,,declined
+O Blacow,41,42,left midfield,17,12,0,0,0,,declined
+V Bessel,41,42,right winger,17,16,0,0,0,,declined
+H Osmand,41,42,centre forward,15,16,0,0,0,,declined
+V Lister,41,42,right midfield,15,20,0,0,0,,declined
+C Woodhall,41,42,striker,16,11,0,0,0,,declined
+N Crocker,43,44,left back,17,29,0,0,0,,declined
+M Nash,43,44,right back,17,20,0,0,0,,declined
+A Wallace,43,44,right midfield,16,27,0,0,0,,declined
+I Cordner,43,44,forward midfield,17,16,0,0,0,,declined
+S Benjamin,43,44,striker,17,22,0,0,0,,declined
+B Banthorpe,43,44,goalkeeper,17,16,0,0,0,,declined
+S Chatfield,43,44,defensive midfield,16,22,0,0,0,,declined
+S Nash,45,46,goalkeeper,17,29,0,0,0,,declined
+P Leigh,45,46,sweeper,17,9,0,0,0,,declined
+H Clark,45,46,defensive midfield,16,16,0,0,0,,declined
+W Freeman,45,46,forward midfield,16,19,0,0,0,,declined
+K Grasso,45,46,left winger,17,15,0,0,0,,declined
+A Prokas,45,46,central midfield,16,19,0,0,0,,declined
+N John,45,46,right winger,15,14,0,0,0,,declined
+W McNeil,47,48,sweeper,17,16,0,0,0,,declined
+P Murphy,47,48,centre back,17,29,0,0,0,,declined
+V Proctor,47,48,central midfield,16,32,0,0,0,,declined
+F Chenoweth,47,48,left midfield,15,19,0,0,0,,declined
+J Fleming,47,48,right winger,16,20,0,0,0,,declined
+V Barnes,47,48,centre forward,17,19,0,0,0,,declined
+P Carmichael,47,48,left back,17,19,0,0,0,,declined
+D Coleman,49,50,left back,17,13,0,0,0,,declined
+O Burns,49,50,left midfield,17,35,0,0,0,,declined
+V De Sousa,49,50,right midfield,17,14,0,0,0,,declined
+S Dampeir,49,50,centre forward,17,27,0,0,0,,declined
+D Dunkley,49,50,striker,16,9,0,0,0,,declined
+T Palmer,49,50,right back,17,16,0,0,0,,declined
+L Cranmar,49,50,forward midfield,15,7,0,0,0,,declined
+E Ouslem,51,52,goalkeeper,17,12,0,0,0,,declined
+K Barnes,51,52,right back,15,16,0,0,0,,declined
+J Woodhall,51,52,defensive midfield,16,26,0,0,0,,declined
+R Parry,51,52,forward midfield,16,23,0,0,0,,declined
+L Lynch,51,52,striker,15,13,0,0,0,,declined
+F Fitton,51,52,left winger,17,28,0,0,0,,declined
+I Eastland,51,52,sweeper,15,14,0,0,0,,declined
+B Morton,53,54,sweeper,16,15,0,0,0,,declined
+J Houghton,53,54,defensive midfield,16,10,0,0,0,,declined
+J Godfrey,53,54,central midfield,15,25,0,0,0,,declined
+T Myall,53,54,left winger,15,29,0,0,0,,declined
+S Rowbotham,53,54,right winger,15,16,0,0,0,,declined
+E Appaih,53,54,centre back,15,29,0,0,0,,declined
+B Osmand,53,54,left midfield,17,17,0,0,0,,declined

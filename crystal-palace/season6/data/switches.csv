@@ -1,0 +1,66 @@
+week,left,row,prior,after,next_view
+1,45,3,short passes,long passes,long passes
+1,18,5,half pitch,full pitch,unknown
+2,63,3,long passes,short passes,short passes
+2,18,5,half pitch,full pitch,full pitch
+3,45,3,long passes,short passes,short passes
+3,18,5,half pitch,full pitch,full pitch
+3,4,1,push forward,stay back,unknown
+4,45,3,long passes,short passes,short passes
+4,22,1,push forward,stay back,stay back
+5,50,3,short passes,long passes,long passes
+5,18,5,half pitch,full pitch,full pitch
+6,45,3,short passes,long passes,long passes
+6,18,5,half pitch,full pitch,unknown
+7,45,3,long passes,short passes,short passes
+7,19,5,half pitch,full pitch,full pitch
+8,45,3,long passes,short passes,short passes
+8,18,1,push forward,stay back,stay back
+9,54,3,short passes,long passes,long passes
+11,45,3,long passes,short passes,short passes
+11,18,5,half pitch,full pitch,unknown
+13,45,3,short passes,long passes,long passes
+13,18,5,half pitch,full pitch,full pitch
+14,18,1,push forward,stay back,unknown
+15,18,1,push forward,stay back,stay back
+16,50,3,short passes,long passes,long passes
+16,21,5,half pitch,full pitch,full pitch
+17,45,3,long passes,short passes,short passes
+17,18,5,half pitch,full pitch,full pitch
+18,24,1,push forward,stay back,stay back
+19,64,3,short passes,long passes,long passes
+19,18,5,half pitch,full pitch,unknown
+20,45,3,short passes,long passes,long passes
+21,58,3,short passes,long passes,long passes
+21,18,5,half pitch,full pitch,unknown
+24,45,3,short passes,long passes,long passes
+25,45,3,short passes,long passes,long passes
+26,20,3,long passes,short passes,short passes
+28,53,3,short passes,long passes,long passes
+29,18,3,long passes,short passes,short passes
+29,18,5,half pitch,full pitch,full pitch
+30,24,1,push forward,stay back,stay back
+30,18,7,offside trap,play safe,unknown
+32,45,3,short passes,long passes,long passes
+34,45,3,short passes,long passes,long passes
+35,45,3,short passes,long passes,long passes
+36,45,3,long passes,short passes,short passes
+38,45,3,short passes,long passes,long passes
+40,66,3,long passes,short passes,short passes
+42,45,3,short passes,long passes,long passes
+42,37,5,half pitch,full pitch,full pitch
+44,45,3,short passes,long passes,long passes
+44,45,5,half pitch,full pitch,full pitch
+45,56,3,short passes,long passes,long passes
+47,45,3,long passes,short passes,short passes
+47,18,1,push forward,stay back,stay back
+49,18,1,push forward,stay back,stay back
+50,45,3,short passes,long passes,long passes
+50,18,5,half pitch,full pitch,unknown
+52,18,3,short passes,long passes,long passes
+52,18,5,half pitch,full pitch,full pitch
+54,45,3,long passes,short passes,short passes
+55,49,3,short passes,long passes,long passes
+55,49,5,half pitch,full pitch,full pitch
+56,45,3,short passes,long passes,long passes
+56,45,5,half pitch,full pitch,full pitch
