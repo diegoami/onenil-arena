@@ -1,0 +1,38 @@
+week,competition,opponent,pool,changes,out_eligible,out_other,starters,entered
+5,League match #1,Liverpool,29,,,,C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher | S Reece,V Robert
+6,League match #2,Wimbledon,29,0,,,C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher | S Reece,
+7,League match #3,Nottingham F,29,1,C Weller,,C Armstrong | C Fletcher | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher | S Reece,
+8,League Cup R#1,Bournemouth,29,1,C Fletcher,,C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher | S Reece,
+9,League match #4,Arsenal,29,0,,,C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher | S Reece,
+11,League match #5,Newcastle Utd,28,1,,S Reece,C Armstrong | C Fletcher | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher,
+13,League match #6,Southampton,27,1,C Fletcher,,C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher | S Reece,V Robert
+14,League Cup R#2,W.B.A,27,0,,,C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher | S Reece,
+15,League match #7,Sheffield Wed,27,0,,,C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher | S Reece,C Callaway
+16,League match #8,Q.P.R,27,0,,,C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher | S Reece,
+17,League match #9,Manchester Utd,26,2,P Townsley,C Weller,C Armstrong | C Fletcher | D Gordon | D Patterson | J O'Neill | J Salako | M Kanerva | N Martyn | R Newman | R Pitcher | S Reece,
+18,League Cup R#3,Derby County,26,2,C Fletcher | D Patterson,,B Mullen | C Armstrong | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher | S Reece,D Patterson
+19,League match #10,Blackburn R,28,1,B Mullen,,C Armstrong | C Fletcher | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher | S Reece,
+21,League match #11,Tottenham H,29,1,C Fletcher,,C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher | S Reece,V Robert
+23,FA Cup R#1,Notts County,30,0,,,C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher | S Reece,
+24,League match #12,Leeds Utd,30,0,,,C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher | S Reece,
+25,League Cup QF,Liverpool,30,0,,,C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher | S Reece,P O'Driscoll
+26,League match #13,West Ham Utd,30,0,,,C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher | S Reece,
+28,League match #14,Chelsea,29,0,,,C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher | S Reece,B Mullen
+29,FA Cup R#2,Portsmouth,29,0,,,C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher | S Reece,
+30,League match #15,Everton,29,0,,,C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher | S Reece,
+32,League match #16,Liverpool,29,0,,,C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher | S Reece,B Mullen
+34,League match #17,Wimbledon,30,1,S Reece,,A Forrai | C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher,
+35,FA Cup R#3,Wimbledon,29,1,,J O'Neill,A Forrai | C Armstrong | C Weller | D Gordon | J Salako | M Kanerva | N Martyn | P Townsley | R Mills | R Newman | R Pitcher,
+36,League match #18,Nottingham F,29,0,,,A Forrai | C Armstrong | C Weller | D Gordon | J Salako | M Kanerva | N Martyn | P Townsley | R Mills | R Newman | R Pitcher,P O'Driscoll
+38,League match #19,Arsenal,30,1,R Mills,,A Forrai | C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher,
+40,League match #20,Newcastle Utd,30,0,,,A Forrai | C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher,P O'Driscoll
+42,League match #21,Southampton,30,0,,,A Forrai | C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher,
+44,League match #22,Sheffield Wed,29,1,,C Armstrong,A Forrai | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher | T Bussell,
+45,League match #23,Q.P.R,30,1,T Bussell,,A Forrai | C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher,P O'Driscoll
+47,League match #24,Manchester Utd,30,0,,,A Forrai | C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher,
+49,League match #25,Blackburn R,30,0,,,A Forrai | C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher,
+50,League match #26,Tottenham H,30,0,,,A Forrai | C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher,
+52,League match #27,Leeds Utd,30,0,,,A Forrai | C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher,
+54,League match #28,West Ham Utd,30,0,,,A Forrai | C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher,P O'Driscoll
+55,League match #29,Chelsea,30,0,,,A Forrai | C Armstrong | C Weller | D Gordon | J O'Neill | J Salako | M Kanerva | N Martyn | P Townsley | R Newman | R Pitcher,P O'Driscoll
+56,League match #30,Everton,30,2,C Weller | R Newman,,A Forrai | A Pick | C Armstrong | D Gordon | J O'Neill | J Salako | M Donovan | M Kanerva | N Martyn | P Townsley | R Pitcher,
