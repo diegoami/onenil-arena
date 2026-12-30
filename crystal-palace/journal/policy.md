@@ -22,7 +22,7 @@ Against stand ground test quick release with a longer option from a good passer.
 
 ### Season seven · Division One, 2000/01
 
-[Rotation and implementation audit](../tactics/rotation/README.md). The following is a plan. The archived season six runner still uses the original intake shortlist and XI selection. Before kickoff compare each starter’s consecutive starts, condition and matchup with a named deputy. Record why a fit alternative stays out, move unused under-18s to B where possible and check actual entries after the game. Review changes forced by absence separately from choices among eligible players.
+[Rotation and implementation audit](../tactics/rotation/README.md). Use the [verified season seven runner](../season7/README.md) for the new intake, selection and sweeper rules. The season six runner is archived. Before kickoff compare each starter’s consecutive starts, condition and matchup with a named deputy. Record why a fit alternative stays out, move unused under-18s to B where possible and check actual entries after the game. Review changes forced by absence separately from choices among eligible players.
 
 Start from the verified Derry City home friendly. Palace have £563,366. Reserve £71,500 for Newman and £13,500 for Pick until the first statement confirms the charges. With a provisional £240,000 operating buffer that leaves £238,366 before new commitments. Recompute eight weeks of actual costs at the first opportunity. The 32 names include Baker, Barrett, Sine and Whitehead listed at zero weeks. Account for all four until they actually leave.
 

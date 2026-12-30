@@ -1,5 +1,7 @@
 # One-Nil Arena
 
+[**Crystal Palace · Season seven manager and five desktop checks**](crystal-palace/season7/README.md) · [Rotation audit](crystal-palace/tactics/rotation/README.md)
+
 [**Crystal Palace · 2000/01 free sweeper rehearsal**](crystal-palace/tactics/sweeper/README.md) · [Current manager plan](crystal-palace/journal/policy.md)
 
 [**Crystal Palace · 1999/00 · Premier League**](crystal-palace/season6/README.md) · [Tactical findings](crystal-palace/season6/tactics.md) · [Transfer book](crystal-palace/season6/club.md) · [Rebuild plan](crystal-palace/season6/policy.md)
