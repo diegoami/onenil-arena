@@ -1,0 +1,59 @@
+week,competition,opponent,venue,shape,half,result,rank,points,funds,report
+1,Friendly #1,Cas. Salzburg,away,4-4-2,0–1,1–1,4,0,393271,01.md
+2,Friendly #2,Widzew,home,4-4-2,1–1,3–3,4,0,390947,02.md
+3,Friendly #3,Ujpest,home,4-4-2,0–0,0–2,4,0,388875,03.md
+4,Friendly #4,Aarau,away,4-4-2,0–1,0–1,4,0,385381,04.md
+5,League match #1,Southend Utd,away,4-4-2,0–2,2–2,7,1,318330,05.md
+6,League match #2,Derby County,home,4-4-2,1–1,2–1,3,3,365122,06.md
+7,League match #3,Ipswich Town,away,4-4-2,3–0,5–0,1,5,366101,07.md
+8,League Cup R#1,Wrexham,home,4-4-2,4–0,5–1,1,5,422064,08.md
+9,League match #4,Wolves,home,4-4-2,2–2,2–2,1,6,850153,09.md
+10,No match,,,,,,1,6,820139,10.md
+11,League match #5,Coventry City,away,4-4-2,1–1,1–1,1,7,403502,11.md
+12,No match,,,,,,1,7,420888,12.md
+13,League match #6,Middlesbro,home,4-4-2,0–1,2–1,1,9,354953,13.md
+14,League Cup R#2,Coventry City,away,4-4-2,0–1,0–1,1,9,385236,14.md
+15,League match #7,West Ham Utd,away,4-4-2,2–3,3–3,2,10,384302,15.md
+16,League match #8,Watford,home,4-4-2,3–1,3–1,2,12,389648,16.md
+17,League match #9,Reading,away,4-4-2,1–0,1–1,2,13,378132,17.md
+18,Friendly,Ujpest,away,4-4-2,1–2,1–2,2,13,818494,18.md
+19,League match #10,Millwall,home,4-4-2,2–0,3–0,1,15,383515,19.md
+20,Friendly,Ujpest,home,4-4-2,0–1,0–3,1,15,383973,20.md
+21,League match #11,Barnsley,away,4-4-2,0–1,0–2,1,15,375830,21.md
+22,No match,,,,,,1,15,345678,22.md
+23,FA Cup R#1,Charlton Ath,home,4-4-2,1–0,3–0,1,15,417525,23.md
+24,League match #12,Norwich City,away,4-4-2,0–0,0–0,1,16,469472,24.md
+25,Friendly,Coventry City,home,4-4-2,0–2,2–2,1,16,467686,25.md
+26,League match #13,Everton,home,4-4-2,3–0,4–0,1,18,476545,26.md
+27,No match,,,,,,1,18,446457,27.md
+28,League match #14,Stoke City,away,4-4-2,2–0,3–1,1,20,451304,28.md
+29,FA Cup R#2,Chelsea,home,4-4-2,2–1,2–1,1,20,523034,29.md
+30,League match #15,Aston Villa,home,4-4-2,2–0,3–1,1,22,578769,30.md
+31,No match,,,,,,1,22,548497,31.md
+32,League match #16,Southend Utd,home,4-4-2,5–0,6–0,1,24,555590,32.md
+33,No match,,,,,,1,24,525238,33.md
+34,League match #17,Derby County,away,4-4-2,2–0,3–1,1,26,512037,34.md
+35,FA Cup R#3,Aston Villa,home,4-4-2,1–1,3–1,1,26,583685,35.md
+36,League match #18,Ipswich Town,home,4-4-2,1–2,1–2,1,26,643444,36.md
+37,No match,,,,,,1,26,613060,37.md
+38,League match #19,Wolves,away,4-4-2,1–1,2–1,1,28,612037,38.md
+39,No match,,,,,,1,28,581637,39.md
+40,League match #20,Coventry City,home,4-4-2,2–0,2–1,1,30,589238,40.md
+41,FA Cup QF,Southampton,home,4-4-2,0–0,0–1,1,30,624923,41.md
+42,League match #21,Middlesbro,away,4-4-2,1–1,1–1,1,31,684786,42.md
+43,No match,,,,,,1,31,654394,43.md
+44,League match #22,West Ham Utd,home,4-4-2,1–1,2–1,1,33,662043,44.md
+45,League match #23,Watford,away,4-4-2,2–1,3–1,1,35,643452,45.md
+46,No match,,,,,,1,35,613148,46.md
+47,League match #24,Reading,home,4-4-2,1–1,2–1,1,37,552287,47.md
+48,No match,,,,,,1,37,569965,48.md
+49,League match #25,Millwall,away,4-4-2,0–0,2–0,1,39,553228,49.md
+50,League match #26,Barnsley,home,4-4-2,1–1,2–1,1,41,560873,50.md
+51,No match,,,,,,1,41,530607,51.md
+52,League match #27,Norwich City,home,4-4-2,1–0,2–0,1,43,538256,52.md
+53,No match,,,,,,1,43,507854,53.md
+54,League match #28,Everton,away,4-4-2,0–1,1–1,1,44,588291,54.md
+55,League match #29,Stoke City,home,4-4-2,1–2,1–2,1,44,600128,55.md
+56,League match #30,Aston Villa,away,4-4-2,1–0,1–0,1,46,630605,56.md
+57,No match,,,,,,1,46,574311,57.md
+58,No match,,,,,,13,0,594017,58.md

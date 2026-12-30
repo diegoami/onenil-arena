@@ -1,0 +1,94 @@
+index,player,age,role,value,wage,rating,club
+0,R Fowler,20,striker,600000,1200,fine,Liverpool
+1,J Toshack,19,centre forward,595000,1190,average,Wimbledon
+2,N Shipperley,21,centre forward,560000,1120,average,Southampton
+3,P Bracewell,20,striker,550000,1100,fine,Manchester Utd
+4,D Caskey,21,centre forward,540000,1080,good,Tottenham H
+5,K Gallen,20,right winger,515000,1030,fine,Q.P.R
+6,D Dichio,21,striker,605000,1210,very good,Q.P.R
+7,K Head,19,striker,540000,1080,good,Q.P.R
+8,J Joachim,21,striker,390000,780,not bad,Leicester City
+9,J Hartson,20,centre forward,515000,1030,average,Arsenal
+10,F De Freitas,23,centre forward,390000,780,fine,Bolton W
+11,B Horsefield,19,striker,595000,1190,average,Newcastle Utd
+12,F Rashleigh,21,striker,600000,1200,good,Manchester City
+13,A Mike,22,striker,550000,1080,fine,Manchester City
+14,S Hildersley,20,centre forward,590000,1180,average,Sheffield Wed
+15,V Lange,21,centre forward,195000,390,ok,Reading
+16,C Weller,20,striker,320000,640,fine,West Ham Utd
+17,F Moran,22,striker,350000,700,average,Wolves
+18,T Johnson,23,striker,625000,1210,average,Aston Villa
+19,D Amokachi,23,centre forward,500000,1000,fine,Everton
+20,N Whelan,21,centre forward,605000,1200,average,Everton
+21,A Liddell,22,striker,245000,480,not bad,Barnsley
+22,W Mitchell,20,striker,340000,680,ok,Ipswich Town
+23,A Pearce,19,striker,178000,356,fair,Southend Utd
+24,M Sheron,23,centre forward,535000,1020,average,Norwich City
+25,D Eadie,20,centre forward,300000,600,ok,Norwich City
+26,E Pringle,21,centre forward,275000,550,fine,Middlesbro
+27,P Ndlovu,22,striker,505000,980,not bad,Coventry City
+28,P Beadle,23,striker,320000,620,fine,Watford
+29,K Phillips,22,striker,245000,480,not bad,Watford
+30,H Nowicki,20,centre forward,187000,374,ok,Millwall
+31,D Wrack,19,striker,190000,380,ok,Derby County
+32,M Stallard,21,centre forward,190000,380,ok,Derby County
+33,H Davis,20,centre forward,168000,396,ok,Port Vale
+34,M Carruthers,23,centre forward,270000,700,fine,Charlton Ath
+35,N Blake,23,right winger,172000,388,not bad,Sheffield Utd
+36,P Bernard,23,striker,190000,500,not bad,Oldham Ath
+37,E Glieder,22,centre forward,520000,1030,fine,Cas. Salzburg
+38,R Hasenhuttl,23,centre forward,520000,1030,fine,Cas. Salzburg
+39,A Wetl,21,centre forward,240000,460,not bad,Sturm Graz
+40,P Hatz,20,striker,510000,1020,good,Rapid Vienna
+41,M Sliwowski,22,striker,390000,780,ok,Rapid Vienna
+42,T V Ankeren,21,centre forward,730000,1460,very good,Eendracht Aalst
+43,K Renier,19,centre forward,560000,1120,average,Standard Liege
+44,G Borisov,22,centre forward,715000,1400,good,Lokomotiv Sofia
+45,V Lokvenic,21,centre forward,610000,1200,good,Sparta Prague
+46,W Bacek,20,centre forward,460000,920,fine,Sparta Prague
+47,J Kostelnik,21,striker,600000,1200,average,Sparta Prague
+48,K Kakas,21,striker,575000,1150,good,Slo. Bratislava
+49,N Siegl,20,right winger,520000,1040,average,Kosice
+50,R Hogen,23,striker,460000,900,not bad,Slavia Prague
+51,V Daugaard,21,striker,190000,380,not bad,Aalborg
+52,U Pedersen,23,striker,250000,490,ok,Odense
+53,B Irwin,23,striker,240000,440,ok,Dundalk
+54,N Gronholm,22,centre forward,195000,388,not bad,MyPa
+55,M Rajamaki,23,striker,195000,388,not bad,MyPa
+56,J Kolkka,21,striker,168000,336,fair,MyPa
+57,I Lius,23,centre forward,300000,600,average,HJK Helsinki
+58,J Vanhala,23,centre forward,320000,600,not bad,HJK Helsinki
+59,W Yotsas,19,striker,280000,560,average,PAOK Salonika
+60,A Alexoudis,23,striker,510000,1010,average,Panathinaikos
+61,G Egressy,20,centre forward,575000,1150,average,Ujpest
+62,F Orosz,23,centre forward,605000,1190,good,Honved Kispest
+63,K Kovacs,22,striker,515000,1020,not bad,Honved Kispest
+64,K Cristensen,21,striker,520000,1030,average,Ferencvaros
+65,Z Nagy,23,centre forward,515000,1030,average,Ferencvaros
+66,G Kopunovic,23,striker,515000,1030,fine,Ferencvaros
+67,B Petursson,23,striker,180000,356,fair,IA Akranes
+68,C Bellucci,20,striker,715000,1430,very good,Sampdoria
+69,L Gullit,19,striker,625000,1250,fine,Sampdoria
+70,S Schneider,23,striker,185000,370,fair,Grevenmacher
+71,C Morgan,23,striker,175000,350,not bad,Crusaders
+72,L McKeown,21,centre forward,155000,310,poor,Crusaders
+73,T Derksen,19,centre forward,675000,1350,very good,Feyenoord
+74,O Hjelde,23,striker,172000,344,fair,Rosenborg
+75,A Sandsto,22,centre forward,160000,320,poor,Lillestrom
+76,M Mieciel,22,centre forward,560000,1080,good,Legia Warsaw
+77,J Podbrozny,22,striker,540000,1080,fine,Legia Warsaw
+78,S Majak,23,striker,700000,1300,very good,Zaglebie Lubin
+79,R Jasinski,21,striker,535000,1070,fine,Zaglebie Lubin
+80,L Rosu,21,centre forward,595000,1180,average,Steau Bucharest
+81,F McAllister,21,striker,605000,1210,good,Motherwell
+82,S Robertson,19,striker,300000,600,not bad,Motherwell
+83,D Linde,20,striker,520000,1040,fine,Sevilla
+84,J Knutsson,22,centre forward,625000,1250,good,Malmo
+85,P Gallo,21,centre forward,340000,680,ok,Malmo
+86,M Jonsson,23,striker,450000,900,not bad,Orebro
+87,F Sinval,22,striker,500000,980,fine,Lugano
+88,T Kuffer,21,centre forward,200000,400,ok,Lugano
+89,E Ratinho,22,striker,415000,830,fine,Aarau
+90,R Willems,21,centre forward,310000,600,not bad,Grasshoppers
+91,N Subiat,21,striker,400000,800,not bad,Grasshoppers
+92,T Metin,22,centre forward,590000,1150,good,Besiktas

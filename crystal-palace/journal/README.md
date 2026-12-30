@@ -1,5 +1,7 @@
 # Crystal Palace  /  One-Nil 1994–95
 
+[Continue to 1995/96](../season2/README.md) · The original downloads preserve the first-season plan. The [live policy](policy.md) includes the second-season findings.
+
 [Download offline HTML](https://github.com/diegoami/onenil-arena/raw/refs/heads/main/crystal-palace/Palace.html) · [Evidence ZIP](https://github.com/diegoami/onenil-arena/raw/refs/heads/main/crystal-palace/Palace.zip) · [Club notebook](club.md) · [Method and limits](method.md) · [Manager policy](policy.md) · [Summary](summary.md)
 
 ## Coverage matrix

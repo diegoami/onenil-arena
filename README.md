@@ -1,5 +1,15 @@
 # One-Nil Arena
 
+[Crystal Palace · 1995/96 illustrated season](crystal-palace/season2/README.md) · [Youth development and transfer policy](crystal-palace/season2/policy.md) · [Recruitment and cash](crystal-palace/season2/club.md)
+
+Division One champions · 46 points · 43 fixtures · 110 trials · 34 players after promotion
+
+![Champions](crystal-palace/season2/shots/57-final.png)
+
+[Offline HTML](https://github.com/diegoami/onenil-arena/raw/refs/heads/main/crystal-palace/Palace-1995-96.html) · [Evidence ZIP](https://github.com/diegoami/onenil-arena/raw/refs/heads/main/crystal-palace/Palace-1995-96.zip)
+
+## First season
+
 [Crystal Palace · 1994/95 illustrated season](crystal-palace/journal/README.md) · [Manager policy](crystal-palace/journal/policy.md)
 
 58 weeks · 42 Palace fixtures · fourth in Division One

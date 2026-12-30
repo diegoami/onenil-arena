@@ -1,0 +1,14 @@
+window,status,decision and verification,screens
+Players / H,used,Select position and duration. Compare ages and role bars before offers. Check B for new arrivals.,01-hire 01-positions 01-B
+Trial expiry,used,Pay or decline. Check payroll and next list.,02-signed-Jackson 03-B
+Transfer market,used,Domestic and foreign lists. Refused bids then fee and terms. Check statement.,01-market 01-target 01-Statement
+Use scout,used,Both nationalities. Search forwards then wide players. Approach fallback after refusal.,09-filters 09-found 11-Weller 19-filters
+Expiry / offer,used,Decline extensions. Accept yes or no bids. Check cash one advance later.,08-offer 09-Statement 17-offer 18-Statement
+Team and interval,used,Try youths with seniors. Verify replacement on screen.,05-team 05-sub 05-Result
+Injury and position,partial,Cover Pitcher. Right back change unconfirmed. Verify next selection.,13-team 14-team
+Dismissal and extra time,used,Rebuild the four in midfield. Settings persisted into W36.,35-Newman 35-ten 35-tactics 36-desk
+Blank weeks,used,Review table and cash. No Palace appearance.,53-table 53-Statement
+Staff and ground,held,No change. Charges continue on quiet dates.,10-Statement
+Title and promotion,used,Check points and promotion after run-in.,55-title 57-final 58-Promoted
+Senior terms,used,Two promoted and two declined. Verify both lists.,58-terms-Sine 58-squad 58-reserves
+Archive and save,used,Keep season record. Reload and compare save bytes.,58-archive 58-roll 58-reload
