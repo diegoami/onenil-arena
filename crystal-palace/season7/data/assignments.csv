@@ -1,0 +1,474 @@
+week,role,name,mark,personal,instructions
+1,GK,N Martyn,Free,False,come out of box P / keep the ball / throw the ball / avoid injury
+1,SW,P Townsley,Free,False,stay back       P / keep the ball / short passes / avoid injury    P
+1,CB,M Kanerva,G Smyth (ST),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+1,CB,C Callaway,L Coyle (ST),True,stay back       P / pass quickly    P / short passes / avoid injury
+1,LB,J Vincent,K McKeever (RM),True,stay back       P / keep the ball / short passes / avoid injury
+1,RB,K Mulville,P Carlyle (LM),True,stay back       P / keep the ball / short passes / avoid injury    P
+1,DM,R Mills,J McCourt (CF),True,push forward / keep the ball / short passes / avoid injury    P
+1,CM,A Pick,R McGuiness (FM),True,push forward / keep the ball / short passes / avoid injury
+1,LM,A Forrai,H Szatmari (RB),True,push forward / keep the ball / short passes / avoid injury
+1,RM,C Fletcher,P McLoughlin (LB),True,push forward / keep the ball / short passes / avoid injury    P
+1,CF,C Armstrong,Protect zone,True,push forward / keep the ball / short passes / avoid injury
+2,GK,A Patterson,Free,False,come out of box P / keep the ball / throw the ball / avoid injury
+2,SW,P Townsley,Free,False,stay back       P / keep the ball / short passes / avoid injury    P
+2,CB,M Kanerva,P Belsvik (ST),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+2,CB,C Callaway,V Daugaard (ST),True,stay back       P / pass quickly    P / short passes / avoid injury
+2,LB,J Vincent,S Thorst (RM),True,stay back       P / keep the ball / short passes / avoid injury
+2,RB,K Mulville,C Facius (LM),True,stay back       P / keep the ball / short passes / avoid injury    P
+2,DM,J O'Neill,M Strudal (FM),True,stay back       P / keep the ball / short passes / avoid injury    P
+2,CM,A Pick,H Rasmussen (DM),True,push forward / keep the ball / short passes / avoid injury
+2,LM,S Reece,C Hansen (RB),True,push forward / keep the ball / short passes / avoid injury
+2,RM,C Fletcher,L Thomsen (LB),True,push forward / keep the ball / short passes / avoid injury    P
+2,CF,T Bussell,Protect zone,True,push forward / keep the ball / short passes / avoid injury    P
+3,GK,N Martyn,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+3,SW,P Townsley,Free,False,stay back       P / pass quickly / long passes / avoid injury    P
+3,CB,M Kanerva,E Hunter (ST),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+3,CB,C Callaway,P Leighton (ST),True,stay back       P / pass quickly    P / long passes / avoid injury
+3,LB,J Vincent,B McLaughlin (FM),True,stay back       P / pass quickly / long passes / avoid injury
+3,RB,K Mulville,S Gray (DM),True,stay back       P / pass quickly / long passes / avoid injury    P
+3,DM,R Mills,P Byrne (CM),True,stay back       P / pass quickly / long passes / avoid injury    P
+3,LM,A Forrai,B O'Neill (RM),True,push forward / pass quickly / long passes / avoid injury
+3,RM,C Fletcher,I McKinnon (LM),True,push forward / pass quickly / long passes / avoid injury    P
+3,CF,C Armstrong,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+3,ST,C Weller,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+4,GK,A Patterson,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+4,SW,C Callaway,Free,False,stay back       P / pass quickly    P / long passes / avoid injury
+4,CB,M Kanerva,R Hogen (ST),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+4,CB,P Townsley,I Knoflicek (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+4,LB,J Vincent,J Vavra (RM),True,stay back       P / pass quickly / long passes / avoid injury
+4,RB,K Mulville,M Penicka (LM),True,stay back       P / pass quickly / long passes / avoid injury    P
+4,DM,J O'Neill,D Smejkal (DM),True,stay back       P / pass quickly / long passes / avoid injury    P
+4,LM,S Reece,K Chvila (RB),True,push forward / pass quickly / long passes / avoid injury
+4,RM,C Fletcher,K Jarolim (LB),True,push forward / pass quickly / long passes / avoid injury    P
+4,CF,T Bussell,Protect zone,True,push forward / pass quickly / long passes / avoid injury    P
+4,ST,C Weller,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+5,GK,N Martyn,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+5,SW,C Callaway,Free,False,stay back       P / pass quickly    P / long passes / avoid injury
+5,CB,M Kanerva,H Mason (ST),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+5,CB,P Townsley,N Fisher (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+5,LB,J Vincent,D Smith (RM),True,stay back       P / pass quickly / long passes / avoid injury
+5,RB,R Pitcher,J McAteer (LM),True,stay back       P / pass quickly / long passes / avoid injury    P
+5,DM,J O'Neill,E Blair (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+5,CM,A Pick,N Crouch (DM),True,push forward / pass quickly / long passes / avoid injury
+5,LM,A Forrai,A Thompson (RB),True,push forward / pass quickly / long passes / avoid injury
+5,RM,K Mulville,N Cox (LB),True,stay back       P / pass quickly / long passes / avoid injury    P
+5,CF,V Robert,Protect zone,True,push forward / pass quickly / long passes / avoid injury    P
+6,GK,S Coyne,Free,False,come out of box P / keep the ball / throw the ball / avoid injury
+6,SW,C Callaway,Free,False,stay back       P / pass quickly    P / short passes / avoid injury
+6,CB,M Kanerva,A Ward (CF),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+6,CB,P Townsley,D Sutch (DM),True,stay back       P / keep the ball / short passes / avoid injury    P
+6,LB,J Vincent,E Bodin (RW),True,stay back       P / keep the ball / short passes / avoid injury
+6,RB,R Pitcher,J Wright (LM),True,stay back       P / keep the ball / short passes / avoid injury    P
+6,DM,J O'Neill,G Goodstein (FM),True,stay back       P / keep the ball / short passes / avoid injury    P
+6,LM,A Forrai,E Hayter (RB),True,push forward / keep the ball / short passes / avoid injury
+6,RM,K Mulville,L Farry (LB),True,stay back       P / keep the ball / short passes / avoid injury    P
+6,CF,C Armstrong,Protect zone,True,push forward / keep the ball / short passes / avoid injury
+6,ST,P O'Driscoll,Protect zone,True,push forward / keep the ball / short passes / avoid injury    P
+7,GK,N Martyn,Free,False,come out of box P / keep the ball / throw the ball / avoid injury
+7,SW,C Callaway,Free,False,stay back       P / pass quickly    P / short passes / avoid injury
+7,CB,M Kanerva,S Gridelet (CF),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+7,CB,P Townsley,S Osborn (FM),True,stay back       P / keep the ball / short passes / avoid injury    P
+7,LB,J Vincent,S Taylor (RW),True,stay back       P / keep the ball / short passes / avoid injury
+7,RB,R Pitcher,I Houghton (LW),True,stay back       P / keep the ball / short passes / avoid injury    P
+7,DM,J O'Neill,W Beesley (CM),True,stay back       P / keep the ball / short passes / avoid injury    P
+7,CM,C Fletcher,K Darton (DM),True,push forward / keep the ball / short passes / avoid injury    P
+7,LM,A Forrai,A Spink (RB),True,push forward / keep the ball / short passes / avoid injury
+7,RM,K Mulville,J Hopkins (LB),True,stay back       P / keep the ball / short passes / avoid injury    P
+7,CF,C Armstrong,Protect zone,True,push forward / keep the ball / short passes / avoid injury
+8,GK,N Martyn,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+8,SW,C Callaway,Free,False,stay back       P / pass quickly    P / long passes / avoid injury
+8,CB,M Kanerva,R Matthews (ST),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+8,CB,P Townsley,G Tinline (DM),True,stay back       P / pass quickly / long passes / avoid injury    P
+8,LB,J Vincent,L Nevin (FM),True,stay back       P / pass quickly / long passes / avoid injury
+8,RB,R Pitcher,S Oakes (CM),True,stay back       P / pass quickly / long passes / avoid injury    P
+8,DM,R Mills,H Johnson (CM),True,stay back       P / pass quickly / long passes / avoid injury    P
+8,LM,A Forrai,C Hughes (RB),True,push forward / pass quickly / long passes / avoid injury
+8,RM,K Mulville,D O'Brien (LB),True,stay back       P / pass quickly / long passes / avoid injury    P
+8,CF,C Armstrong,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+8,ST,C Weller,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+9,GK,N Martyn,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+9,SW,C Callaway,Free,False,stay back       P / pass quickly    P / long passes / avoid injury
+9,CB,M Kanerva,G Jones (CF),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+9,CB,P Townsley,A Thomson (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+9,LB,J Vincent,A Pearce (RW),True,stay back       P / pass quickly / long passes / avoid injury
+9,RB,R Pitcher,R Willis (LW),True,stay back       P / pass quickly / long passes / avoid injury    P
+9,DM,J O'Neill,D Ramage (FM),True,stay back       P / pass quickly / long passes / avoid injury    P
+9,LM,S Reece,P Telfer (CM),True,push forward / pass quickly / long passes / avoid injury
+9,RM,K Mulville,L Haylock (CM),True,stay back       P / pass quickly / long passes / avoid injury    P
+9,CF,C Armstrong,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+9,ST,C Weller,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+11,GK,N Martyn,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+11,SW,C Callaway,Free,False,stay back       P / pass quickly    P / long passes / avoid injury
+11,CB,M Kanerva,C Sutton (CF),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+11,CB,P Townsley,P Bracewell (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+11,LB,J Vincent,N Whelan (CF),True,stay back       P / pass quickly / long passes / avoid injury
+11,RB,R Pitcher,N Summerbee (LW),True,stay back       P / pass quickly / long passes / avoid injury    P
+11,DM,J O'Neill,A Mike (FM),True,stay back       P / pass quickly / long passes / avoid injury    P
+11,LM,A Forrai,S Lomas (RM),True,push forward / pass quickly / long passes / avoid injury
+11,RM,A Houghton,O Turner (CM),True,push forward / pass quickly / long passes / avoid injury
+11,CF,T Bussell,Protect zone,True,push forward / pass quickly / long passes / avoid injury    P
+11,ST,C Weller,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+13,GK,S Coyne,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+13,SW,C Callaway,Free,False,stay back       P / pass quickly    P / long passes / avoid injury
+13,CB,M Kanerva,H Nowicki (ST),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+13,CB,P Townsley,M Walters (CF),True,stay back       P / pass quickly / long passes / avoid injury    P
+13,LB,J Vincent,H Bradshaw (RW),True,stay back       P / pass quickly / long passes / avoid injury
+13,RB,K Mulville,A Roberts (LM),True,stay back       P / pass quickly / long passes / avoid injury    P
+13,DM,J O'Neill,M Kennedy (FM),True,stay back       P / pass quickly / long passes / avoid injury    P
+13,CM,C Fletcher,N Tilson (CM),True,push forward / pass quickly / long passes / avoid injury    P
+13,LM,A Forrai,T Vaughan (RB),True,push forward / pass quickly / long passes / avoid injury
+13,RM,A Houghton,K Holloway (LB),True,push forward / pass quickly / long passes / avoid injury
+13,CF,C Armstrong,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+14,GK,N Martyn,Free,False,come out of box P / keep the ball / throw the ball / avoid injury
+14,SW,C Callaway,Free,False,stay back       P / pass quickly    P / short passes / avoid injury
+14,CB,M Kanerva,S Hildersley (CF),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+14,CB,P Townsley,H Mountfield (FM),True,stay back       P / keep the ball / short passes / avoid injury    P
+14,LB,J Vincent,D Yorke (RW),True,stay back       P / keep the ball / short passes / avoid injury
+14,RB,R Pitcher,W Skelly (LW),True,stay back       P / keep the ball / short passes / avoid injury    P
+14,DM,J O'Neill,G Hyde (CM),True,stay back       P / keep the ball / short passes / avoid injury    P
+14,CM,R Newman,G Southgate (DM),True,push forward / keep the ball / short passes / avoid injury
+14,LM,A Forrai,P Kyd (RB),True,push forward / keep the ball / short passes / avoid injury
+14,RM,J Salako,H Hay (LB),True,push forward / keep the ball / short passes / avoid injury    P
+14,CF,C Armstrong,Protect zone,True,push forward / keep the ball / short passes / avoid injury
+15,GK,N Martyn,Free,False,come out of box P / keep the ball / throw the ball / avoid injury
+15,SW,C Callaway,Free,False,stay back       P / pass quickly    P / short passes / avoid injury
+15,CB,P Townsley,D Ferguson (CF),True,stay back       P / keep the ball / short passes / avoid injury    P
+15,CB,M Kanerva,G Stuart (ST),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+15,LB,J Vincent,E Stannard (RW),True,stay back       P / keep the ball / short passes / avoid injury
+15,RB,R Pitcher,A H'chcliffe (LW),True,stay back       P / keep the ball / short passes / avoid injury    P
+15,DM,R Mills,G Orlygsson (CM),True,stay back       P / keep the ball / short passes / avoid injury    P
+15,CM,R Newman,B Fenton (DM),True,push forward / keep the ball / short passes / avoid injury
+15,LM,S Reece,M Jackson (RB),True,push forward / keep the ball / short passes / avoid injury
+15,RM,J Salako,B Brankovic (LB),True,push forward / keep the ball / short passes / avoid injury    P
+15,CF,C Armstrong,Protect zone,True,push forward / keep the ball / short passes / avoid injury
+16,GK,N Martyn,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+16,SW,C Callaway,Free,False,stay back       P / pass quickly    P / long passes / avoid injury
+16,CB,P Townsley,M Stallard (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+16,CB,M Kanerva,D Wrack (ST),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+16,LB,D Gordon,V O'Connor (RM),True,stay back       P / pass quickly / long passes / avoid injury
+16,RB,R Pitcher,D Wilmot (LM),True,stay back       P / pass quickly / long passes / avoid injury    P
+16,DM,J O'Neill,M Gabbiadini (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+16,CM,C Fletcher,F Drury (DM),True,push forward / pass quickly / long passes / avoid injury    P
+16,LM,S Reece,M Beard (RB),True,push forward / pass quickly / long passes / avoid injury
+16,RM,J Salako,M Horner (LB),True,push forward / pass quickly / long passes / avoid injury    P
+16,CF,C Armstrong,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+17,GK,N Martyn,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+17,SW,C Callaway,Free,False,stay back       P / pass quickly    P / long passes / avoid injury
+17,CB,P Townsley,C Jones (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+17,CB,M Kanerva,D Dublin (ST),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+17,LB,D Gordon,E Cook (RM),True,stay back       P / pass quickly / long passes / avoid injury
+17,RB,R Pitcher,V Harrison (LM),True,stay back       P / pass quickly / long passes / avoid injury    P
+17,DM,J O'Neill,P Ndlovu (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+17,CM,R Newman,W Smith (DM),True,push forward / pass quickly / long passes / avoid injury
+17,LM,S Reece,K Rowland (RB),True,push forward / pass quickly / long passes / avoid injury
+17,RM,J Salako,M Kenny (LB),True,push forward / pass quickly / long passes / avoid injury    P
+17,CF,T Bussell,Protect zone,True,push forward / pass quickly / long passes / avoid injury    P
+18,GK,S Coyne,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+18,SW,C Callaway,Free,False,stay back       P / pass quickly    P / long passes / avoid injury
+18,CB,P Townsley,R Hogen (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+18,CB,M Kanerva,I Knoflicek (ST),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+18,LB,J Vincent,J Vavra (RM),True,stay back       P / pass quickly / long passes / avoid injury
+18,RB,K Mulville,M Penicka (LM),True,stay back       P / pass quickly / long passes / avoid injury    P
+18,DM,R Mills,D Smejkal (DM),True,stay back       P / pass quickly / long passes / avoid injury    P
+18,LM,A Forrai,K Chvila (RB),True,push forward / pass quickly / long passes / avoid injury
+18,RM,C Jackson,K Jarolim (LB),True,push forward / pass quickly / long passes / avoid injury    P
+18,CF,C Armstrong,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+18,ST,R Hill,Protect zone,True,push forward / pass quickly / long passes / avoid injury    P
+19,GK,N Martyn,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+19,SW,C Callaway,Free,False,stay back       P / pass quickly    P / long passes / avoid injury
+19,CB,P Townsley,A Liddell (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+19,CB,M Kanerva,D Reeves (CF),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+19,LB,D Gordon,N Eaden (RW),True,stay back       P / pass quickly / long passes / avoid injury
+19,RB,R Pitcher,L Jones (LM),True,stay back       P / pass quickly / long passes / avoid injury    P
+19,DM,J O'Neill,N Gall (FM),True,stay back       P / pass quickly / long passes / avoid injury    P
+19,CM,R Newman,B Bowry (CM),True,push forward / pass quickly / long passes / avoid injury
+19,LM,A Forrai,M Purnell (RB),True,push forward / pass quickly / long passes / avoid injury
+19,RM,J Salako,D Spearing (LB),True,push forward / pass quickly / long passes / avoid injury    P
+19,CF,C Armstrong,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+20,GK,S Coyne,Free,False,come out of box P / keep the ball / throw the ball / avoid injury
+20,SW,C Callaway,Free,False,stay back       P / pass quickly    P / short passes / avoid injury
+20,CB,P Townsley,J Knutsson (CF),True,stay back       P / keep the ball / short passes / avoid injury    P
+20,CB,M Kanerva,F Marovic (DM),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+20,LB,J Vincent,J Fjellstrom (RW),True,stay back       P / keep the ball / short passes / avoid injury
+20,RB,K Mulville,F Nigro (LM),True,stay back       P / keep the ball / short passes / avoid injury    P
+20,DM,F Crossey,L Andersson (FM),True,push forward / keep the ball / short passes / avoid injury    P
+20,LM,S Reece,W Mattisson (RB),True,push forward / keep the ball / short passes / avoid injury
+20,RM,J Salako,A Fedel (LB),True,push forward / keep the ball / short passes / avoid injury    P
+20,CF,C Armstrong,Protect zone,True,push forward / keep the ball / short passes / avoid injury
+20,ST,C Weller,Protect zone,True,push forward / keep the ball / short passes / avoid injury
+21,GK,N Martyn,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+21,SW,C Callaway,Free,False,stay back       P / pass quickly    P / long passes / avoid injury
+21,CB,P Townsley,K Phillips (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+21,CB,M Kanerva,J Moralee (CF),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+21,LB,D Gordon,T Mooney (RW),True,stay back       P / pass quickly / long passes / avoid injury
+21,RB,R Pitcher,K Morrissey (LM),True,stay back       P / pass quickly / long passes / avoid injury    P
+21,DM,J O'Neill,D Bazeley (FM),True,stay back       P / pass quickly / long passes / avoid injury    P
+21,CM,R Newman,A Whyte (CM),True,push forward / pass quickly / long passes / avoid injury
+21,LM,A Forrai,W Fereday (RB),True,push forward / pass quickly / long passes / avoid injury
+21,RM,J Salako,R Johnson (LB),True,push forward / pass quickly / long passes / avoid injury    P
+21,CF,C Armstrong,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+23,GK,N Martyn,Free,False,come out of box P / keep the ball / throw the ball / avoid injury
+23,SW,C Callaway,Free,False,stay back       P / pass quickly    P / short passes / avoid injury
+23,CB,P Townsley,G Watson (CF),True,stay back       P / keep the ball / short passes / avoid injury    P
+23,CB,M Kanerva,J Magilton (DM),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+23,LB,D Gordon,S Martin (RW),True,stay back       P / keep the ball / short passes / avoid injury
+23,RB,R Pitcher,Y Bugnard (LM),True,stay back       P / keep the ball / short passes / avoid injury    P
+23,DM,J O'Neill,N Heaney (FM),True,stay back       P / keep the ball / short passes / avoid injury    P
+23,LM,A Forrai,J Dodd (RB),True,push forward / keep the ball / short passes / avoid injury
+23,RM,J Salako,T Widrington (LB),True,push forward / keep the ball / short passes / avoid injury    P
+23,CF,T Bussell,Protect zone,True,push forward / keep the ball / short passes / avoid injury    P
+23,ST,C Weller,Protect zone,True,push forward / keep the ball / short passes / avoid injury
+24,GK,N Martyn,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+24,SW,C Callaway,Free,False,stay back       P / pass quickly    P / long passes / avoid injury
+24,CB,P Townsley,W Mitchell (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+24,CB,M Kanerva,L Jenkinson (CF),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+24,LB,D Gordon,S Slater (RW),True,stay back       P / pass quickly / long passes / avoid injury
+24,RB,R Pitcher,D Prestidge (LM),True,stay back       P / pass quickly / long passes / avoid injury    P
+24,DM,J O'Neill,N French (FM),True,stay back       P / pass quickly / long passes / avoid injury    P
+24,CM,R Newman,N Stephens (CM),True,push forward / pass quickly / long passes / avoid injury
+24,LM,A Forrai,M Harwood (RB),True,push forward / pass quickly / long passes / avoid injury
+24,RM,C Jackson,K Johnson (LB),True,push forward / pass quickly / long passes / avoid injury    P
+24,CF,C Armstrong,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+25,GK,S Coyne,Free,False,come out of box P / keep the ball / throw the ball / avoid injury
+25,SW,C Callaway,Free,False,stay back       P / pass quickly    P / short passes / avoid injury
+25,CB,P Townsley,K Harper (CF),True,stay back       P / keep the ball / short passes / avoid injury    P
+25,CB,M Kanerva,M Young (ST),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+25,LB,J Vincent,C Smith (RW),True,stay back       P / keep the ball / short passes / avoid injury
+25,RB,K Mulville,H Durie (LW),True,stay back       P / keep the ball / short passes / avoid injury    P
+25,DM,F Crossey,P McGinlay (CM),True,push forward / keep the ball / short passes / avoid injury    P
+25,CM,R Newman,D Farrell (DM),True,push forward / keep the ball / short passes / avoid injury
+25,LM,S Reece,D Dodds (RB),True,push forward / keep the ball / short passes / avoid injury
+25,RM,J Salako,W Miller (LB),True,push forward / keep the ball / short passes / avoid injury    P
+25,CF,M Walters,Protect zone,True,push forward / keep the ball / short passes / avoid injury
+26,GK,N Martyn,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+26,SW,C Callaway,Free,False,stay back       P / pass quickly    P / long passes / avoid injury
+26,CB,P Townsley,U Rosler (CF),True,stay back       P / pass quickly / long passes / avoid injury    P
+26,CB,M Kanerva,W McLair (RW),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+26,LB,D Gordon,L Scholes (RM),True,stay back       P / pass quickly / long passes / avoid injury
+26,RB,R Pitcher,A Moore (LW),True,stay back       P / pass quickly / long passes / avoid injury    P
+26,DM,J O'Neill,E Dolan (LB),True,stay back       P / pass quickly / long passes / avoid injury    P
+26,CM,R Newman,J Pollock (DM),True,push forward / pass quickly / long passes / avoid injury
+26,LM,A Forrai,C Fleming (RB),True,push forward / pass quickly / long passes / avoid injury
+26,RM,J Salako,J Moreno (LM),True,push forward / pass quickly / long passes / avoid injury    P
+26,CF,M Walters,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+28,GK,N Martyn,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+28,SW,C Callaway,Free,False,stay back       P / pass quickly    P / long passes / avoid injury
+28,CB,P Townsley,J Joachim (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+28,CB,M Kanerva,B Cowie (CF),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+28,LB,D Gordon,S Petterson (RW),True,stay back       P / pass quickly / long passes / avoid injury
+28,RB,R Pitcher,T Thomas (LM),True,stay back       P / pass quickly / long passes / avoid injury    P
+28,DM,J O'Neill,P Bintley (FM),True,stay back       P / pass quickly / long passes / avoid injury    P
+28,CM,R Newman,M Edwards (CM),True,push forward / pass quickly / long passes / avoid injury
+28,LM,A Forrai,V Rodwell (RB),True,push forward / pass quickly / long passes / avoid injury
+28,RM,D Smith,G Brannan (LB),True,push forward / pass quickly / long passes / avoid injury    P
+28,CF,M Walters,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+29,GK,S Coyne,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+29,SW,C Callaway,Free,False,stay back       P / pass quickly    P / long passes / avoid injury
+29,CB,P Townsley,R Hogen (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+29,CB,M Kanerva,I Knoflicek (ST),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+29,LB,J Vincent,J Vavra (RM),True,stay back       P / pass quickly / long passes / avoid injury
+29,RB,K Mulville,C Bugar (LM),True,stay back       P / pass quickly / long passes / avoid injury    P
+29,DM,R Mills,D Smejkal (DM),True,stay back       P / pass quickly / long passes / avoid injury    P
+29,LM,S Reece,K Chvila (RB),True,push forward / pass quickly / long passes / avoid injury
+29,RM,D Smith,K Jarolim (LB),True,push forward / pass quickly / long passes / avoid injury    P
+29,CF,M Walters,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+29,ST,C Weller,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+30,GK,N Martyn,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+30,SW,C Callaway,Free,False,stay back       P / pass quickly    P / long passes / avoid injury
+30,CB,P Townsley,B Wark (CF),True,stay back       P / pass quickly / long passes / avoid injury    P
+30,CB,M Kanerva,P Beadle (ST),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+30,LB,D Gordon,M Beeston (RW),True,stay back       P / pass quickly / long passes / avoid injury
+30,RB,R Pitcher,J Reeves (LM),True,stay back       P / pass quickly / long passes / avoid injury    P
+30,DM,J O'Neill,G Kopunovic (FM),True,stay back       P / pass quickly / long passes / avoid injury    P
+30,CM,R Newman,T Zagorakis (CM),True,push forward / pass quickly / long passes / avoid injury
+30,LM,A Forrai,V Lerwick (RB),True,push forward / pass quickly / long passes / avoid injury
+30,RM,D Smith,N Clarkson (LB),True,push forward / pass quickly / long passes / avoid injury    P
+30,CF,T Bussell,Protect zone,True,push forward / pass quickly / long passes / avoid injury    P
+32,GK,N Martyn,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+32,SW,C Callaway,Free,False,stay back       P / pass quickly    P / long passes / avoid injury
+32,CB,P Townsley,H Mason (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+32,CB,M Kanerva,N Fisher (ST),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+32,LB,D Gordon,S Green (RM),True,stay back       P / pass quickly / long passes / avoid injury
+32,RB,R Pitcher,J McAteer (LM),True,stay back       P / pass quickly / long passes / avoid injury    P
+32,DM,J O'Neill,E Blair (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+32,CM,R Newman,N Crouch (DM),True,push forward / pass quickly / long passes / avoid injury
+32,LM,A Forrai,A Thompson (RB),True,push forward / pass quickly / long passes / avoid injury
+32,RM,D Smith,N Cox (LB),True,push forward / pass quickly / long passes / avoid injury    P
+32,CF,M Walters,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+34,GK,N Martyn,Free,False,come out of box P / keep the ball / throw the ball / avoid injury
+34,SW,C Callaway,Free,False,stay back       P / pass quickly    P / short passes / avoid injury
+34,CB,P Townsley,A Ward (CF),True,stay back       P / keep the ball / short passes / avoid injury    P
+34,CB,M Kanerva,D Sutch (DM),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+34,LB,D Gordon,E Bodin (RW),True,stay back       P / keep the ball / short passes / avoid injury
+34,RB,R Pitcher,J Wright (LM),True,stay back       P / keep the ball / short passes / avoid injury    P
+34,DM,J O'Neill,D Eadie (FM),True,stay back       P / keep the ball / short passes / avoid injury    P
+34,LM,A Forrai,E Hayter (RB),True,push forward / keep the ball / short passes / avoid injury
+34,RM,C Jackson,L Farry (LB),True,push forward / keep the ball / short passes / avoid injury    P
+34,CF,M Walters,Protect zone,True,push forward / keep the ball / short passes / avoid injury
+34,ST,C Weller,Protect zone,True,push forward / keep the ball / short passes / avoid injury
+35,GK,S Coyne,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+35,SW,C Callaway,Free,False,stay back       P / pass quickly    P / long passes / avoid injury
+35,CB,P Townsley,E Hunter (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+35,CB,M Kanerva,P Leighton (ST),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+35,LB,J Vincent,B Evans (DM),True,stay back       P / pass quickly / long passes / avoid injury
+35,RB,K Mulville,B McLaughlin (FM),True,stay back       P / pass quickly / long passes / avoid injury    P
+35,DM,R Mills,P Byrne (CM),True,stay back       P / pass quickly / long passes / avoid injury    P
+35,LM,S Reece,J Dolan (RM),True,push forward / pass quickly / long passes / avoid injury
+35,RM,D Smith,S Gray (LM),True,push forward / pass quickly / long passes / avoid injury    P
+35,CF,M Walters,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+35,ST,C Weller,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+36,GK,N Martyn,Free,False,come out of box P / keep the ball / throw the ball / avoid injury
+36,SW,C Callaway,Free,False,stay back       P / pass quickly    P / short passes / avoid injury
+36,CB,P Townsley,S Gridelet (CF),True,stay back       P / keep the ball / short passes / avoid injury    P
+36,CB,M Kanerva,K Darton (DM),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+36,LB,D Gordon,S Taylor (RW),True,stay back       P / keep the ball / short passes / avoid injury
+36,RB,R Pitcher,S Osborn (LW),True,stay back       P / keep the ball / short passes / avoid injury    P
+36,DM,J O'Neill,I Houghton (FM),True,stay back       P / keep the ball / short passes / avoid injury    P
+36,CM,R Newman,W Beesley (CM),True,push forward / keep the ball / short passes / avoid injury
+36,LM,A Forrai,A Spink (RB),True,push forward / keep the ball / short passes / avoid injury
+36,RM,D Smith,J Hopkins (LB),True,push forward / keep the ball / short passes / avoid injury    P
+36,CF,M Walters,Protect zone,True,push forward / keep the ball / short passes / avoid injury
+38,GK,N Martyn,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+38,SW,C Callaway,Free,False,stay back       P / pass quickly    P / long passes / avoid injury
+38,CB,P Townsley,G Jones (CF),True,stay back       P / pass quickly / long passes / avoid injury    P
+38,CB,M Kanerva,A Thomson (ST),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+38,LB,D Gordon,D Ramage (FM),True,stay back       P / pass quickly / long passes / avoid injury
+38,RB,R Pitcher,R Willis (LW),True,stay back       P / pass quickly / long passes / avoid injury    P
+38,DM,J O'Neill,K Proudfoot (CM),True,stay back       P / pass quickly / long passes / avoid injury    P
+38,LM,A Forrai,A Pearce (RW),True,push forward / pass quickly / long passes / avoid injury
+38,RM,D Smith,P Telfer (CM),True,push forward / pass quickly / long passes / avoid injury    P
+38,CF,T Bussell,Protect zone,True,push forward / pass quickly / long passes / avoid injury    P
+38,ST,C Weller,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+40,GK,N Martyn,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+40,SW,C Callaway,Free,False,stay back       P / pass quickly    P / long passes / avoid injury
+40,CB,M Kanerva,C Sutton (CF),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+40,CB,P Townsley,P Bracewell (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+40,LB,D Gordon,N Whelan (CF),True,stay back       P / pass quickly / long passes / avoid injury
+40,RB,R Pitcher,N Summerbee (LW),True,stay back       P / pass quickly / long passes / avoid injury    P
+40,DM,J O'Neill,A Mike (FM),True,stay back       P / pass quickly / long passes / avoid injury    P
+40,LM,A Forrai,S Lomas (RM),True,push forward / pass quickly / long passes / avoid injury
+40,RM,D Smith,O Turner (CM),True,push forward / pass quickly / long passes / avoid injury    P
+40,CF,M Walters,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+40,ST,C Weller,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+41,GK,S Coyne,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+41,SW,D Atkinson,Free,False,stay back       P / pass quickly / long passes / avoid injury
+41,CB,M Kanerva,G Hogh (ST),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+41,CB,P Townsley,J Thorup (CF),True,stay back       P / pass quickly / long passes / avoid injury    P
+41,LB,J Vincent,V Jensen (FM),True,stay back       P / pass quickly / long passes / avoid injury
+41,RB,K Mulville,U Pedersen (LW),True,stay back       P / pass quickly / long passes / avoid injury    P
+41,DM,R Mills,M Hemmingsen (CB),True,stay back       P / pass quickly / long passes / avoid injury    P
+41,LM,A Forrai,M Schonberg (RW),True,push forward / pass quickly / long passes / avoid injury
+41,RM,D Smith,J Madsen (CM),True,push forward / pass quickly / long passes / avoid injury    P
+41,CF,M Walters,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+41,ST,C Weller,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+42,GK,N Martyn,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+42,SW,D Atkinson,Free,False,stay back       P / pass quickly / long passes / avoid injury
+42,CB,C Callaway,H Nowicki (CF),True,stay back       P / pass quickly    P / long passes / avoid injury
+42,CB,P Townsley,S McCarthy (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+42,LB,D Gordon,J Salako (RW),True,stay back       P / pass quickly / long passes / avoid injury
+42,RB,R Pitcher,A Roberts (LM),True,push forward    P / pass quickly / long passes / avoid injury    P
+42,DM,J O'Neill,M Kennedy (FM),True,stay back       P / pass quickly / long passes / avoid injury    P
+42,CM,R Newman,D Savage (CM),True,push forward / pass quickly / long passes / avoid injury
+42,LM,S Reece,T Vaughan (RB),True,push forward / pass quickly / long passes / avoid injury
+42,RM,D Smith,N Tilson (LB),True,push forward / pass quickly / long passes / avoid injury    P
+42,CF,M Walters,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+44,GK,N Martyn,Free,False,come out of box P / keep the ball / throw the ball / avoid injury
+44,SW,D Atkinson,Free,False,stay back       P / keep the ball / short passes / avoid injury
+44,CB,M Kanerva,D Ferguson (CF),True,stay back       P / pass quickly    P / short passes / avoid injury    P
+44,CB,P Townsley,G Stuart (ST),True,stay back       P / keep the ball / short passes / avoid injury    P
+44,LB,D Gordon,D Unsworth (RW),True,stay back       P / keep the ball / short passes / avoid injury
+44,RB,R Pitcher,B Brankovic (LW),True,stay back       P / keep the ball / short passes / avoid injury    P
+44,DM,J O'Neill,G Orlygsson (CM),True,stay back       P / keep the ball / short passes / avoid injury    P
+44,CM,R Newman,B Fenton (DM),True,push forward / keep the ball / short passes / avoid injury
+44,LM,A Forrai,M Jackson (RB),True,push forward / keep the ball / short passes / avoid injury
+44,RM,C Jackson,N Popescu (LB),True,push forward / keep the ball / short passes / avoid injury    P
+44,CF,M Walters,Protect zone,True,push forward / keep the ball / short passes / avoid injury
+45,GK,N Martyn,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+45,SW,D Atkinson,Free,False,stay back       P / pass quickly / long passes / avoid injury
+45,CB,C Callaway,D Wrack (ST),True,stay back       P / pass quickly    P / long passes / avoid injury
+45,CB,P Townsley,M Gabbiadini (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+45,LB,D Gordon,P Trollope (RM),True,stay back       P / pass quickly / long passes / avoid injury
+45,RB,R Pitcher,D Wilmot (LM),True,push forward    P / pass quickly / long passes / avoid injury    P
+45,DM,J O'Neill,L Mills (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+45,CM,R Newman,F Drury (DM),True,push forward / pass quickly / long passes / avoid injury
+45,LM,A Forrai,M Beard (RB),True,push forward / pass quickly / long passes / avoid injury
+45,RM,D Smith,M Horner (LB),True,push forward / pass quickly / long passes / avoid injury    P
+45,CF,T Bussell,Protect zone,True,push forward / pass quickly / long passes / avoid injury    P
+47,GK,N Martyn,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+47,SW,D Atkinson,Free,False,stay back       P / pass quickly / long passes / avoid injury
+47,CB,M Kanerva,C Jones (ST),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+47,CB,P Townsley,D Dublin (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+47,LB,D Gordon,W Smith (RM),True,stay back       P / pass quickly / long passes / avoid injury
+47,RB,R Pitcher,V Harrison (LM),True,push forward    P / pass quickly / long passes / avoid injury    P
+47,DM,J O'Neill,P Ndlovu (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+47,CM,R Newman,G Lee (DM),True,push forward / pass quickly / long passes / avoid injury
+47,LM,A Forrai,E Cook (RB),True,push forward / pass quickly / long passes / avoid injury
+47,RM,D Smith,M Kenny (LB),True,push forward / pass quickly / long passes / avoid injury    P
+47,CF,M Walters,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+49,GK,S Coyne,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+49,SW,D Atkinson,Free,False,stay back       P / pass quickly / long passes / avoid injury
+49,CB,C Callaway,P Agana (ST),True,stay back       P / pass quickly    P / long passes / avoid injury
+49,CB,P Townsley,D Reeves (CF),True,stay back       P / pass quickly / long passes / avoid injury    P
+49,LB,D Gordon,N Eaden (RW),True,stay back       P / pass quickly / long passes / avoid injury
+49,RB,R Pitcher,L Jones (LM),True,push forward    P / pass quickly / long passes / avoid injury    P
+49,DM,J O'Neill,N Gall (FM),True,stay back       P / pass quickly / long passes / avoid injury    P
+49,CM,C Fletcher,B Bowry (CM),True,push forward / pass quickly / long passes / avoid injury    P
+49,LM,A Forrai,M Purnell (RB),True,push forward / pass quickly / long passes / avoid injury
+49,RM,D Smith,D Spearing (LB),True,push forward / pass quickly / long passes / avoid injury    P
+49,CF,M Walters,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+50,GK,N Martyn,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+50,SW,D Atkinson,Free,False,stay back       P / pass quickly / long passes / avoid injury
+50,CB,M Kanerva,J Moralee (CF),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+50,CB,P Townsley,K Phillips (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+50,LB,J Vincent,T Mooney (RW),True,stay back       P / pass quickly / long passes / avoid injury
+50,RB,R Pitcher,K Morrissey (LM),True,push forward    P / pass quickly / long passes / avoid injury    P
+50,DM,J O'Neill,N Vickers (FM),True,stay back       P / pass quickly / long passes / avoid injury    P
+50,CM,R Newman,H Malkin (CM),True,push forward / pass quickly / long passes / avoid injury
+50,LM,A Forrai,W Fereday (RB),True,push forward / pass quickly / long passes / avoid injury
+50,RM,D Smith,R Johnson (LB),True,push forward / pass quickly / long passes / avoid injury    P
+50,CF,M Walters,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+52,GK,S Coyne,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+52,SW,D Atkinson,Free,False,stay back       P / pass quickly / long passes / avoid injury
+52,CB,C Callaway,W Mitchell (ST),True,stay back       P / pass quickly    P / long passes / avoid injury
+52,CB,P Townsley,L Jenkinson (CF),True,stay back       P / pass quickly / long passes / avoid injury    P
+52,LB,D Gordon,S Slater (RW),True,stay back       P / pass quickly / long passes / avoid injury
+52,RB,K Mulville,D Prestidge (LM),True,push forward    P / pass quickly / long passes / avoid injury    P
+52,DM,J O'Neill,N French (FM),True,stay back       P / pass quickly / long passes / avoid injury    P
+52,CM,R Newman,N Stephens (CM),True,push forward / pass quickly / long passes / avoid injury
+52,LM,A Forrai,M Harwood (RB),True,push forward / pass quickly / long passes / avoid injury
+52,RM,D Smith,K Johnson (LB),True,push forward / pass quickly / long passes / avoid injury    P
+52,CF,M Walters,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+54,GK,S Coyne,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+54,SW,D Atkinson,Free,False,stay back       P / pass quickly / long passes / avoid injury
+54,CB,M Kanerva,U Rosler (CF),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+54,CB,P Townsley,A Moore (LW),True,stay back       P / pass quickly / long passes / avoid injury    P
+54,LB,D Gordon,L Scholes (RM),True,stay back       P / pass quickly / long passes / avoid injury
+54,RB,R Pitcher,L Crossley (LM),True,stay back       P / pass quickly / long passes / avoid injury    P
+54,DM,R Mills,W McLair (RW),True,stay back       P / pass quickly / long passes / avoid injury    P
+54,CM,R Newman,J Pollock (DM),True,push forward / pass quickly / long passes / avoid injury
+54,LM,A Forrai,C Fleming (RB),True,push forward / pass quickly / long passes / avoid injury
+54,RM,D Smith,E Dolan (LB),True,push forward / pass quickly / long passes / avoid injury    P
+54,CF,M Walters,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+55,GK,S Coyne,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+55,SW,D Atkinson,Free,False,stay back       P / pass quickly / long passes / avoid injury
+55,CB,C Callaway,D Mason (ST),True,stay back       P / pass quickly    P / long passes / avoid injury
+55,CB,P Townsley,B Cowie (CF),True,stay back       P / pass quickly / long passes / avoid injury    P
+55,LB,D Gordon,S Petterson (RW),True,stay back       P / pass quickly / long passes / avoid injury
+55,RB,R Pitcher,T Thomas (LM),True,push forward    P / pass quickly / long passes / avoid injury    P
+55,DM,J O'Neill,P Bintley (FM),True,stay back       P / pass quickly / long passes / avoid injury    P
+55,CM,R Newman,M Edwards (CM),True,push forward / pass quickly / long passes / avoid injury
+55,LM,S Reece,V Rodwell (RB),True,push forward / pass quickly / long passes / avoid injury
+55,RM,D Smith,G Brannan (LB),True,push forward / pass quickly / long passes / avoid injury    P
+55,CF,M Walters,Protect zone,True,push forward / pass quickly / long passes / avoid injury
+56,GK,S Coyne,Free,False,come out of box P / pass quickly / kick from hand / avoid injury
+56,SW,D Atkinson,Free,False,stay back       P / pass quickly / long passes / avoid injury
+56,CB,M Kanerva,B Wark (CF),True,stay back       P / pass quickly    P / long passes / avoid injury    P
+56,CB,P Townsley,P Peschi'ido (ST),True,stay back       P / pass quickly / long passes / avoid injury    P
+56,LB,D Gordon,M Beeston (RW),True,stay back       P / pass quickly / long passes / avoid injury
+56,RB,R Pitcher,J Reeves (LM),True,push forward    P / pass quickly / long passes / avoid injury    P
+56,DM,J O'Neill,G Kopunovic (FM),True,stay back       P / pass quickly / long passes / avoid injury    P
+56,CM,C Fletcher,T Zagorakis (CM),True,push forward / pass quickly / long passes / avoid injury    P
+56,LM,A Forrai,V Lerwick (RB),True,push forward / pass quickly / long passes / avoid injury
+56,RM,C Jackson,P Jovanovic (LB),True,push forward / pass quickly / long passes / avoid injury    P
+56,CF,M Walters,Protect zone,True,push forward / pass quickly / long passes / avoid injury

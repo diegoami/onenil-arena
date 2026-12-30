@@ -1,0 +1,44 @@
+week,competition,opponent,shape,score,shots,against,on_target,opponent_on_target,changes,entered,checks,gaps_at_start
+1,Friendly #1,Derry City,5-4-1,0–0,0,4,0,3,,"A Patterson, J O'Neill, P O'Driscoll",10,0
+2,Friendly #2,Aalborg,5-4-1,1–0,1,5,1,1,,"C Weller, N Martyn, R Mills",11,0
+3,Friendly #3,Celtic,5-3-2,0–2,0,12,0,6,,"A Patterson, J O'Neill, M Donovan",11,0
+4,Friendly #4,Slavia Prague,5-3-2,0–0,1,3,0,1,,"N Martyn, R Mills, R Newman",12,0
+5,League match #1,Bolton W,5-4-1,0–1,1,9,0,4,,M Donovan,9,0
+6,League match #2,Norwich City,5-3-2,1–0,1,6,1,0,3,R Newman,8,0
+7,League match #3,Reading,5-4-1,0–0,1,4,1,2,2,C Weller,7,0
+8,League Cup R#1,Luton Town,5-3-2,1–0,2,2,1,2,2,"J O'Neill, T Bussell",10,0
+9,League match #4,Southend Utd,5-3-2,0–0,3,9,0,2,2,V Robert,8,0
+11,League match #5,Manchester City,5-3-2,0–3,1,9,1,6,3,M Donovan,10,0
+13,League match #6,Millwall,5-4-1,0–1,4,12,2,8,4,R Newman,10,0
+14,League Cup R#2,Sheffield Wed,5-4-1,0–0 (1–4 pens),2,8,1,4,4,"P O'Driscoll, R Mills",10,0
+15,League match #7,Everton,5-4-1,1–0,3,4,2,3,2,"J O'Neill, V Robert",9,0
+16,League match #8,Derby County,5-4-1,1–1,3,3,3,2,3,"C Weller, R Mills",12,0
+17,League match #9,Coventry City,5-4-1,0–0,4,0,2,0,2,M Donovan,8,0
+18,Friendly,Slavia Prague,5-3-2,0–1,2,6,0,2,,"J O'Neill, N Martyn, P O'Driscoll",11,0
+19,League match #10,Barnsley,5-4-1,0–1,2,4,0,2,2,R Hill,8,0
+20,Friendly,Malmo,5-3-2,1–1,1,13,1,6,,"J O'Neill, N Martyn, V Robert",11,0
+21,League match #11,Watford,5-4-1,2–0,5,2,2,0,0,"K Parsons, R Mills",11,0
+23,FA Cup R#1,Southampton,5-3-2,0–2,1,9,1,3,2,M Donovan,9,0
+24,League match #12,Ipswich Town,5-4-1,0–0,2,9,1,4,3,P O'Driscoll,9,0
+25,Friendly,Hibernian,5-4-1,0–3,0,11,0,7,,"J O'Neill, N Martyn, R Hill",12,0
+26,League match #13,Middlesbro,5-4-1,0–0,3,0,1,0,2,V Robert,7,0
+28,League match #14,Tranmere Rovers,5-4-1,2–0,5,4,2,4,1,"K Parsons, R Mills",10,0
+29,Friendly,Slavia Prague,5-3-2,0–1,0,9,0,4,,"J O'Neill, M Donovan, N Martyn",10,0
+30,League match #15,Stoke City,5-4-1,1–0,3,5,1,0,1,"P O'Driscoll, R Mills",9,0
+32,League match #16,Bolton W,5-4-1,0–1,2,6,1,3,1,R Hill,8,0
+34,League match #17,Norwich City,5-3-2,0–1,5,4,4,2,2,V Robert,9,0
+35,Friendly,Celtic,5-3-2,1–1,1,13,1,3,,"J O'Neill, K Parsons, N Martyn",12,0
+36,League match #18,Reading,5-4-1,1–2,6,5,4,4,2,M Donovan,10,0
+38,League match #19,Southend Utd,5-3-2,1–0,6,1,5,0,2,R Mills,8,0
+40,League match #20,Manchester City,5-3-2,0–2,1,7,0,3,1,P O'Driscoll,9,0
+41,Friendly,Odense,5-3-2,0–2,0,7,0,3,,"C Callaway, N Martyn, R Hill",11,0
+42,League match #21,Millwall,5-4-1,0–1,4,7,2,5,3,C Weller,9,0
+44,League match #22,Everton,5-4-1,0–0,3,4,3,4,3,C Weller,7,0
+45,League match #23,Derby County,5-4-1,1–0,6,1,4,1,3,"C Weller, M Kanerva",10,0
+47,League match #24,Coventry City,5-4-1,0–1,3,7,1,2,2,C Weller,9,0
+49,League match #25,Barnsley,5-4-1,2–1,4,1,1,1,3,C Weller,10,0
+50,League match #26,Watford,5-4-1,1–0,6,2,1,2,4,C Weller,9,0
+52,League match #27,Ipswich Town,5-4-1,2–1,2,6,2,1,4,"C Weller, M Kanerva",12,0
+54,League match #28,Middlesbro,5-4-1,0–0,5,6,2,3,3,C Weller,7,0
+55,League match #29,Tranmere Rovers,5-4-1,0–1,0,8,0,1,3,C Weller,9,0
+56,League match #30,Stoke City,5-4-1,0–1,2,6,1,2,4,C Weller,9,0

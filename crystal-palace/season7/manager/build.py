@@ -12,7 +12,7 @@ os.environ["CARGO_TARGET_DIR"] = str(
 )
 bins = build / "src/bin"
 bins.mkdir(exist_ok=True, parents=True)
-for path in [src / "bridge7.rs", src.parents[1] / "season6/manager/cards5.rs"]:
+for path in [src / "board.rs", src / "bridge7.rs", src.parents[1] / "season6/manager/cards5.rs"]:
     shutil.copy(path, bins)
 manifest = '[package]\nname="pal"\nversion="0.1.0"\nedition="2021"\n[dependencies]\n'
 for name, folder in [

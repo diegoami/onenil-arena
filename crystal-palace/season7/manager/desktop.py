@@ -878,7 +878,7 @@ def watch():
             snap("pitch")
             settle("e")
             continue
-        key("." * 980)
+        key("." * 4700)
     raise RuntimeError(state)
 
 

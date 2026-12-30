@@ -1,52 +1,92 @@
-# Crystal Palace · Season seven manager verification
+# Crystal Palace · 2000/01
 
-**2000/01 · Division One · Before the first friendly**
+[Season](README.md) · [Club](club.md) · [Tactics](tactics.md) · [Evidence](method.md) · [Next season](policy.md)
 
-[Manager](manager/run.py) · [Decision rules](manager/decisions.py) · [Desktop scenarios](manager/integration.py) · [Evidence](verification) · [Previous rotation audit](../tactics/rotation/README.md) · [Club plan](../journal/policy.md)
+**Division One · 11th of 16 · 28 points · 10 wins, 8 draws, 12 defeats · Manager dismissed**
 
-The new runner reached kickoff against Derry City with a full squad and eight individual assignments. It stopped before Play. The actual career remains at the [1999/00 handover](../season6/58.md). All matches below used discarded copies of earlier checkpoints. No results, signings or changes from this rehearsal count towards the career.
+Palace conceded the fewest league goals in the division and scored the fewest too. Fifteen clean sheets kept us competitive. Eighteen blanks cost us the job. The most expensive signing, right midfielder D Smith, scored three league goals. The new centre forward M Walters scored one.
 
-## Five desktop checks
+[Offline reader](https://github.com/diegoami/onenil-arena/raw/refs/heads/main/crystal-palace/Palace-2000-01.html) · [Evidence ZIP](https://github.com/diegoami/onenil-arena/raw/refs/heads/main/crystal-palace/Palace-2000-01.zip) · [Manager code](https://github.com/diegoami/onenil-arena/tree/main/crystal-palace/season7/manager) · [Preseason verification](https://github.com/diegoami/onenil-arena/blob/main/crystal-palace/season7/verification.md)
 
-| Scenario | What the manager did | Evidence |
-| --- | --- | --- |
-| Derry City, current handover | Hired eight trialists for 40 occupied places. Moved Robert and Terry to B. Selected 5-4-1, Townsley free behind the four and O’Neill as reserve sweeper. Both opposing full-backs covered. | [Depth](verification/derry/depth.jsonl) · [B list](verification/derry/01-reserves.png) · [Moves](verification/derry/reserve.jsonl) · [Marks](verification/derry/marks.jsonl) |
-| Southampton then Port Vale, 1999/00 | Opened in 5-3-2. Confirmed Mullen for Robert, A Patterson for Martyn and Baker for Townsley. Closed the process, restored the checkpoint and selected a 5-4-1 with five different starters. | [Changes](verification/friendly/changes.jsonl) · [Selection reasons](verification/friendly/selection.jsonl) · [Next XI](verification/friendly/02-openXI.png) |
-| Derby County, 1999/00 League Cup | Robert started. Mullen entered. Verified both through competitive game counters. Read all nine expiring skill panels, offered three deals and checked the settled roster. | [Games](verification/expiry/appearances.jsonl) · [Expiry decisions](verification/expiry/expiry.jsonl) · [Bids](verification/expiry/offer.jsonl) · [Contracts](verification/expiry/contract.jsonl) |
-| Sweeper injury scenario | Requested Townsley for Baker. Patterson covered until the game offered the change. Verified Townsley at sweeper and Patterson back at centre-back. | [Request and confirmation](verification/injury/changes.jsonl) · [Position changes](verification/injury/roles.jsonl) · [Readbacks](verification/injury/verified.jsonl) |
-| Sweeper dismissal scenario | Removed Baker from consideration. Cleared Patterson’s old mark, moved him to sweeper and dropped O’Neill into defence. Made no substitution. One opposing player remained free. | [Response](verification/dismissal/actions.jsonl) · [Marking and gap](verification/dismissal/verified.jsonl) |
+![Week 58 table](shots/58-table.png)
 
-The two emergency tests supplied a simulated status to the manager while the Derby game was running. The game still had eleven players. The manager used the real keyboard interface for the changes. The tests verify decisions, commands and readbacks. They cannot establish that the game will expose identical controls after a genuine injury or red card. The unmodified season still needs that observation.
+## The season in five decisions
 
-![Derry City rehearsal, Palace in 5-4-1](verification/derry/01-openXI.png)
+1. [Norwich away](06.md). Coyne and O’Driscoll started. We won with our only shot. The manager should have treated the supply problem as urgent even after a win.
+2. [Everton at home](15.md). A dismissal left an opposing player uncovered. We kept the sweeper and protected Reece’s lead. The League Cup had just ended [on penalties](14.md). [Southampton](23.md) later knocked us out of the FA Cup at the first attempt.
+3. [Tranmere at home](28.md). Walters and Smith scored on their first competitive start together. [Victory at Stoke](30.md) took us fourth at halfway. Our opponents had already taken 80 shots to our 41.
+4. [Odense](41.md). Atkinson finally gave us a specialist sweeper and a rest for Callaway. The central defenders had started 32 consecutive matches. We had filled all 40 places every week and still lacked a credible alternative in a key role.
+5. [Barnsley](49.md), [Watford](50.md) and [Ipswich](52.md). Weller scored in each win. We followed that run with a draw and two defeats, taking just two shots across the [last away game](55.md) and [final home game](56.md).
 
-![Townsley’s instructions](verification/derry/01-free.png)
+## The board decision
 
-## Which decisions run now?
+The board [dismissed the manager in week 58](58.md). The [rule in the engine](https://github.com/diegoami/onenil/blob/4da0cabc0139ad730ce10902107ced9426cc96e0/season/src/week/managers.rs#L191-L218) compares a stored expectation with the current one plus five once the service condition is met. Our [readings](data/board.csv) show 48 stored and 38 current. The counter was 20 and the position byte was 11. Both dismissal conditions held, since 48 exceeds 43 and 11 exceeds 3.
 
-**Recruitment.** The runner fills permitted vacancies, rotates requests across positions and stores each entry card. On the actual wage prompt it opens the skills view again. Each possible job has two core actions and supporting attributes. The comparison records strengths, limitations, changes and named alternatives. The choice of actions is a coaching judgement. There is no four-bar total or fixed age bonus for youth offers.
+With this division’s offset the current value was 49 minus position. Sixth would have yielded 43, enough to survive on equality. Middlesbro had 34 points to our 28. I failed to track that threshold during play. The game now opens with the manager unemployed. I accepted no other job and did not roll back the result.
 
-A comparison with existing deputies alone found no candidates across the 207 previous trials. The added test asks whether any equally young or younger former trialist matched both core actions and beat at least one. A distinctive pair of nonzero skills can justify a chance. Nineteen passed at least one route in a retrospective check, including Harrington and Saddler. This uses the same cohort for comparison and evaluation. It measures the policy’s selectivity only. It cannot predict future success.
+![Week 58 Dismissed](shots/58-Dismissed.png)
 
-**A decision that changed.** In the original season Palace passed on 17-year-old goalkeeper Brockwell. In the rehearsal his stopping and handling were both 8, behind A Patterson’s 10 and 9. None of the twelve other keepers in the comparison matched both and beat one. The manager offered £132 per week and verified acceptance. Mills signed for £198 and Donovan for £200 in this test. [Brockwell’s prompt](verification/expiry/18-expiry.png) · [Skill panel](verification/expiry/18-skills.png) · [Historical trials](../season6/data/trials.csv)
+## All 58 weeks
 
-**Capacity and money.** Listed players still occupy places. The manager protects three rotating trial slots, allows up to £400 weekly per youth, reserves £240,000 for operations and initially sets aside £85,000 for outstanding charges. It budgets for other offers in the same round. These are adjustable club policies. The runner scans both transfer lists and searches every fourth week. Bids, senior renewals, sales, staff and unfamiliar prompts remain supervised. Check commitments at the desk before authorising spending.
+Two points for a win. Scores put Palace first. The ten friendlies and three domestic cup matches are separate from the league. Select a week for the teams, decisions, screens and statement.
 
-**Playing time.** History records actual entries, starts, consecutive starts, energy and fitness. New senior signings enter the opportunity queue within two fixtures and retained trialists within four. These are targets. Injuries, competition for a place and suitable roles can delay a start. The manager reviews overdue cases every four matches. It considers rest after four consecutive starts in competitive selection, sooner in friendlies. It returns surplus under-18s to B when an adult can swap. Trialists can play in friendlies. A substitute request remains uncredited until both names change on the board. The Southampton to Port Vale changes include a formation change as well as rotation.
-
-**Tactics.** The opponent determines whether seven or eight markers are needed. The manager reserves a sweeper, goalkeeper and attacking replacement. It checks the team setting, sweeper, personal orders and targets at kickoff and at watched reviews. Passing, pressing and attacking intent can change while chasing. A coverage gap is recorded separately from an unverified command. In the dismissal rehearsal seven markers covered eight eligible opponents as far as possible. During testing a converted centre-back retained his old mark. The runner now explicitly clears it before moving him back.
-
-## Running and reviewing
-
-Use Python 3 with Pillow, Rust and the [pinned game checkout and game assets](../season6/method.md). Set ONENIL_ROOT to the game checkout and CARGO_TARGET_DIR to an absolute writable build directory. Run from crystal-palace. The Rust [keyboard bridge](manager/bridge7.rs) adds the squad position keys. The [desktop routines](manager/desktop.py) use the archived panel reader and pairing helpers. The runner also imports the [role definitions](../tactics/youth/profiles.py) and [sweeper checks](../tactics/sweeper/policy.py).
-
-```sh
-python -B -m unittest discover -s season7/manager -v
-python -B season7/manager/build.py
-python -B season7/manager/integration.py
-python -B season7/manager/run.py
-```
-
-The first command uses public evidence only. The desktop suite requires the private Palace directory in private/six and the ready, 00 and 17 checkpoints in private/sixth. It rewrites scenario evidence. Results and offered wages can vary. The last command opens the supervised desk in private/seven. Its default advances zero weeks. Use advance() in that session for one week, desk() to inspect a stop and finish() after resolving a settlement prompt. Keep the process open if an exception needs attention. Automatic resume is supported at settled checkpoints only. Keep assertions enabled.
-
-The saved handover SHA-256 before and after the suite was `32821c5acf0c9863f3417742e69e5f0f78865dc593a818122d9273519f2e50a8`. No save files are in the public evidence.
+| Week | Competition | Opponent | Venue | Result | Place | Pts | Funds |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [01](01.md) | Friendly #1 | Derry City | home | 0–0 | — | 0 | £476,072 |
+| [02](02.md) | Friendly #2 | Aalborg | home | 1–0 | — | 0 | £474,503 |
+| [03](03.md) | Friendly #3 | Celtic | home | 0–2 | — | 0 | £475,331 |
+| [04](04.md) | Friendly #4 | Slavia Prague | home | 0–0 | — | 0 | £474,231 |
+| [05](05.md) | League match #1 | Bolton W | home | 0–1 | 15 | 0 | £307,681 |
+| [06](06.md) | League match #2 | Norwich City | away | 1–0 | 9 | 2 | £334,363 |
+| [07](07.md) | League match #3 | Reading | home | 0–0 | 10 | 3 | £347,995 |
+| [08](08.md) | League Cup R#1 | Luton Town | home | 1–0 | 10 | 3 | £398,939 |
+| [09](09.md) | League match #4 | Southend Utd | away | 0–0 | 9 | 4 | £382,841 |
+| [10](10.md) | No match |  |  |  | 9 | 4 | £353,477 |
+| [11](11.md) | League match #5 | Manchester City | home | 0–3 | 12 | 4 | £358,575 |
+| [12](12.md) | No match |  |  |  | 12 | 4 | £366,105 |
+| [13](13.md) | League match #6 | Millwall | away | 0–1 | 15 | 4 | £354,707 |
+| [14](14.md) | League Cup R#2 | Sheffield Wed | home | 0–0 (1–4 pens) | 15 | 4 | £544,403 |
+| [15](15.md) | League match #7 | Everton | home | 1–0 | 11 | 6 | £537,232 |
+| [16](16.md) | League match #8 | Derby County | away | 1–1 | 11 | 7 | £531,436 |
+| [17](17.md) | League match #9 | Coventry City | home | 0–0 | 11 | 8 | £535,108 |
+| [18](18.md) | Friendly | Slavia Prague | home | 0–1 | 11 | 8 | £565,165 |
+| [19](19.md) | League match #10 | Barnsley | away | 0–1 | 13 | 8 | £561,474 |
+| [20](20.md) | Friendly | Malmo | home | 1–1 | 13 | 8 | £552,062 |
+| [21](21.md) | League match #11 | Watford | home | 2–0 | 10 | 10 | £543,539 |
+| [22](22.md) | No match |  |  |  | 10 | 10 | £514,211 |
+| [23](23.md) | FA Cup R#1 | Southampton | home | 0–2 | 10 | 10 | £548,809 |
+| [24](24.md) | League match #12 | Ipswich Town | away | 0–0 | 10 | 11 | £584,317 |
+| [25](25.md) | Friendly | Hibernian | away | 0–3 | 10 | 11 | £353,649 |
+| [26](26.md) | League match #13 | Middlesbro | home | 0–0 | 10 | 12 | £787,889 |
+| [27](27.md) | No match |  |  |  | 10 | 12 | £329,113 |
+| [28](28.md) | League match #14 | Tranmere Rovers | home | 2–0 | 9 | 14 | £326,346 |
+| [29](29.md) | Friendly | Slavia Prague | away | 0–1 | 9 | 14 | £422,718 |
+| [30](30.md) | League match #15 | Stoke City | away | 1–0 | 4 | 16 | £465,831 |
+| [31](31.md) | No match |  |  |  | 4 | 16 | £363,973 |
+| [32](32.md) | League match #16 | Bolton W | away | 0–1 | 6 | 16 | £367,997 |
+| [33](33.md) | No match |  |  |  | 6 | 16 | £339,147 |
+| [34](34.md) | League match #17 | Norwich City | home | 0–1 | 9 | 16 | £355,407 |
+| [35](35.md) | Friendly | Celtic | home | 1–1 | 9 | 16 | £349,911 |
+| [36](36.md) | League match #18 | Reading | away | 1–2 | 9 | 16 | £383,325 |
+| [37](37.md) | No match |  |  |  | 9 | 16 | £354,499 |
+| [38](38.md) | League match #19 | Southend Utd | home | 1–0 | 9 | 18 | £351,640 |
+| [39](39.md) | No match |  |  |  | 9 | 18 | £322,814 |
+| [40](40.md) | League match #20 | Manchester City | away | 0–2 | 9 | 18 | £571,038 |
+| [41](41.md) | Friendly | Odense | away | 0–2 | 9 | 18 | £338,214 |
+| [42](42.md) | League match #21 | Millwall | home | 0–1 | 12 | 18 | £377,668 |
+| [43](43.md) | No match |  |  |  | 12 | 18 | £349,954 |
+| [44](44.md) | League match #22 | Everton | away | 0–0 | 13 | 19 | £374,657 |
+| [45](45.md) | League match #23 | Derby County | home | 1–0 | 13 | 21 | £367,539 |
+| [46](46.md) | No match |  |  |  | 13 | 21 | £339,817 |
+| [47](47.md) | League match #24 | Coventry City | away | 0–1 | 13 | 21 | £336,100 |
+| [48](48.md) | No match |  |  |  | 13 | 21 | £344,386 |
+| [49](49.md) | League match #25 | Barnsley | home | 2–1 | 11 | 23 | £319,923 |
+| [50](50.md) | League match #26 | Watford | away | 1–0 | 11 | 25 | £301,408 |
+| [51](51.md) | No match |  |  |  | 11 | 25 | £273,730 |
+| [52](52.md) | League match #27 | Ipswich Town | home | 2–1 | 9 | 27 | £270,537 |
+| [53](53.md) | No match |  |  |  | 9 | 27 | £242,851 |
+| [54](54.md) | League match #28 | Middlesbro | away | 0–0 | 10 | 28 | £285,579 |
+| [55](55.md) | League match #29 | Tranmere Rovers | away | 0–1 | 10 | 28 | £505,121 |
+| [56](56.md) | League match #30 | Stoke City | home | 0–1 | 11 | 28 | £509,025 |
+| [57](57.md) | No match |  |  |  | 11 | 28 | £482,503 |
+| [58](58.md) | No match |  |  |  | 11 | 28 | £549,643 |

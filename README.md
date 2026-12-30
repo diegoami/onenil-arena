@@ -1,6 +1,10 @@
 # One-Nil Arena
 
-[**Crystal Palace · Season seven manager and five desktop checks**](crystal-palace/season7/README.md) · [Rotation audit](crystal-palace/tactics/rotation/README.md)
+[**Crystal Palace · 2000/01 · Division One**](crystal-palace/season7/README.md) · [Squad and transfers](crystal-palace/season7/club.md) · [Tactical findings](crystal-palace/season7/tactics.md) · [Board decision](crystal-palace/season7/58.md)
+
+11th · 28 points · 16 scored and 19 conceded · Dismissed in week 58
+
+[**Crystal Palace · Season seven manager and five desktop checks**](crystal-palace/season7/verification.md) · [Rotation audit](crystal-palace/tactics/rotation/README.md)
 
 [**Crystal Palace · 2000/01 free sweeper rehearsal**](crystal-palace/tactics/sweeper/README.md) · [Current manager plan](crystal-palace/journal/policy.md)
 

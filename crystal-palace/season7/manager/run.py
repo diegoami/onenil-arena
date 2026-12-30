@@ -240,6 +240,10 @@ def prepare():
         due=book["due"],
     )
     if not Z[13][2:17].strip(" -"):
+        go(15)
+        if "√" in z[7]:
+            key("ae","unwatch")
+        back()
         move_to_b()
         return False
     go(15)
@@ -249,7 +253,7 @@ def prepare():
     assert scanclub()
     friendly = "Friendly" in Z[21]
     shape = formation(row[73] for row in scout[1:12])
-    allow_overlap = False
+    allow_overlap = n >= 38 and "w" not in [r[73] for r in scout[1:12]]
     xi, reserves, reason = select(L, book, shape, friendly, reviews())
     plans = [
         (next(k for k, v in xi.items() if v == "¢"), reserves[2]),

@@ -1,0 +1,146 @@
+week,name,role,age,job,comparison,profile,improved,reason,outcome
+2,S Robinson,goalkeeper,17,shot stopper,A Patterson,"stopping 4, handling 3, one_on_one 3, kicking 3, penalty_stopping 3",stopping,review only,no credible role yet
+2,K Sunderland,sweeper,16,free sweeper,P Townsley,"clearing 4, blocking 5, tackling 4, jumping 2, short 4, long 3",blocking,review only,no credible role yet
+2,O Young,centre back,16,free sweeper,P Townsley,"clearing 5, blocking 5, tackling 6, jumping 5, short 3, long 3",—,review only,no credible role yet
+2,F Martin,right back,17,wide marker,A Forrai,"marking 2, tackling 3, blocking 3, crossing 3, short 2",tackling,review only,no credible role yet
+2,J Terry,right midfield,15,wide marker,A Forrai,"marking 4, tackling 4, blocking 4, crossing 4, short 4",blocking,review only,no credible role yet
+2,D Hayes,centre forward,15,aerial outlet,T Bussell,"jumping 1, heading_accuracy 4, heading_power 2, space 5, touch 4",—,review only,no credible role yet
+2,B Powell,left back,16,wide marker,A Forrai,"marking 4, tackling 4, blocking 4, crossing 0, short 2",—,review only,no credible role yet
+2,V Clifford,striker,15,aerial outlet,T Bussell,"jumping 2, heading_accuracy 4, heading_power 4, space 5, touch 5",space,review only,no credible role yet
+4,I Lee,defensive midfield,17,central marker,M Kanerva,"marking 4, tackling 5, blocking 3, jumping 3, clearing 3",—,review only,no credible role yet
+4,F Hynes,central midfield,17,screen,R Mills,"marking 5, tackling 5, blocking 3, short 6, long 5",marking,review only,no credible role yet
+4,G Wadstaff,left midfield,16,wide marker,A Forrai,"marking 5, tackling 4, blocking 3, crossing 5, short 4",marking,review only,no credible role yet
+4,I Fitton,forward midfield,17,supplier,J O'Neill,"short 4, touch 5, long 3, space 3, dribbling 6",dribbling,review only,no credible role yet
+4,V Hainsworth,left winger,17,wide outlet,A Forrai,"crossing 6, dribbling 6, space 3, touch 3, short 3",—,review only,no credible role yet
+4,R Crocker,right winger,16,wide outlet,A Forrai,"crossing 7, dribbling 7, space 3, touch 6, short 5","crossing, dribbling",review only,no credible role yet
+4,B Cameron,sweeper,15,free sweeper,P Townsley,"clearing 4, blocking 4, tackling 4, jumping 2, short 2, long 4","clearing, tackling",review only,no credible role yet
+4,J Goodwin,centre back,15,free sweeper,P Townsley,"clearing 7, blocking 7, tackling 7, jumping 6, short 4, long 4",—,review only,no credible role yet
+6,R Lord,goalkeeper,17,shot stopper,S Coyne,"stopping 6, handling 5, one_on_one 5, kicking 5, penalty_stopping 5",—,review only,no credible role yet
+6,C Kent,left back,15,wide marker,A Forrai,"marking 4, tackling 4, blocking 4, crossing 4, short 2",crossing,review only,no credible role yet
+6,I Popham,right back,17,wide marker,A Forrai,"marking 4, tackling 3, blocking 2, crossing 4, short 1",marking,review only,no credible role yet
+6,M Limbert,centre forward,17,aerial outlet,T Bussell,"jumping 2, heading_accuracy 5, heading_power 4, space 5, touch 5",heading_power,review only,no credible role yet
+6,M Lewis,striker,16,aerial outlet,T Bussell,"jumping 1, heading_accuracy 2, heading_power 2, space 3, touch 3",—,review only,no credible role yet
+6,O Cunniffe,right midfield,16,wide marker,A Forrai,"marking 4, tackling 4, blocking 3, crossing 5, short 4","blocking, crossing",review only,no credible role yet
+6,T Grace,left midfield,15,wide marker,A Forrai,"marking 3, tackling 3, blocking 2, crossing 3, short 3",—,review only,no credible role yet
+8,A Dawson,defensive midfield,17,central marker,M Kanerva,"marking 7, tackling 7, blocking 6, jumping 3, clearing 4",marking,review only,no credible role yet
+8,D Williamson,central midfield,17,screen,R Mills,"marking 6, tackling 7, blocking 6, short 9, long 9",long,review only,no credible role yet
+8,S Stay,forward midfield,16,supplier,J O'Neill,"short 3, touch 3, long 2, space 3, dribbling 3",—,review only,no credible role yet
+8,C Woodhall,left winger,15,wide outlet,R Pitcher,"crossing 3, dribbling 4, space 2, touch 3, short 3",dribbling,review only,no credible role yet
+8,R Garvey,right winger,16,wide outlet,R Pitcher,"crossing 7, dribbling 8, space 4, touch 7, short 6",—,review only,no credible role yet
+8,D Bell,sweeper,17,free sweeper,M Kanerva,"clearing 3, blocking 5, tackling 6, jumping 3, short 5, long 5","tackling, jumping",review only,no credible role yet
+8,F Harris,centre back,17,free sweeper,M Kanerva,"clearing 4, blocking 3, tackling 4, jumping 3, short 2, long 5",long,review only,no credible role yet
+10,T Tovey,goalkeeper,17,shot stopper,S Coyne,"stopping 5, handling 4, one_on_one 4, kicking 4, penalty_stopping 4",stopping,review only,no credible role yet
+10,F Bowder,left back,17,wide marker,A Forrai,"marking 4, tackling 4, blocking 3, crossing 5, short 3",—,review only,no credible role yet
+10,R Grace,right back,16,wide marker,A Forrai,"marking 3, tackling 4, blocking 3, crossing 3, short 4",—,review only,no credible role yet
+10,F Frankum,centre forward,17,aerial outlet,T Bussell,"jumping 1, heading_accuracy 5, heading_power 3, space 6, touch 5",—,review only,no credible role yet
+10,M Sorvel,striker,16,aerial outlet,T Bussell,"jumping 1, heading_accuracy 1, heading_power 1, space 2, touch 2",—,review only,no credible role yet
+10,A Houghton,right midfield,16,wide marker,A Forrai,"marking 7, tackling 9, blocking 5, crossing 5, short 10",—,distinctive pair among same-age or younger trials,Signed £194
+10,F Arthur,left midfield,16,wide marker,A Forrai,"marking 4, tackling 4, blocking 4, crossing 5, short 3",—,review only,no credible role yet
+12,I John,defensive midfield,16,central marker,M Kanerva,"marking 6, tackling 6, blocking 4, jumping 3, clearing 3",—,review only,no credible role yet
+12,J Howard,central midfield,15,screen,R Mills,"marking 4, tackling 4, blocking 3, short 5, long 5",marking,review only,no credible role yet
+12,E Rushton,forward midfield,16,supplier,J O'Neill,"short 6, touch 6, long 6, space 4, dribbling 7",—,review only,no credible role yet
+12,V Hills,left winger,16,wide outlet,R Pitcher,"crossing 4, dribbling 5, space 3, touch 4, short 4",—,review only,no credible role yet
+12,D Duberry,right winger,15,wide outlet,R Pitcher,"crossing 4, dribbling 4, space 3, touch 4, short 3","space, touch",review only,no credible role yet
+12,C Merrick,sweeper,17,free sweeper,M Kanerva,"clearing 8, blocking 7, tackling 8, jumping 4, short 8, long 9",long,review only,no credible role yet
+14,C Sheriff,goalkeeper,17,shot stopper,S Coyne,"stopping 3, handling 3, one_on_one 3, kicking 3, penalty_stopping 3",—,review only,no credible role yet
+14,K Richard,centre back,16,free sweeper,M Kanerva,"clearing 5, blocking 5, tackling 6, jumping 3, short 5, long 6",—,review only,no credible role yet
+14,G Nguyen,left back,15,wide marker,A Forrai,"marking 5, tackling 5, blocking 4, crossing 6, short 2",tackling,review only,no credible role yet
+14,K Palfrey,right back,16,wide marker,A Forrai,"marking 5, tackling 4, blocking 4, crossing 5, short 2",—,review only,no credible role yet
+14,W Rogers,centre forward,15,aerial outlet,T Bussell,"jumping 1, heading_accuracy 4, heading_power 2, space 5, touch 5",space,review only,no credible role yet
+14,K Wills,striker,16,aerial outlet,T Bussell,"jumping 1, heading_accuracy 3, heading_power 2, space 3, touch 4","heading_accuracy, space",review only,no credible role yet
+15,E Primus,right midfield,15,wide marker,A Forrai,"marking 5, tackling 5, blocking 4, crossing 5, short 5",—,review only,no credible role yet
+16,T De Sousa,defensive midfield,16,central marker,P Townsley,"marking 5, tackling 5, blocking 4, jumping 4, clearing 5",clearing,review only,no credible role yet
+16,A Sturgess,central midfield,15,screen,R Mills,"marking 6, tackling 7, blocking 5, short 6, long 6",—,review only,no credible role yet
+16,W Newton,left midfield,15,wide marker,A Forrai,"marking 6, tackling 5, blocking 5, crossing 6, short 3",—,review only,no credible role yet
+16,P Christie,forward midfield,17,supplier,J O'Neill,"short 6, touch 5, long 3, space 5, dribbling 5","short, space",review only,no credible role yet
+16,L Daniel,left winger,15,wide outlet,R Pitcher,"crossing 5, dribbling 4, space 2, touch 3, short 4",—,review only,no credible role yet
+16,M Cleary,right winger,17,wide outlet,R Pitcher,"crossing 5, dribbling 6, space 3, touch 5, short 5",dribbling,review only,no credible role yet
+17,S Pemberton,sweeper,15,free sweeper,M Kanerva,"clearing 5, blocking 5, tackling 4, jumping 2, short 4, long 4",clearing,review only,no credible role yet
+18,R Hill,striker,15,aerial outlet,T Bussell,"jumping 5, heading_accuracy 7, heading_power 7, space 6, touch 6",—,distinctive pair among same-age or younger trials,Signed £116
+18,P Speake,goalkeeper,17,shot stopper,S Coyne,"stopping 4, handling 4, one_on_one 4, kicking 4, penalty_stopping 4",—,review only,no credible role yet
+18,B Eliot,centre back,17,free sweeper,M Kanerva,"clearing 7, blocking 7, tackling 8, jumping 4, short 7, long 8",—,review only,no credible role yet
+18,J Sullivan,left back,16,wide marker,A Forrai,"marking 5, tackling 5, blocking 4, crossing 6, short 2","tackling, crossing",review only,no credible role yet
+18,C Keepin,right back,17,wide marker,A Forrai,"marking 5, tackling 5, blocking 4, crossing 5, short 2","marking, tackling",review only,no credible role yet
+18,K Wiggans,centre forward,16,aerial outlet,T Bussell,"jumping 4, heading_accuracy 2, heading_power 5, space 4, touch 3",space,review only,no credible role yet
+19,N Duberry,right midfield,16,wide marker,A Forrai,"marking 5, tackling 4, blocking 3, crossing 5, short 4","marking, crossing",review only,no credible role yet
+20,F Crossey,defensive midfield,15,central marker,P Townsley,"marking 9, tackling 9, blocking 7, jumping 4, clearing 4",marking,distinctive pair among same-age or younger trials,Signed £164
+20,P Greenhalgh,central midfield,17,screen,R Mills,"marking 3, tackling 5, blocking 3, short 5, long 5",—,review only,no credible role yet
+20,F Howard,left midfield,17,wide marker,A Forrai,"marking 3, tackling 2, blocking 3, crossing 6, short 5",—,review only,no credible role yet
+20,K Parsons,forward midfield,17,supplier,J O'Neill,"short 10, touch 9, long 5, space 9, dribbling 9",space,distinctive pair among same-age or younger trials,Signed £192
+20,F Thomson,left winger,17,wide outlet,R Pitcher,"crossing 3, dribbling 5, space 5, touch 5, short 4","dribbling, space, touch",review only,no credible role yet
+21,G Ivers,right winger,17,wide outlet,R Pitcher,"crossing 3, dribbling 4, space 2, touch 3, short 3",dribbling,review only,no credible role yet
+22,E McQuillan,goalkeeper,17,shot stopper,S Coyne,"stopping 2, handling 2, one_on_one 2, kicking 2, penalty_stopping 2",—,review only,no credible role yet
+22,L Simmonds,sweeper,15,free sweeper,M Kanerva,"clearing 4, blocking 4, tackling 5, jumping 3, short 4, long 5",—,review only,no credible role yet
+22,S Stay,centre back,15,free sweeper,M Kanerva,"clearing 4, blocking 4, tackling 5, jumping 3, short 3, long 5","tackling, short",review only,no credible role yet
+23,W Farrow,centre forward,15,aerial outlet,T Bussell,"jumping 1, heading_accuracy 3, heading_power 2, space 3, touch 3",—,review only,no credible role yet
+24,J Merrick,left back,17,wide marker,A Forrai,"marking 7, tackling 6, blocking 6, crossing 4, short 5",—,review only,no credible role yet
+24,B McCluskey,right back,15,wide marker,A Forrai,"marking 6, tackling 6, blocking 5, crossing 7, short 4",—,review only,no credible role yet
+24,W Proudfoot,striker,16,aerial outlet,T Bussell,"jumping 2, heading_accuracy 6, heading_power 4, space 6, touch 6","jumping, heading_power",review only,no credible role yet
+25,O Nguyen,right midfield,15,wide marker,A Forrai,"marking 6, tackling 5, blocking 3, crossing 6, short 5",—,review only,no credible role yet
+26,E Lewis,defensive midfield,17,central marker,P Townsley,"marking 4, tackling 5, blocking 3, jumping 2, clearing 2",tackling,review only,no credible role yet
+26,T Pell,left midfield,16,wide marker,A Forrai,"marking 5, tackling 5, blocking 4, crossing 5, short 5","tackling, short",review only,no credible role yet
+27,N Ashley,central midfield,15,screen,R Mills,"marking 5, tackling 4, blocking 3, short 4, long 4",marking,review only,no credible role yet
+27,F Thorpe,forward midfield,16,supplier,J O'Neill,"short 3, touch 3, long 2, space 2, dribbling 4","space, dribbling",review only,no credible role yet
+28,R Limbert,left winger,16,wide outlet,A Forrai,"crossing 5, dribbling 5, space 3, touch 5, short 4",—,review only,no credible role yet
+29,F Tripp,sweeper,15,free sweeper,M Kanerva,"clearing 4, blocking 4, tackling 5, jumping 3, short 5, long 5",short,review only,no credible role yet
+29,J Woan,right winger,15,wide outlet,A Forrai,"crossing 2, dribbling 5, space 4, touch 4, short 5",dribbling,review only,no credible role yet
+30,V Goodwin,centre back,16,free sweeper,M Kanerva,"clearing 4, blocking 4, tackling 4, jumping 4, short 2, long 2",—,review only,no credible role yet
+30,B Duncan,goalkeeper,17,shot stopper,S Coyne,"stopping 6, handling 6, one_on_one 5, kicking 6, penalty_stopping 6","stopping, kicking",review only,no credible role yet
+31,R Butcher,right back,17,wide marker,A Forrai,"marking 8, tackling 7, blocking 6, crossing 8, short 4",—,review only,no credible role yet
+31,M Baddeley,centre forward,17,aerial outlet,T Bussell,"jumping 6, heading_accuracy 5, heading_power 6, space 4, touch 3",touch,review only,no credible role yet
+32,R Hayes,left back,16,wide marker,A Forrai,"marking 3, tackling 4, blocking 4, crossing 4, short 3",—,review only,no credible role yet
+32,K Martin,striker,17,aerial outlet,T Bussell,"jumping 0, heading_accuracy 5, heading_power 4, space 5, touch 7","heading_accuracy, heading_power, touch",review only,no credible role yet
+33,J Chatfield,left midfield,17,wide marker,A Forrai,"marking 8, tackling 7, blocking 6, crossing 8, short 7",—,review only,no credible role yet
+33,N Norman,right midfield,17,wide marker,A Forrai,"marking 4, tackling 3, blocking 2, crossing 4, short 3",—,review only,no credible role yet
+34,D Neil,defensive midfield,17,central marker,P Townsley,"marking 3, tackling 3, blocking 2, jumping 2, clearing 2",clearing,review only,no credible role yet
+34,R Benjamin,central midfield,17,screen,R Mills,"marking 3, tackling 3, blocking 2, short 4, long 4","marking, long",review only,no credible role yet
+35,I Pashen,forward midfield,16,supplier,J O'Neill,"short 6, touch 7, long 4, space 7, dribbling 6","touch, space",review only,no credible role yet
+35,N Stewart,left winger,15,wide outlet,A Forrai,"crossing 6, dribbling 7, space 4, touch 6, short 5","dribbling, space",review only,no credible role yet
+36,J Thomas,right winger,16,wide outlet,A Forrai,"crossing 5, dribbling 5, space 6, touch 5, short 5",crossing,review only,no credible role yet
+36,B Hilton,sweeper,16,free sweeper,M Kanerva,"clearing 5, blocking 4, tackling 5, jumping 5, short 2, long 2",clearing,review only,no credible role yet
+37,K Carey,goalkeeper,17,shot stopper,S Coyne,"stopping 6, handling 7, one_on_one 6, kicking 6, penalty_stopping 6",—,review only,no credible role yet
+37,E Blacow,centre back,17,free sweeper,M Kanerva,"clearing 5, blocking 5, tackling 6, jumping 6, short 4, long 4",—,review only,no credible role yet
+38,G Merrick,centre forward,17,aerial outlet,T Bussell,"jumping 6, heading_accuracy 6, heading_power 7, space 6, touch 6",—,review only,no credible role yet
+38,M Stevenson,right back,15,wide marker,A Forrai,"marking 3, tackling 2, blocking 2, crossing 3, short 2",—,review only,no credible role yet
+39,M Newton,left back,17,wide marker,A Forrai,"marking 6, tackling 6, blocking 6, crossing 7, short 4","marking, tackling, blocking, crossing",review only,no credible role yet
+39,V Rowe,striker,17,aerial outlet,T Bussell,"jumping 1, heading_accuracy 4, heading_power 2, space 5, touch 4",—,review only,no credible role yet
+40,R Holder,right midfield,17,wide marker,A Forrai,"marking 6, tackling 6, blocking 4, crossing 3, short 6",—,review only,no credible role yet
+40,W McDonald,left midfield,16,wide marker,A Forrai,"marking 3, tackling 3, blocking 3, crossing 4, short 2",—,review only,no credible role yet
+41,R Impey,defensive midfield,17,central marker,P Townsley,"marking 3, tackling 3, blocking 2, jumping 1, clearing 2","marking, clearing",review only,no credible role yet
+41,B Palfrey,central midfield,16,screen,R Mills,"marking 5, tackling 5, blocking 3, short 5, long 4",short,review only,no credible role yet
+41,V Lord,forward midfield,17,supplier,J O'Neill,"short 3, touch 3, long 3, space 2, dribbling 4",long,review only,no credible role yet
+42,W Giles,left winger,16,wide outlet,A Forrai,"crossing 4, dribbling 4, space 2, touch 5, short 4","touch, short",review only,no credible role yet
+43,M Elam,sweeper,15,free sweeper,M Kanerva,"clearing 2, blocking 2, tackling 2, jumping 1, short 2, long 2",—,review only,no credible role yet
+43,P McIlhargey,centre back,16,free sweeper,M Kanerva,"clearing 8, blocking 7, tackling 8, jumping 8, short 4, long 4",clearing,review only,no credible role yet
+43,L Unsworth,right winger,15,wide outlet,A Forrai,"crossing 2, dribbling 3, space 4, touch 3, short 3","space, short",review only,no credible role yet
+44,V McDonald,goalkeeper,17,shot stopper,S Coyne,"stopping 5, handling 5, one_on_one 5, kicking 5, penalty_stopping 4","handling, one_on_one, kicking",review only,no credible role yet
+45,L Tuck,left back,17,wide marker,A Forrai,"marking 7, tackling 6, blocking 6, crossing 8, short 5","blocking, crossing, short",review only,no credible role yet
+45,K Colgan,right back,15,wide marker,A Forrai,"marking 3, tackling 3, blocking 3, crossing 4, short 2",crossing,review only,no credible role yet
+45,M Cox,centre forward,17,aerial outlet,T Bussell,"jumping 2, heading_accuracy 3, heading_power 2, space 5, touch 5",heading_accuracy,review only,no credible role yet
+46,D Payne,striker,16,aerial outlet,T Bussell,"jumping 1, heading_accuracy 6, heading_power 3, space 6, touch 5",—,review only,no credible role yet
+47,O Benjamin,defensive midfield,15,central marker,P Townsley,"marking 7, tackling 6, blocking 5, jumping 4, clearing 6",—,review only,no credible role yet
+47,K Bourne,left midfield,16,wide marker,A Forrai,"marking 3, tackling 3, blocking 2, crossing 3, short 3",—,review only,no credible role yet
+47,F Rowe,right midfield,15,wide marker,A Forrai,"marking 4, tackling 4, blocking 3, crossing 5, short 4",crossing,review only,no credible role yet
+48,L Appaih,central midfield,16,screen,R Mills,"marking 6, tackling 5, blocking 5, short 5, long 5",blocking,review only,no credible role yet
+49,E Simmonds,forward midfield,16,supplier,J O'Neill,"short 6, touch 5, long 4, space 6, dribbling 4",—,review only,no credible role yet
+49,S Pilgrim,left winger,16,wide outlet,A Forrai,"crossing 6, dribbling 7, space 7, touch 7, short 6",—,review only,no credible role yet
+49,I Crews,right winger,16,wide outlet,A Forrai,"crossing 5, dribbling 4, space 2, touch 3, short 4",—,review only,no credible role yet
+50,T Blake,sweeper,17,free sweeper,M Kanerva,"clearing 6, blocking 6, tackling 6, jumping 5, short 3, long 6",—,review only,no credible role yet
+51,J Birkman,goalkeeper,17,shot stopper,A Patterson,"stopping 3, handling 3, one_on_one 3, kicking 3, penalty_stopping 3",penalty_stopping,review only,no credible role yet
+51,P Cunniffe,centre back,16,free sweeper,M Kanerva,"clearing 4, blocking 3, tackling 4, jumping 2, short 4, long 4",—,review only,no credible role yet
+51,G Butcher,centre forward,17,aerial outlet,T Bussell,"jumping 2, heading_accuracy 2, heading_power 2, space 4, touch 4",—,review only,no credible role yet
+52,T Bradley,right back,16,wide marker,A Forrai,"marking 6, tackling 6, blocking 5, crossing 7, short 4",—,review only,no credible role yet
+53,W Bickley,left back,15,wide marker,A Forrai,"marking 5, tackling 4, blocking 4, crossing 5, short 2",—,review only,no credible role yet
+53,A Grenaud,right midfield,16,wide marker,A Forrai,"marking 2, tackling 2, blocking 1, crossing 1, short 3",—,review only,no credible role yet
+53,H Norman,striker,15,aerial outlet,T Bussell,"jumping 0, heading_accuracy 3, heading_power 1, space 3, touch 3",—,review only,no credible role yet
+54,I Bailey,left midfield,17,wide marker,A Forrai,"marking 3, tackling 3, blocking 2, crossing 3, short 3",—,review only,no credible role yet
+55,N Nash,defensive midfield,17,central marker,P Townsley,"marking 7, tackling 6, blocking 7, jumping 3, clearing 3",—,review only,no credible role yet
+55,B Morton,central midfield,16,screen,R Mills,"marking 7, tackling 7, blocking 6, short 8, long 7",marking,review only,no credible role yet
+55,S Upton,forward midfield,16,supplier,J O'Neill,"short 3, touch 4, long 2, space 2, dribbling 4",—,review only,no credible role yet
+56,W Mangan,left winger,17,wide outlet,A Forrai,"crossing 7, dribbling 7, space 4, touch 6, short 5",crossing,review only,no credible role yet
+56,N Howard,right winger,16,wide outlet,A Forrai,"crossing 5, dribbling 6, space 3, touch 5, short 5",—,review only,no credible role yet
+57,E Fairclough,goalkeeper,17,shot stopper,A Patterson,"stopping 5, handling 4, one_on_one 4, kicking 4, penalty_stopping 4",—,review only,no credible role yet
+57,D Rowatt,sweeper,15,free sweeper,M Kanerva,"clearing 7, blocking 6, tackling 8, jumping 7, short 3, long 3",—,review only,no credible role yet
+57,F Faulkner,centre back,17,free sweeper,M Kanerva,"clearing 5, blocking 5, tackling 6, jumping 6, short 4, long 4","jumping, short, long",review only,no credible role yet
+58,P Livesey,centre forward,16,aerial outlet,T Bussell,"jumping 5, heading_accuracy 4, heading_power 5, space 4, touch 4",—,review only,no credible role yet
+58,R Pitts,right back,16,wide marker,A Forrai,"marking 6, tackling 5, blocking 5, crossing 7, short 3",—,review only,no credible role yet

@@ -2,6 +2,12 @@
 
 # First manager for onenil-arena
 
+## After the 2000/01 dismissal
+
+[Season seven](../season7/README.md) · [Board rule and priorities](../season7/policy.md) · [Rotation and finance](../season7/club.md)
+
+The saved manager is unemployed. At any future appointment, read the board threshold before setting development targets. Review the gap to the safe position alongside goals, shots and rotation every four games. Reserve a deputy for each central role and a real playing opportunity for each retained prospect. Palace filled all 40 pre-week places yet Townsley still started every game. Keep the sweeper free and test whether the forwards receive service away from home.
+
 ## Opponent-specific selection and marking
 
 [Two-sided marking experiment](../tactics/counters/README.md)

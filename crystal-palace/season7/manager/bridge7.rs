@@ -12,9 +12,11 @@ fn main() {
     .unwrap();
     for line in std::io::stdin().lines() {
         let line = line.unwrap();
-        for ch in line.chars() {
+        for (index, ch) in line.chars().enumerate() {
             if ch == '.' {
-                a.update();
+                if index % 32 == 0 {
+                    a.update();
+                }
                 a.controller.tick();
                 continue;
             }
