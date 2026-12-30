@@ -106,3 +106,5 @@ Palace’s score comes first. The Wolves score excludes the shootout. W58 report
 **Reloaded · Honved Kispest next**
 
 ![Reloaded · Honved Kispest next](shots/58-ready.png)
+
+[Continue to 1997/98](../season4/README.md)

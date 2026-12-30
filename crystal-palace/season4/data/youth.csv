@@ -1,0 +1,15 @@
+name,age,role,cells,competitive,friendly_estimate,goals,outcome
+H Adams,17,centre back,32 → 32,1,0,0,Released
+C Jackson,17,right midfield,41 → 41,1,1,0,Senior
+W Caig,17,centre forward,27 → 28,0,1,0,Released
+K Mulville,16,right back,40 → 43,1,1,0,Youth
+P Townsley,16,sweeper,41 → 45,1,1,0,Youth
+F Tripp,17,sweeper,32 → 32,2,0,0,Released
+C Callaway,16,centre back,44 → 49,2,2,0,Youth
+K Holder,17,defensive midfield,24 → 27,0,0,0,Released
+A Pick,15,central midfield,35 → 41,1,0,0,Youth
+O Vernon,17,left winger,41 → 42,1,2,0,Senior
+P Gregg,16,striker,36 → 38,1,0,0,Youth
+P Myers,16,defensive midfield,36 → 36,0,0,0,Youth
+M Nugent,17,right winger,35 → 35,2,0,0,Released
+B Mullen,15,centre forward,34 → 43,1,0,0,Youth

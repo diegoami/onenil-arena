@@ -1,5 +1,9 @@
 # One-Nil Arena
 
+[**Crystal Palace · 1997/98 Premier League**](crystal-palace/season4/README.md) · [Club ledger](crystal-palace/season4/club.md) · [Manager plan](crystal-palace/season4/policy.md) · [Offline journal](https://github.com/diegoami/onenil-arena/raw/refs/heads/main/crystal-palace/Palace-1997-98.html)
+
+15th · 16 points · Relegated to Division One · 58 weeks and 43 fixtures
+
 [**Crystal Palace · 1996/97 Premier League walkthrough**](crystal-palace/season3/README.md) · [Mechanics audit](crystal-palace/season3/audit.md) · [Updated manager plan](crystal-palace/season3/policy.md)
 
 Ninth · 33 points · 42 fixtures · [Transfers and development](crystal-palace/season3/club.md) · [Offline HTML](https://github.com/diegoami/onenil-arena/raw/refs/heads/main/crystal-palace/Palace-1996-97.html) · [Evidence ZIP](https://github.com/diegoami/onenil-arena/raw/refs/heads/main/crystal-palace/Palace-1996-97.zip)

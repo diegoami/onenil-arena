@@ -2,6 +2,19 @@
 
 # First manager for onenil-arena
 
+## After 1997/98 · Division One priorities
+
+[Season review](https://github.com/diegoami/onenil-arena/blob/main/crystal-palace/season4/club.md) · [Rollover](https://github.com/diegoami/onenil-arena/blob/main/crystal-palace/season4/58.md)
+
+These rules supersede conflicting older advice below.
+
+1. Begin with £273,447 and reserve £22,200 for Vernon and Jackson. Check the first statement. Price Martyn, Pitcher and Gostic before bidding. With almost no surplus above the £230k buffer, inspect the expired Bellamy and Sheppard listings first. Preserve three keepers until there is cover. Recheck all staff grades and wages before the first advance.
+2. Compare the regular, deputy and best prospect in every position. Give Baker and Jones a real run alongside experienced players. Check Martyn’s energy before Bolton. Start Townsley and Callaway on different dates. Give Myers a friendly half and log the next chance for Pick, Mullen, Gregg and Mulville. Review at four-match intervals. If a retained prospect has no appearances, assign a fixture or explain why another player should get that place. Use B between opportunities for under-18s. Keep 39–40 places occupied including trials, leaving room at expiry for deals.
+3. Before buying, name the player displaced and the first three suitable fixtures. If there is no immediate role, calculate the cost of waiting and compare the market again. Check domestic and foreign listings, then search when neither meets the need. Prefer young bargains. Use older cover only for a documented shortfall. No expensive reserve without an injury or succession plan.
+4. Test interest in Pitcher only after checking Lynch’s fitness and Mulville’s development. Record value, weeks, wage, role loss and a named reinvestment. For a fit prime starter demand at least 120% of value and funded cover. Reprice at short expiry. A listing is reversible before acceptance. A weak bid is a reason to hold if renewal is viable.
+5. Put one defensive and one attacking option beside the reserve keeper. Check actual positions after sorting. In a one-goal game protect the spine. Use starts with senior cover to develop players when two-goal leads are rare. Watch one fixture with a settled defence. At a live pause allow the screen to update after each key, confirm both names on the actual team sheet, then log the event. An attempted substitution is not an appearance.
+6. Review goals conceded, chances, injuries and points every four league games. In a slump change one tactical dimension at a time and inspect personal overrides. Recalculate reachable places using two points for a win. Distinguish tactics from changes forced by fitness or suspensions.
+
 ## Premier League revision · decisions before season three
 
 [Management audit and code references](../season3/audit.md)

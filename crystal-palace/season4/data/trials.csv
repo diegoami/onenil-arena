@@ -1,0 +1,82 @@
+name,entry,decision,role,age,entry_cells,wage,competitive,friendly_estimate,pre_birthday_cells,outcome
+E Street,1,2,centre back,15,14,0,0,0,,declined
+K Mulville,1,2,right back,16,40,220,1,1,43,youth
+T Metcalf,1,2,left midfield,15,13,0,0,0,,declined
+M Gary,1,2,left winger,17,20,0,0,0,,declined
+A Collins,1,2,striker,15,16,0,0,0,,declined
+B Fist,1,2,central midfield,16,14,0,0,0,,declined
+F Butcher,3,4,goalkeeper,17,12,0,0,0,,declined
+N Simmonds,3,4,forward midfield,15,8,0,0,0,,declined
+T Mckechnie,3,4,defensive midfield,16,26,0,0,0,,declined
+V Crocker,3,4,left winger,17,26,0,0,0,,declined
+I Garvey,3,4,sweeper,17,20,0,0,0,,declined
+D Semark,5,6,sweeper,15,22,0,0,0,,declined
+F Giles,5,6,central midfield,16,27,0,0,0,,declined
+A Bennett,5,6,right winger,16,16,0,0,0,,declined
+L Payne,5,6,centre back,17,21,0,0,0,,declined
+P Wills,5,6,left midfield,16,15,0,0,0,,declined
+N Grenaud,7,8,left midfield,16,16,0,0,0,,declined
+N Sakala,7,8,centre forward,17,13,0,0,0,,declined
+B Nash,7,8,left back,16,32,0,0,0,,declined
+J Denny,7,8,right midfield,16,19,0,0,0,,declined
+I Westlake,7,8,striker,15,11,0,0,0,,declined
+R Bufton,9,10,right back,16,9,0,0,0,,declined
+P Pope,9,10,striker,17,12,0,0,0,,declined
+R Primus,9,10,forward midfield,15,21,0,0,0,,declined
+W Barnes,9,10,goalkeeper,17,16,0,0,0,,declined
+G Barfoot,9,10,defensive midfield,17,18,0,0,0,,declined
+E Wall,11,12,defensive midfield,17,22,0,0,0,,declined
+D Fleming,11,12,left winger,15,21,0,0,0,,declined
+K Hickton,11,12,sweeper,16,12,0,0,0,,declined
+I Booth,11,12,central midfield,17,19,0,0,0,,declined
+O Goodwin,11,12,right winger,17,22,0,0,0,,declined
+O Chadwick,13,14,centre back,16,15,0,0,0,,declined
+A Rickerby,13,14,right winger,16,11,0,0,0,,declined
+V Stuttard,13,14,left midfield,17,19,0,0,0,,declined
+G Bird,13,14,centre forward,16,21,0,0,0,,declined
+D Gurney,13,14,left back,16,20,0,0,0,,declined
+E Luckett,15,16,left back,15,30,0,0,0,,declined
+A Lockhart,15,16,right midfield,16,21,0,0,0,,declined
+K McIlhargey,15,16,striker,15,20,0,0,0,,declined
+G Booth,15,16,right back,15,15,0,0,0,,declined
+D Thomson,15,16,forward midfield,16,8,0,0,0,,declined
+G Barthorpe,17,18,goalkeeper,17,14,0,0,0,,declined
+D Matthew,17,18,forward midfield,15,16,0,0,0,,declined
+S Mitchell,17,18,defensive midfield,17,18,0,0,0,,declined
+D Derick,17,18,left winger,17,22,0,0,0,,declined
+J Birkman,17,18,sweeper,17,18,0,0,0,,declined
+E Owen,19,20,sweeper,17,16,0,0,0,,declined
+K White,19,20,central midfield,15,17,0,0,0,,declined
+J Gawith,19,20,right winger,15,12,0,0,0,,declined
+K Maynard,19,20,centre back,17,12,0,0,0,,declined
+F Parker,19,20,left midfield,15,16,0,0,0,,declined
+L Kennedy,21,22,left midfield,15,23,0,0,0,,declined
+B Mullen,21,22,centre forward,15,34,186,1,0,43,youth
+H Chapman,21,22,left back,16,16,0,0,0,,declined
+O Ormerod,21,22,right midfield,15,16,0,0,0,,declined
+B Cranmar,21,22,striker,15,14,0,0,0,,declined
+P Gregg,23,24,striker,16,36,228,1,0,38,youth
+S Agnew,23,24,right back,16,14,0,0,0,,declined
+A Parker,23,24,forward midfield,17,30,0,0,0,,declined
+A Woodhall,23,24,goalkeeper,17,12,0,0,0,,declined
+P Myers,25,26,defensive midfield,16,36,172,0,0,36,youth
+J Elam,25,26,left winger,15,12,0,0,0,,declined
+R Mills,25,26,sweeper,16,20,0,0,0,,declined
+B Pick,27,28,right winger,16,25,0,0,0,,declined
+G Thorpe,27,28,centre back,15,23,0,0,0,,declined
+R Briggs,29,30,left back,16,17,0,0,0,,declined
+A Grenaud,29,30,right midfield,16,14,0,0,0,,declined
+E Tuck,31,32,forward midfield,15,23,0,0,0,,declined
+P Clubb,31,32,goalkeeper,17,15,0,0,0,,declined
+R Blacow,33,34,sweeper,17,13,0,0,0,,declined
+A Pick,33,34,central midfield,15,35,164,1,0,41,youth
+D Myall,35,36,left midfield,17,11,0,0,0,,declined
+M Nichols,37,38,striker,15,31,0,0,0,,declined
+J Neil,39,40,defensive midfield,17,36,0,0,0,,declined
+T Cutler,41,42,right winger,17,11,0,0,0,,declined
+T Crocker,43,44,left back,15,21,0,0,0,,declined
+H Swayle,45,46,forward midfield,17,21,0,0,0,,declined
+W Goddard,47,48,sweeper,15,32,0,0,0,,declined
+L Wilson,49,50,left midfield,16,25,0,0,0,,declined
+P Woan,51,52,striker,17,16,0,0,0,,declined
+R Fitton,53,54,defensive midfield,16,25,0,0,0,,declined
