@@ -1,0 +1,18 @@
+Window,Status,Call and check,Screens
+New staff,Hired,Four refusals. Replace McLean and verify the new physio at rollover.,01-incumbent 01-refusal 01-hire 58-current-physio
+Market and scout,Used,Check both lists and search across nationalities. Try again when a target is listed.,01-foreign 26-filters 31-target 38-filters
+Youth H,Used,Cycle two-week trials. Record age and post. Counter at expiry.,01-positions 08-trial-Callaway 08-YouthSigned
+Player tactics,Used,Gordon goes from fixed forward through team default to fixed stay back.,05-personal 05-newrow 05-cover
+Reposition,Used,Move Southgate to cover Pitcher. Verify first and current roles.,06-beforeRole 06-postRole
+Opposition,Used,Compare the billed sides and four units. Inspect the team screen again at the interval.,52-opponent 52-team 52-half
+Watch and boards,Boards only,No continuous pitch or discretionary live pauses in this run.,05-Interval 05-MatchNotice
+Injury,Used,Do not recall a substituted winger. Bring on a defender instead.,47-sub 47-MatchNotice 47-subb
+Match tactics,Used,Change the 5-3-2 to 4-4-2 and restore the press.,52-team 52-sub 52-chase
+Extra time and penalties,Used,Retain senior takers. Separate field and shootout boards.,29-extra 29-Result 29-penalties 29-Resultb
+Contracts,Used,Reduce offered pay and fee. Check actual term after acceptance.,17-pitch 17-revised 17-decision
+Sales,Used,"List, decline below floor, then check receipts after accepted bids.",18-listed 21-Offer 34-Offer 45-Offer 46-Statement
+Other jobs,Declined,Continue Palace despite approaches.,26-JobAnnouncement 29-Job 45-Job
+Cash and stadium,Held expansion,Cost exceeds early liquidity. Reconcile blank and playing dates.,01-Statement 10-Statement 58-Statement
+Table and history,Used,Check the final standings and five completed moves.,57-final 57-history
+Rollover,Used,Keep the archive and confirm retirement notices and senior choices.,58-SaveSeason 58-RetiringShaw 58-RetiringPreece 58-Barrett
+Expired player,Recovered,Open Take off T.M. at zero. Improve offer and reload.,58-options 58-withdraw 58-newResponse 58-ready

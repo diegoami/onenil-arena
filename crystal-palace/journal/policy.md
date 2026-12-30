@@ -17,6 +17,17 @@ Aim to stay up, then build a top-half side. Start from the promotion save. No ma
 5. Check renewal before 58 falls to 57, then at 10 and zero. Read the actual signing fee and years. Compare short and long offers at the same annual cost. Start selling expendable adults well before expiry because offers depend on fitness and alternating weeks. Count a zero-week sale as mandatory. Do not rely on unsolicited offers for unlisted players.
 6. Close every advance with evidence and recompute the table. On promotion or relegation revalue the entire squad. Use only visible signals. The figures below for ranking, budget and sale premiums are proposed policy choices. They are not engine constants.
 
+## Amendments after the Premier League run
+
+These rules override the original selection weights and staff ordering below. The source audit’s short-mode section was completed in the post-season cross-check.
+
+- Compare assistant upgrades alongside physios. The short-match rating bonus uses one step per 16 assistant points, versus 32 for the manager. Retain the current Exceptional assistant. Scout quality alone still has no demonstrated search benefit.
+- For boards, exclude goalkeeping mismatches and wrong-footed wide options whenever a credible alternative exists. Compare the four team bars before and after each proposed change. Protect midfield first, then test attack against defence and keeper. Prefer a fit balanced XI over a stronger isolated skill sum. Use individual bars as supporting evidence and for duties. Do not project a direct short-mode payoff from pressing.
+- Before a knockout, cover keeper, defensive losses and a genuine attacking change. On three failed games review the roster and inherited overrides before rotating further. One youth at a time against strong sides. Preserve an injury response if a planned substitution could leave a flank bare.
+- Reject an identical repeat after a failed contract. Read the refusal, change wage, fee, length or clause within the cap and log the new offer. At rollover check both lists for failed promotions. If listed at zero, try Take off T.M. immediately before another advance. Confirm term, salary and pending fee. Whitehead is the regression example.
+- Check every fourth week for sale premiums. Set one floor for prime regulars and another for redundant high-wage reserves. Reassess at a cup exit before the next offer. Count salary savings separately. Never silently lower the price to accommodate an offer already on screen.
+- For 1997/98, reserve £48,300 for pending senior fees. Shaw and Preece have retirement notices. Compare Townsley with Tripp and Vernon with Jones while keeping the experienced pair available. Resolve the two zero-week listed keepers. Review Newman at 20 left and Vincent at 19. Inspect Kanerva’s renewal now at 58.
+
 ## Acceptance test 01 · real career to rollover
 
 Start the release desktop from the opening question with privately supplied English data in a new directory. No fixture save. Select one manager, sacking on, manual selection, record the clocks and the first visible desk. Run unattended until a different season is shown with its first fixture, the table cleared and the previous season readable. Save, close and reopen. Compare the desk, balance, XI, individual overrides, deals and next fixture. Compare save digests where the same save operation is deterministic.

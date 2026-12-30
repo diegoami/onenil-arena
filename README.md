@@ -1,5 +1,13 @@
 # One-Nil Arena
 
+[**Crystal Palace · 1996/97 Premier League walkthrough**](crystal-palace/season3/README.md) · [Mechanics audit](crystal-palace/season3/audit.md) · [Updated manager plan](crystal-palace/season3/policy.md)
+
+Ninth · 33 points · 42 fixtures · [Transfers and development](crystal-palace/season3/club.md) · [Offline HTML](https://github.com/diegoami/onenil-arena/raw/refs/heads/main/crystal-palace/Palace-1996-97.html) · [Evidence ZIP](https://github.com/diegoami/onenil-arena/raw/refs/heads/main/crystal-palace/Palace-1996-97.zip)
+
+![Premier League standings](crystal-palace/season3/shots/57-final.png)
+
+## Second season
+
 [Crystal Palace · 1995/96 illustrated season](crystal-palace/season2/README.md) · [Youth development and transfer policy](crystal-palace/season2/policy.md) · [Recruitment and cash](crystal-palace/season2/club.md)
 
 Division One champions · 46 points · 43 fixtures · 110 trials · 34 players after promotion

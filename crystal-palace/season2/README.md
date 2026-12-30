@@ -1,5 +1,7 @@
 # Crystal Palace · 1995/96
 
+[Continue to the Premier League](../season3/README.md) · [New management audit](../season3/audit.md) · [Current policy](../season3/policy.md)
+
 [Download offline HTML](https://github.com/diegoami/onenil-arena/raw/refs/heads/main/crystal-palace/Palace-1995-96.html) · [Evidence ZIP](https://github.com/diegoami/onenil-arena/raw/refs/heads/main/crystal-palace/Palace-1995-96.zip) · [Club notebook](club.md) · [Manager plan and source](policy.md) · [Audit](method.md) · [First season](https://github.com/diegoami/onenil-arena/blob/main/crystal-palace/journal/README.md)
 
 ## Coverage matrix

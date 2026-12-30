@@ -1,0 +1,10 @@
+week,player,buyer,value,offer,sold,frame
+21,C Coleman,Notts County,300000,290000,False,21-Offer
+25,C Coleman,Bristol Rovers,300000,290000,False,25-Offer
+28,B Dyer,Tirane,165000,145000,False,28-Offer
+33,C Coleman,York City,300000,280000,False,33-Offer
+34,B Dyer,Bristol City,165000,175000,True,34-Offer
+37,C Coleman,Sheffield Utd,300000,290000,False,37-Offer
+39,C Coleman,York City,300000,300000,False,39-Offer
+43,C Coleman,Bristol Rovers,300000,290000,False,43-Offer
+45,C Coleman,Huddersfield T,300000,340000,True,45-Offer
